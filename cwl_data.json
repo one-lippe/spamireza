@@ -539,9 +539,9 @@
         "inicio": "20261203T164901.000Z",
         "fim": "20261204T164901.000Z",
         "nos": {
-          "est": 21,
-          "destr": 46.666666666666664,
-          "atk": 7
+          "est": 24,
+          "destr": 53.333333333333336,
+          "atk": 8
         },
         "eles": {
           "est": 2,
@@ -554,7 +554,12 @@
             "tag": "#PJ0YJLGJ",
             "th": 19,
             "pos": 1,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -922,9 +927,9 @@
       "inicio": "20261203T164901.000Z",
       "fim": "20261204T164901.000Z",
       "nos": {
-        "est": 21,
-        "destr": 46.666666666666664,
-        "atk": 7
+        "est": 24,
+        "destr": 53.333333333333336,
+        "atk": 8
       },
       "eles": {
         "est": 2,
@@ -937,7 +942,12 @@
           "tag": "#PJ0YJLGJ",
           "th": 19,
           "pos": 1,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -1435,6 +1445,16 @@
             "defesas": []
           },
           {
+            "nome": "irmão do jorel",
+            "tag": "#P2JCQRPGJ",
+            "th": 19,
+            "pos": 13,
+            "ataques": [],
+            "def_estrelas": null,
+            "def_destr": null,
+            "defesas": []
+          },
+          {
             "nome": "SR • Dennis",
             "tag": "#82R9VYVGY",
             "th": 19,
@@ -1613,16 +1633,6 @@
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
-          },
-          {
-            "nome": "Ligeirinh2xD",
-            "tag": "#GCC98R22R",
-            "th": 16,
-            "pos": 32,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
           }
         ]
       }
@@ -1751,6 +1761,16 @@
           "tag": "#G890RJVCR",
           "th": 19,
           "pos": 12,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
+        },
+        {
+          "nome": "irmão do jorel",
+          "tag": "#P2JCQRPGJ",
+          "th": 19,
+          "pos": 13,
           "ataques": [],
           "def_estrelas": null,
           "def_destr": null,
@@ -1931,16 +1951,6 @@
           "tag": "#29882J2L2",
           "th": 17,
           "pos": 31,
-          "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
-        },
-        {
-          "nome": "Ligeirinh2xD",
-          "tag": "#GCC98R22R",
-          "th": 16,
-          "pos": 32,
           "ataques": [],
           "def_estrelas": null,
           "def_destr": null,
