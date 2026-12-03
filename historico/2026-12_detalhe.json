@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-03T17:00:31.353200Z",
+  "atualizado": "2026-12-03T17:10:19.046349Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -63,7 +63,9 @@
               "nome": "Renan",
               "tag": "#QLRGC8GQ",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {

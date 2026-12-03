@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-03T17:00:31.352836Z",
+  "atualizado": "2026-12-03T17:10:19.045928Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -11,8 +11,27 @@
     "2": {
       "nome": "RezaSpamandu",
       "liga": "Champion League III",
-      "mode": "esc",
+      "mode": "rank",
       "rank": [
+        {
+          "n": "Renan",
+          "tag": "#QLRGC8GQ",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": null,
+          "sof": null,
+          "ndef": 0,
+          "seg": 0,
+          "idx": 94.0,
+          "idxb": 94.0,
+          "amostra": 100,
+          "mvp": 3,
+          "pos": 1,
+          "zona": "—"
+        },
         {
           "n": "SR • Giovanelli",
           "tag": "#PJ0YJLGJ",
@@ -27,9 +46,9 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
-          "pos": 1,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -46,9 +65,9 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -65,9 +84,9 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -84,9 +103,9 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -103,9 +122,9 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -122,26 +141,7 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
-          "mvp": 0,
-          "pos": 6,
-          "zona": "—"
-        },
-        {
-          "n": "Renan",
-          "tag": "#QLRGC8GQ",
-          "th": 19,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 0.0,
-          "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
           "pos": 7,
           "zona": "—"
@@ -160,7 +160,7 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
           "pos": 8,
           "zona": "—"
@@ -179,7 +179,7 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
           "pos": 9,
           "zona": "—"
@@ -198,7 +198,7 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
           "pos": 10,
           "zona": "—"
@@ -217,7 +217,7 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
           "pos": 11,
           "zona": "—"
@@ -236,7 +236,7 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
           "pos": 12,
           "zona": "—"
@@ -255,7 +255,7 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
           "pos": 13,
           "zona": "—"
@@ -274,7 +274,7 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
           "pos": 14,
           "zona": "—"
@@ -293,7 +293,7 @@
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,
-          "amostra": 100,
+          "amostra": 0,
           "mvp": 0,
           "pos": 15,
           "zona": "—"
