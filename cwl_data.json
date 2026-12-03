@@ -532,7 +532,7 @@
     "rodadas": [
       {
         "warTag": "#8JYGPYG82",
-        "state": "preparation",
+        "state": "inWar",
         "teamSize": 15,
         "adversario": "KING OF CLANS 2",
         "prep": "20261202T164902.000Z",
@@ -874,13 +874,13 @@
       }
     ],
     "atual": {
-      "warTag": "#8JYJQC8GY",
-      "state": "preparation",
+      "warTag": "#8JYGPYG82",
+      "state": "inWar",
       "teamSize": 15,
-      "adversario": "Dark Lotus",
-      "prep": "20261203T164914.000Z",
-      "inicio": "20261204T164912.000Z",
-      "fim": "20261205T164912.000Z",
+      "adversario": "KING OF CLANS 2",
+      "prep": "20261202T164902.000Z",
+      "inicio": "20261203T164901.000Z",
+      "fim": "20261204T164901.000Z",
       "nos": {
         "est": 0,
         "destr": 0.0,
@@ -906,7 +906,7 @@
           "nome": "SrNunes",
           "tag": "#2LY8G8Y9",
           "th": 19,
-          "pos": 3,
+          "pos": 2,
           "ataques": [],
           "def_estrelas": null,
           "def_destr": null,
@@ -973,8 +973,8 @@
           "defesas": []
         },
         {
-          "nome": "MAJ0R FiV3",
-          "tag": "#QRJL0RGQR",
+          "nome": "LSWRTH",
+          "tag": "#YVU0L88P",
           "th": 19,
           "pos": 10,
           "ataques": [],
@@ -983,8 +983,8 @@
           "defesas": []
         },
         {
-          "nome": "LSWRTH",
-          "tag": "#YVU0L88P",
+          "nome": "MAJ0R FiV3",
+          "tag": "#QRJL0RGQR",
           "th": 19,
           "pos": 11,
           "ataques": [],
@@ -1006,7 +1006,7 @@
           "nome": "SR • Dog Crazy",
           "tag": "#9LPJP9YPQ",
           "th": 19,
-          "pos": 13,
+          "pos": 14,
           "ataques": [],
           "def_estrelas": null,
           "def_destr": null,
