@@ -105,9 +105,9 @@
           "atk": 10
         },
         "eles": {
-          "est": 26,
-          "destr": 61.53333333333333,
-          "atk": 10
+          "est": 29,
+          "destr": 68.2,
+          "atk": 11
         },
         "membros": [
           {
@@ -116,9 +116,14 @@
             "th": 19,
             "pos": 1,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Levi_Neiva 2",
@@ -548,9 +553,9 @@
         "atk": 10
       },
       "eles": {
-        "est": 26,
-        "destr": 61.53333333333333,
-        "atk": 10
+        "est": 29,
+        "destr": 68.2,
+        "atk": 11
       },
       "membros": [
         {
@@ -559,9 +564,14 @@
           "th": 19,
           "pos": 1,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Levi_Neiva 2",
@@ -1976,9 +1986,9 @@
           "atk": 19
         },
         "eles": {
-          "est": 62,
-          "destr": 74.83333333333333,
-          "atk": 24
+          "est": 65,
+          "destr": 78.76666666666667,
+          "atk": 26
         },
         "membros": [
           {
@@ -2297,9 +2307,14 @@
                 "destr": 93
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 69,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 69
+              }
+            ]
           },
           {
             "nome": "Jan™",
@@ -2327,9 +2342,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 49,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 49
+              }
+            ]
           },
           {
             "nome": "PaulinhoPH",
@@ -2834,9 +2854,9 @@
         "atk": 19
       },
       "eles": {
-        "est": 62,
-        "destr": 74.83333333333333,
-        "atk": 24
+        "est": 65,
+        "destr": 78.76666666666667,
+        "atk": 26
       },
       "membros": [
         {
@@ -3155,9 +3175,14 @@
               "destr": 93
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 69,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 69
+            }
+          ]
         },
         {
           "nome": "Jan™",
@@ -3185,9 +3210,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 49,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 49
+            }
+          ]
         },
         {
           "nome": "PaulinhoPH",
