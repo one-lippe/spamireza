@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T14:20:18.189933Z",
+  "atualizado": "2026-12-04T14:30:19.732305Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -611,25 +611,6 @@
           "zona": "—"
         },
         {
-          "n": "irmão do jorel",
-          "tag": "#P2JCQRPGJ",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 100,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 90.0,
-          "idxb": 90.0,
-          "amostra": 100,
-          "mvp": 3,
-          "pos": 2,
-          "zona": "—"
-        },
-        {
           "n": "SR • Eduhh",
           "tag": "#2Q9RYUCCP",
           "th": 19,
@@ -645,7 +626,7 @@
           "idxb": 90.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 3,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -664,7 +645,7 @@
           "idxb": 90.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 4,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -683,7 +664,7 @@
           "idxb": 90.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 5,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -700,6 +681,25 @@
           "seg": 0,
           "idx": 90.0,
           "idxb": 90.0,
+          "amostra": 100,
+          "mvp": 3,
+          "pos": 5,
+          "zona": "—"
+        },
+        {
+          "n": "irmão do jorel",
+          "tag": "#P2JCQRPGJ",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
+          "seg": 0,
+          "idx": 72.0,
+          "idxb": 72.0,
           "amostra": 100,
           "mvp": 3,
           "pos": 6,
@@ -763,6 +763,25 @@
           "zona": "—"
         },
         {
+          "n": "Lider Andre",
+          "tag": "#20UUPGPCV",
+          "th": 19,
+          "atk": 1,
+          "est": 2,
+          "spa": 2.0,
+          "conf": 100,
+          "def": null,
+          "sof": null,
+          "ndef": 0,
+          "seg": 0,
+          "idx": 69.4,
+          "idxb": 69.4,
+          "amostra": 100,
+          "mvp": 2,
+          "pos": 10,
+          "zona": "—"
+        },
+        {
           "n": "Lider André 2",
           "tag": "#L9GRLYGVQ",
           "th": 18,
@@ -778,7 +797,7 @@
           "idxb": 69.4,
           "amostra": 100,
           "mvp": 2,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -797,7 +816,7 @@
           "idxb": 69.4,
           "amostra": 100,
           "mvp": 2,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -816,7 +835,7 @@
           "idxb": 12.0,
           "amostra": 0,
           "mvp": 2,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -835,7 +854,7 @@
           "idxb": 6.0,
           "amostra": 0,
           "mvp": 1,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -854,7 +873,7 @@
           "idxb": 6.0,
           "amostra": 0,
           "mvp": 1,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -873,7 +892,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 15,
+          "pos": 16,
           "zona": "—"
         },
         {
@@ -887,25 +906,6 @@
           "def": 0,
           "sof": 3.0,
           "ndef": 1,
-          "seg": 0,
-          "idx": 0.0,
-          "idxb": 0.0,
-          "amostra": 0,
-          "mvp": 0,
-          "pos": 16,
-          "zona": "—"
-        },
-        {
-          "n": "Lider Andre",
-          "tag": "#20UUPGPCV",
-          "th": 19,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,

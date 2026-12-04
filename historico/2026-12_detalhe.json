@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T14:20:18.191367Z",
+  "atualizado": "2026-12-04T14:30:19.742289Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -317,7 +317,9 @@
               "nome": "Lider Andre",
               "tag": "#20UUPGPCV",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": null
             },
             {
@@ -378,7 +380,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR • Dennis",

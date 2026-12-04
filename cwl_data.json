@@ -1755,14 +1755,14 @@
         "inicio": "20261204T004252.000Z",
         "fim": "20261205T004252.000Z",
         "nos": {
-          "est": 30,
-          "destr": 35.46666666666667,
-          "atk": 11
+          "est": 32,
+          "destr": 37.666666666666664,
+          "atk": 12
         },
         "eles": {
-          "est": 29,
-          "destr": 35.7,
-          "atk": 11
+          "est": 32,
+          "destr": 39.03333333333333,
+          "atk": 12
         },
         "membros": [
           {
@@ -1810,7 +1810,12 @@
             "tag": "#20UUPGPCV",
             "th": 19,
             "pos": 4,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 66
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -1916,9 +1921,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • Dennis",
@@ -2508,14 +2518,14 @@
       "inicio": "20261204T004252.000Z",
       "fim": "20261205T004252.000Z",
       "nos": {
-        "est": 30,
-        "destr": 35.46666666666667,
-        "atk": 11
+        "est": 32,
+        "destr": 37.666666666666664,
+        "atk": 12
       },
       "eles": {
-        "est": 29,
-        "destr": 35.7,
-        "atk": 11
+        "est": 32,
+        "destr": 39.03333333333333,
+        "atk": 12
       },
       "membros": [
         {
@@ -2563,7 +2573,12 @@
           "tag": "#20UUPGPCV",
           "th": 19,
           "pos": 4,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 66
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -2669,9 +2684,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • Dennis",
