@@ -100,9 +100,9 @@
         "inicio": "20261204T080103.000Z",
         "fim": "20261205T080103.000Z",
         "nos": {
-          "est": 13,
-          "destr": 32.666666666666664,
-          "atk": 5
+          "est": 16,
+          "destr": 39.333333333333336,
+          "atk": 6
         },
         "eles": {
           "est": 18,
@@ -245,7 +245,12 @@
             "tag": "#99220V0Q8",
             "th": 19,
             "pos": 11,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 2,
             "def_destr": 78,
             "defesas": [
@@ -503,9 +508,9 @@
       "inicio": "20261204T080103.000Z",
       "fim": "20261205T080103.000Z",
       "nos": {
-        "est": 13,
-        "destr": 32.666666666666664,
-        "atk": 5
+        "est": 16,
+        "destr": 39.333333333333336,
+        "atk": 6
       },
       "eles": {
         "est": 18,
@@ -648,7 +653,12 @@
           "tag": "#99220V0Q8",
           "th": 19,
           "pos": 11,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 2,
           "def_destr": 78,
           "defesas": [
@@ -1820,9 +1830,9 @@
           "atk": 16
         },
         "eles": {
-          "est": 56,
-          "destr": 66.73333333333333,
-          "atk": 21
+          "est": 59,
+          "destr": 70.06666666666666,
+          "atk": 22
         },
         "membros": [
           {
@@ -2176,9 +2186,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "·Holtser Ω",
@@ -2648,9 +2663,9 @@
         "atk": 16
       },
       "eles": {
-        "est": 56,
-        "destr": 66.73333333333333,
-        "atk": 21
+        "est": 59,
+        "destr": 70.06666666666666,
+        "atk": 22
       },
       "membros": [
         {
@@ -3004,9 +3019,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "·Holtser Ω",

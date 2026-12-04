@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T16:20:20.514488Z",
+  "atualizado": "2026-12-04T16:30:24.973804Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -85,7 +85,9 @@
               "nome": "Nesk",
               "tag": "#99220V0Q8",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 2
             },
             {
@@ -471,7 +473,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "·Holtser Ω",

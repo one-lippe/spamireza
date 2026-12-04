@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T16:20:20.513334Z",
+  "atualizado": "2026-12-04T16:30:24.972301Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -46,6 +46,25 @@
           "zona": "—"
         },
         {
+          "n": "Nesk",
+          "tag": "#99220V0Q8",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 90.1,
+          "idxb": 90.1,
+          "amostra": 100,
+          "mvp": 4,
+          "pos": 3,
+          "zona": "—"
+        },
+        {
           "n": "SR • JON SNOW",
           "tag": "#LYV2J2LU",
           "th": 19,
@@ -61,7 +80,7 @@
           "idxb": 83.2,
           "amostra": 100,
           "mvp": 3,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -80,7 +99,7 @@
           "idxb": 80.2,
           "amostra": 100,
           "mvp": 2,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -99,31 +118,12 @@
           "idxb": 80.2,
           "amostra": 100,
           "mvp": 2,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
           "n": "Levi_Neiva 2",
           "tag": "#90GRYGJVP",
-          "th": 19,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": 33,
-          "sof": 2.0,
-          "ndef": 1,
-          "seg": 1,
-          "idx": 6.9,
-          "idxb": 6.9,
-          "amostra": 0,
-          "mvp": 1,
-          "pos": 6,
-          "zona": "—"
-        },
-        {
-          "n": "Nesk",
-          "tag": "#99220V0Q8",
           "th": 19,
           "atk": 0,
           "est": 0,
@@ -668,25 +668,6 @@
           "zona": "—"
         },
         {
-          "n": "abraão",
-          "tag": "#PCGCJRLRJ",
-          "th": 18,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 100,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 90.0,
-          "idxb": 90.0,
-          "amostra": 100,
-          "mvp": 3,
-          "pos": 5,
-          "zona": "—"
-        },
-        {
           "n": "Ghostface",
           "tag": "#QQUC9JQ9R",
           "th": 17,
@@ -702,7 +683,7 @@
           "idxb": 78.0,
           "amostra": 100,
           "mvp": 4,
-          "pos": 6,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -721,13 +702,32 @@
           "idxb": 72.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 7,
+          "pos": 6,
           "zona": "—"
         },
         {
           "n": "irmão do jorel",
           "tag": "#P2JCQRPGJ",
           "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
+          "seg": 0,
+          "idx": 72.0,
+          "idxb": 72.0,
+          "amostra": 100,
+          "mvp": 3,
+          "pos": 7,
+          "zona": "—"
+        },
+        {
+          "n": "abraão",
+          "tag": "#PCGCJRLRJ",
+          "th": 18,
           "atk": 1,
           "est": 3,
           "spa": 3.0,
