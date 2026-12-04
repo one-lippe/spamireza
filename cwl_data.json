@@ -1650,9 +1650,9 @@
           "atk": 3
         },
         "eles": {
-          "est": 9,
-          "destr": 12.966666666666667,
-          "atk": 4
+          "est": 14,
+          "destr": 19.033333333333335,
+          "atk": 6
         },
         "membros": [
           {
@@ -1946,9 +1946,14 @@
             "th": 17,
             "pos": 28,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 82,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 82
+              }
+            ]
           },
           {
             "nome": "SR • JotaErre",
@@ -1971,9 +1976,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "GSAzevedo30 #2",
@@ -2328,9 +2338,9 @@
         "atk": 3
       },
       "eles": {
-        "est": 9,
-        "destr": 12.966666666666667,
-        "atk": 4
+        "est": 14,
+        "destr": 19.033333333333335,
+        "atk": 6
       },
       "membros": [
         {
@@ -2624,9 +2634,14 @@
           "th": 17,
           "pos": 28,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 82,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 82
+            }
+          ]
         },
         {
           "nome": "SR • JotaErre",
@@ -2649,9 +2664,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "GSAzevedo30 #2",
