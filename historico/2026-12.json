@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T02:20:17.437986Z",
+  "atualizado": "2026-12-04T02:30:20.151424Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -109,6 +109,25 @@
           "zona": "—"
         },
         {
+          "n": "Coyote 157 × 戦備",
+          "tag": "#G0GGQRP9V",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": null,
+          "sof": null,
+          "ndef": 0,
+          "seg": 0,
+          "idx": 94.0,
+          "idxb": 94.0,
+          "amostra": 100,
+          "mvp": 3,
+          "pos": 6,
+          "zona": "—"
+        },
+        {
           "n": "SR • Dog Crazy",
           "tag": "#9LPJP9YPQ",
           "th": 19,
@@ -124,7 +143,7 @@
           "idxb": 94.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -143,7 +162,7 @@
           "idxb": 94.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -162,7 +181,7 @@
           "idxb": 87.7,
           "amostra": 100,
           "mvp": 5,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -181,7 +200,7 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 4,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -200,7 +219,7 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 4,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -219,7 +238,7 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 4,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -238,7 +257,7 @@
           "idxb": 72.5,
           "amostra": 100,
           "mvp": 2,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -257,31 +276,12 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
           "n": "SR • C∆iç∆r∆",
           "tag": "#GL0PRCU9L",
-          "th": 19,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 0.0,
-          "idxb": 0.0,
-          "amostra": 0,
-          "mvp": 0,
-          "pos": 14,
-          "zona": "—"
-        },
-        {
-          "n": "Coyote 157 × 戦備",
-          "tag": "#G0GGQRP9V",
           "th": 19,
           "atk": 0,
           "est": 0,
@@ -306,6 +306,25 @@
       "mode": "rank",
       "rank": [
         {
+          "n": "qvnly",
+          "tag": "#GUCJQPVR9",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": null,
+          "sof": null,
+          "ndef": 0,
+          "seg": 0,
+          "idx": 90.0,
+          "idxb": 90.0,
+          "amostra": 100,
+          "mvp": 3,
+          "pos": 1,
+          "zona": "—"
+        },
+        {
           "n": "psico raid 01",
           "tag": "#G8C9VLYVC",
           "th": 18,
@@ -321,7 +340,7 @@
           "idxb": 90.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 1,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -340,7 +359,7 @@
           "idxb": 69.4,
           "amostra": 100,
           "mvp": 2,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -359,7 +378,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -378,7 +397,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -397,7 +416,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -416,7 +435,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -435,7 +454,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -454,7 +473,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -473,7 +492,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -492,7 +511,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -511,7 +530,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -530,7 +549,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -549,7 +568,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -568,7 +587,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -587,7 +606,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 15,
+          "pos": 16,
           "zona": "—"
         },
         {
@@ -606,7 +625,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 16,
+          "pos": 17,
           "zona": "—"
         },
         {
@@ -625,7 +644,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 17,
+          "pos": 18,
           "zona": "—"
         },
         {
@@ -644,7 +663,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 18,
+          "pos": 19,
           "zona": "—"
         },
         {
@@ -663,7 +682,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 19,
+          "pos": 20,
           "zona": "—"
         },
         {
@@ -682,32 +701,13 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 20,
+          "pos": 21,
           "zona": "—"
         },
         {
           "n": "Jan™",
           "tag": "#CJV9G22Q",
           "th": 18,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 0.0,
-          "idxb": 0.0,
-          "amostra": 0,
-          "mvp": 0,
-          "pos": 21,
-          "zona": "—"
-        },
-        {
-          "n": "qvnly",
-          "tag": "#GUCJQPVR9",
-          "th": 19,
           "atk": 0,
           "est": 0,
           "spa": 0,
