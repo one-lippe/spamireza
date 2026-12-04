@@ -1660,9 +1660,9 @@
           "atk": 4
         },
         "eles": {
-          "est": 17,
-          "destr": 22.366666666666667,
-          "atk": 7
+          "est": 20,
+          "destr": 25.7,
+          "atk": 8
         },
         "membros": [
           {
@@ -1936,9 +1936,14 @@
             "th": 17,
             "pos": 25,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Líder André 3",
@@ -2358,9 +2363,9 @@
         "atk": 4
       },
       "eles": {
-        "est": 17,
-        "destr": 22.366666666666667,
-        "atk": 7
+        "est": 20,
+        "destr": 25.7,
+        "atk": 8
       },
       "membros": [
         {
@@ -2634,9 +2639,14 @@
           "th": 17,
           "pos": 25,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Líder André 3",
