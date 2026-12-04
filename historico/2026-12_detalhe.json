@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T13:30:21.866001Z",
+  "atualizado": "2026-12-04T13:40:17.939499Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -106,7 +106,9 @@
               "nome": "Psico 2k25",
               "tag": "#Q2UJJ89VG",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": null
             },
             {
