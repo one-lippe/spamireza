@@ -1,12 +1,31 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T11:30:27.137554Z",
+  "atualizado": "2026-12-04T11:40:17.905488Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
       "liga": "Titan League II",
       "mode": "rank",
       "rank": [
+        {
+          "n": "SR - Legacy PX",
+          "tag": "#8PUL8JPC",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": null,
+          "sof": null,
+          "ndef": 0,
+          "seg": 0,
+          "idx": 104.0,
+          "idxb": 104.0,
+          "amostra": 100,
+          "mvp": 3,
+          "pos": 1,
+          "zona": "—"
+        },
         {
           "n": "SR • JON SNOW",
           "tag": "#LYV2J2LU",
@@ -23,7 +42,7 @@
           "idxb": 83.2,
           "amostra": 100,
           "mvp": 3,
-          "pos": 1,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -42,31 +61,12 @@
           "idxb": 6.9,
           "amostra": 0,
           "mvp": 1,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
           "n": "marinaul war",
           "tag": "#8GGCQPYP",
-          "th": 19,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 0.0,
-          "idxb": 0.0,
-          "amostra": 0,
-          "mvp": 0,
-          "pos": 3,
-          "zona": "—"
-        },
-        {
-          "n": "SR - Legacy PX",
-          "tag": "#8PUL8JPC",
           "th": 19,
           "atk": 0,
           "est": 0,
