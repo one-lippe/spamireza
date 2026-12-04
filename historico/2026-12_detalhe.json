@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T15:40:21.795509Z",
+  "atualizado": "2026-12-04T15:50:17.187592Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -502,7 +502,9 @@
               "nome": "Ghostface",
               "tag": "#QQUC9JQ9R",
               "th": 17,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 2
             },
             {
