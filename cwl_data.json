@@ -1241,9 +1241,9 @@
           "atk": 3
         },
         "eles": {
-          "est": 6,
-          "destr": 13.333333333333334,
-          "atk": 2
+          "est": 8,
+          "destr": 18.933333333333334,
+          "atk": 3
         },
         "membros": [
           {
@@ -1382,9 +1382,14 @@
             "th": 19,
             "pos": 14,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 84,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 84
+              }
+            ]
           },
           {
             "nome": "Ligeirinh0xD",
@@ -1609,9 +1614,9 @@
         "atk": 3
       },
       "eles": {
-        "est": 6,
-        "destr": 13.333333333333334,
-        "atk": 2
+        "est": 8,
+        "destr": 18.933333333333334,
+        "atk": 3
       },
       "membros": [
         {
@@ -1750,9 +1755,14 @@
           "th": 19,
           "pos": 14,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 84,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 84
+            }
+          ]
         },
         {
           "nome": "Ligeirinh0xD",
@@ -1986,9 +1996,9 @@
           "atk": 19
         },
         "eles": {
-          "est": 65,
-          "destr": 78.76666666666667,
-          "atk": 26
+          "est": 67,
+          "destr": 81.23333333333333,
+          "atk": 27
         },
         "membros": [
           {
@@ -2227,9 +2237,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 74,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 74
+              }
+            ]
           },
           {
             "nome": "♣️Dorindo Sena♣",
@@ -2854,9 +2869,9 @@
         "atk": 19
       },
       "eles": {
-        "est": 65,
-        "destr": 78.76666666666667,
-        "atk": 26
+        "est": 67,
+        "destr": 81.23333333333333,
+        "atk": 27
       },
       "membros": [
         {
@@ -3095,9 +3110,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 74,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 74
+            }
+          ]
         },
         {
           "nome": "♣️Dorindo Sena♣",
