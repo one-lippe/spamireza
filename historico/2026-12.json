@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T09:00:31.874480Z",
+  "atualizado": "2026-12-04T09:10:16.130556Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -357,25 +357,6 @@
           "zona": "—"
         },
         {
-          "n": "Coyote 157 × 戦備",
-          "tag": "#G0GGQRP9V",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 100,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 94.0,
-          "idxb": 94.0,
-          "amostra": 100,
-          "mvp": 3,
-          "pos": 4,
-          "zona": "—"
-        },
-        {
           "n": "SR • Dog Crazy",
           "tag": "#9LPJP9YPQ",
           "th": 19,
@@ -391,7 +372,7 @@
           "idxb": 94.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 5,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -410,7 +391,7 @@
           "idxb": 94.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 6,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -429,7 +410,7 @@
           "idxb": 87.7,
           "amostra": 100,
           "mvp": 5,
-          "pos": 7,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -448,12 +429,31 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 4,
-          "pos": 8,
+          "pos": 7,
           "zona": "—"
         },
         {
           "n": "MAJ0R FiV3",
           "tag": "#QRJL0RGQR",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 81.5,
+          "idxb": 81.5,
+          "amostra": 100,
+          "mvp": 4,
+          "pos": 8,
+          "zona": "—"
+        },
+        {
+          "n": "Coyote 157 × 戦備",
+          "tag": "#G0GGQRP9V",
           "th": 19,
           "atk": 1,
           "est": 3,
@@ -1150,9 +1150,9 @@
           "est": 0,
           "spa": 0,
           "conf": 0,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
           "seg": 0,
           "idx": 0.0,
           "idxb": 0.0,

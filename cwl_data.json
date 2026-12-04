@@ -725,9 +725,9 @@
           "atk": 13
         },
         "eles": {
-          "est": 16,
-          "destr": 40.733333333333334,
-          "atk": 8
+          "est": 18,
+          "destr": 46.6,
+          "atk": 9
         },
         "membros": [
           {
@@ -911,9 +911,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 88,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 88
+              }
+            ]
           },
           {
             "nome": "SR • Dog Crazy",
@@ -1173,9 +1178,9 @@
         "atk": 13
       },
       "eles": {
-        "est": 16,
-        "destr": 40.733333333333334,
-        "atk": 8
+        "est": 18,
+        "destr": 46.6,
+        "atk": 9
       },
       "membros": [
         {
@@ -1359,9 +1364,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 88,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 88
+            }
+          ]
         },
         {
           "nome": "SR • Dog Crazy",
@@ -1630,9 +1640,9 @@
           "atk": 3
         },
         "eles": {
-          "est": 6,
-          "destr": 9.633333333333333,
-          "atk": 3
+          "est": 9,
+          "destr": 12.966666666666667,
+          "atk": 4
         },
         "membros": [
           {
@@ -1961,9 +1971,14 @@
             "th": 17,
             "pos": 31,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           }
         ]
       },
@@ -2303,9 +2318,9 @@
         "atk": 3
       },
       "eles": {
-        "est": 6,
-        "destr": 9.633333333333333,
-        "atk": 3
+        "est": 9,
+        "destr": 12.966666666666667,
+        "atk": 4
       },
       "membros": [
         {
@@ -2634,9 +2649,14 @@
           "th": 17,
           "pos": 31,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         }
       ]
     },
