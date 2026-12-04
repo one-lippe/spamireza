@@ -1815,14 +1815,14 @@
         "inicio": "20261204T004252.000Z",
         "fim": "20261205T004252.000Z",
         "nos": {
-          "est": 40,
-          "destr": 47.43333333333333,
-          "atk": 15
+          "est": 43,
+          "destr": 50.766666666666666,
+          "atk": 16
         },
         "eles": {
-          "est": 54,
-          "destr": 64.7,
-          "atk": 20
+          "est": 56,
+          "destr": 66.73333333333333,
+          "atk": 21
         },
         "membros": [
           {
@@ -1901,9 +1901,14 @@
             "th": 19,
             "pos": 5,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 61,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 61
+              }
+            ]
           },
           {
             "nome": "Reikan",
@@ -1985,7 +1990,12 @@
             "tag": "#G890RJVCR",
             "th": 19,
             "pos": 12,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -2633,14 +2643,14 @@
       "inicio": "20261204T004252.000Z",
       "fim": "20261205T004252.000Z",
       "nos": {
-        "est": 40,
-        "destr": 47.43333333333333,
-        "atk": 15
+        "est": 43,
+        "destr": 50.766666666666666,
+        "atk": 16
       },
       "eles": {
-        "est": 54,
-        "destr": 64.7,
-        "atk": 20
+        "est": 56,
+        "destr": 66.73333333333333,
+        "atk": 21
       },
       "membros": [
         {
@@ -2719,9 +2729,14 @@
           "th": 19,
           "pos": 5,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 61,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 61
+            }
+          ]
         },
         {
           "nome": "Reikan",
@@ -2803,7 +2818,12 @@
           "tag": "#G890RJVCR",
           "th": 19,
           "pos": 12,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
