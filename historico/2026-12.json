@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T20:10:20.575190Z",
+  "atualizado": "2026-12-04T20:20:17.886733Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -300,6 +300,25 @@
       "mode": "rank",
       "rank": [
         {
+          "n": "Ligeirinh0xD",
+          "tag": "#GRR2G9LP0",
+          "th": 19,
+          "atk": 2,
+          "est": 6,
+          "spa": 3.0,
+          "conf": 100,
+          "def": null,
+          "sof": null,
+          "ndef": 0,
+          "seg": 0,
+          "idx": 94.0,
+          "idxb": 94.0,
+          "amostra": 100,
+          "mvp": 6,
+          "pos": 1,
+          "zona": "—"
+        },
+        {
           "n": "SR • THIAGO",
           "tag": "#89G0YGUJY",
           "th": 19,
@@ -315,7 +334,7 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 7,
-          "pos": 1,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -334,7 +353,7 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 7,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -353,7 +372,7 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 7,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -368,29 +387,10 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 76.9,
+          "idx": 77.4,
           "idxb": 81.5,
           "amostra": 50,
           "mvp": 4,
-          "pos": 4,
-          "zona": "—"
-        },
-        {
-          "n": "Ligeirinh0xD",
-          "tag": "#GRR2G9LP0",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 75.8,
-          "idxb": 79.3,
-          "amostra": 50,
-          "mvp": 3,
           "pos": 5,
           "zona": "—"
         },
@@ -406,7 +406,7 @@
           "sof": 1.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 74.1,
+          "idx": 74.6,
           "idxb": 76.0,
           "amostra": 50,
           "mvp": 5,
