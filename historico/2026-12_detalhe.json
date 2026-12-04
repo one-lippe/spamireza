@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T02:00:22.852977Z",
+  "atualizado": "2026-12-04T02:10:17.257276Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -30,7 +30,9 @@
               "nome": "SrNunes",
               "tag": "#2LY8G8Y9",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": null
             },
             {
@@ -142,7 +144,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 2
             }
           ]
         }
@@ -360,7 +362,9 @@
               "nome": "psico raid 01",
               "tag": "#G8C9VLYVC",
               "th": 18,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
