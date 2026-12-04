@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T22:20:20.609541Z",
+  "atualizado": "2026-12-04T22:30:21.416083Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -109,7 +109,9 @@
               "nome": "matias?",
               "tag": "#RCQQUGC9",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 2
             },
             {
@@ -686,7 +688,9 @@
               "nome": "GSAzevedo30 #2",
               "tag": "#29882J2L2",
               "th": 17,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             }
           ]
