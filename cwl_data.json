@@ -1790,9 +1790,9 @@
           "atk": 13
         },
         "eles": {
-          "est": 38,
-          "destr": 45.7,
-          "atk": 14
+          "est": 42,
+          "destr": 51.36666666666667,
+          "atk": 16
         },
         "membros": [
           {
@@ -2096,9 +2096,14 @@
             "th": 18,
             "pos": 23,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "abraão",
@@ -2146,9 +2151,14 @@
                 "destr": 86
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 70,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 70
+              }
+            ]
           },
           {
             "nome": "Gerion",
@@ -2568,9 +2578,9 @@
         "atk": 13
       },
       "eles": {
-        "est": 38,
-        "destr": 45.7,
-        "atk": 14
+        "est": 42,
+        "destr": 51.36666666666667,
+        "atk": 16
       },
       "membros": [
         {
@@ -2874,9 +2884,14 @@
           "th": 18,
           "pos": 23,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "abraão",
@@ -2924,9 +2939,14 @@
               "destr": 86
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 70,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 70
+            }
+          ]
         },
         {
           "nome": "Gerion",
