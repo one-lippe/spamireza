@@ -735,9 +735,9 @@
           "atk": 13
         },
         "eles": {
-          "est": 18,
-          "destr": 46.6,
-          "atk": 9
+          "est": 20,
+          "destr": 52.93333333333333,
+          "atk": 10
         },
         "membros": [
           {
@@ -841,9 +841,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 95,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 95
+              }
+            ]
           },
           {
             "nome": "Renan",
@@ -1188,9 +1193,9 @@
         "atk": 13
       },
       "eles": {
-        "est": 18,
-        "destr": 46.6,
-        "atk": 9
+        "est": 20,
+        "destr": 52.93333333333333,
+        "atk": 10
       },
       "membros": [
         {
@@ -1294,9 +1299,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 95,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 95
+            }
+          ]
         },
         {
           "nome": "Renan",
@@ -1645,9 +1655,9 @@
         "inicio": "20261204T004252.000Z",
         "fim": "20261205T004252.000Z",
         "nos": {
-          "est": 8,
-          "destr": 9.5,
-          "atk": 3
+          "est": 11,
+          "destr": 12.833333333333334,
+          "atk": 4
         },
         "eles": {
           "est": 14,
@@ -1775,7 +1785,12 @@
             "tag": "#P2JCQRPGJ",
             "th": 19,
             "pos": 13,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -2333,9 +2348,9 @@
       "inicio": "20261204T004252.000Z",
       "fim": "20261205T004252.000Z",
       "nos": {
-        "est": 8,
-        "destr": 9.5,
-        "atk": 3
+        "est": 11,
+        "destr": 12.833333333333334,
+        "atk": 4
       },
       "eles": {
         "est": 14,
@@ -2463,7 +2478,12 @@
           "tag": "#P2JCQRPGJ",
           "th": 19,
           "pos": 13,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
