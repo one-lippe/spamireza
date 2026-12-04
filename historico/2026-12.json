@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T16:40:23.854994Z",
+  "atualizado": "2026-12-04T16:50:21.581045Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -65,6 +65,25 @@
           "zona": "—"
         },
         {
+          "n": "Levi_Neiva 2",
+          "tag": "#90GRYGJVP",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 90.1,
+          "idxb": 90.1,
+          "amostra": 100,
+          "mvp": 4,
+          "pos": 4,
+          "zona": "—"
+        },
+        {
           "n": "Nesk",
           "tag": "#99220V0Q8",
           "th": 19,
@@ -80,7 +99,7 @@
           "idxb": 90.1,
           "amostra": 100,
           "mvp": 4,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -99,7 +118,7 @@
           "idxb": 83.2,
           "amostra": 100,
           "mvp": 3,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -118,7 +137,7 @@
           "idxb": 80.2,
           "amostra": 100,
           "mvp": 2,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -137,26 +156,26 @@
           "idxb": 80.2,
           "amostra": 100,
           "mvp": 2,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
-          "n": "Levi_Neiva 2",
-          "tag": "#90GRYGJVP",
+          "n": "Henrique Nerath",
+          "tag": "#2U8P0YQ92",
           "th": 19,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": 33,
-          "sof": 2.0,
+          "atk": 1,
+          "est": 2,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
           "ndef": 1,
-          "seg": 1,
-          "idx": 6.9,
-          "idxb": 6.9,
-          "amostra": 0,
-          "mvp": 1,
-          "pos": 8,
+          "seg": 0,
+          "idx": 64.1,
+          "idxb": 64.1,
+          "amostra": 100,
+          "mvp": 2,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -175,7 +194,7 @@
           "idxb": 6.9,
           "amostra": 0,
           "mvp": 1,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -194,7 +213,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -213,31 +232,12 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
           "n": "Jan",
           "tag": "#2899CRJG",
-          "th": 19,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 1,
-          "seg": 0,
-          "idx": 0.0,
-          "idxb": 0.0,
-          "amostra": 0,
-          "mvp": 0,
-          "pos": 12,
-          "zona": "—"
-        },
-        {
-          "n": "Henrique Nerath",
-          "tag": "#2U8P0YQ92",
           "th": 19,
           "atk": 0,
           "est": 0,
