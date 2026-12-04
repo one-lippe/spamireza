@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T19:50:24.118634Z",
+  "atualizado": "2026-12-04T20:00:28.015809Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -896,25 +896,6 @@
           "zona": "—"
         },
         {
-          "n": "PaiDeFamilia",
-          "tag": "#2GCJ8QC92",
-          "th": 19,
-          "atk": 1,
-          "est": 2,
-          "spa": 2.0,
-          "conf": 100,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 69.4,
-          "idxb": 69.4,
-          "amostra": 100,
-          "mvp": 2,
-          "pos": 15,
-          "zona": "—"
-        },
-        {
           "n": "Líder André 3",
           "tag": "#GY0Q0VRL0",
           "th": 17,
@@ -930,6 +911,25 @@
           "idxb": 67.5,
           "amostra": 100,
           "mvp": 4,
+          "pos": 15,
+          "zona": "—"
+        },
+        {
+          "n": "PaiDeFamilia",
+          "tag": "#2GCJ8QC92",
+          "th": 19,
+          "atk": 1,
+          "est": 2,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 61.5,
+          "idxb": 61.5,
+          "amostra": 100,
+          "mvp": 3,
           "pos": 16,
           "zona": "—"
         },
