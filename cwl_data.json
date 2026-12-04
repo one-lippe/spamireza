@@ -1152,10 +1152,10 @@
             "defesas": []
           },
           {
-            "nome": "SrNunes",
-            "tag": "#2LY8G8Y9",
+            "nome": "KingMpg",
+            "tag": "#22YJPYPCJ",
             "th": 19,
-            "pos": 3,
+            "pos": 2,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -1212,16 +1212,6 @@
             "defesas": []
           },
           {
-            "nome": "SR • C∆iç∆r∆",
-            "tag": "#GL0PRCU9L",
-            "th": 19,
-            "pos": 9,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
-          },
-          {
             "nome": "MAJ0R FiV3",
             "tag": "#QRJL0RGQR",
             "th": 19,
@@ -1256,6 +1246,16 @@
             "tag": "#9LPJP9YPQ",
             "th": 19,
             "pos": 13,
+            "ataques": [],
+            "def_estrelas": null,
+            "def_destr": null,
+            "defesas": []
+          },
+          {
+            "nome": "ＬＵＭＩＮＯＵＳ",
+            "tag": "#2LLYCQPG8",
+            "th": 19,
+            "pos": 14,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -1800,9 +1800,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 48,
-          "destr": 58.03333333333333,
-          "atk": 18
+          "est": 51,
+          "destr": 61.36666666666667,
+          "atk": 19
         },
         "membros": [
           {
@@ -2231,9 +2231,14 @@
             "th": 17,
             "pos": 29,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "psico raid 01",
@@ -2608,9 +2613,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 48,
-        "destr": 58.03333333333333,
-        "atk": 18
+        "est": 51,
+        "destr": 61.36666666666667,
+        "atk": 19
       },
       "membros": [
         {
@@ -3039,9 +3044,14 @@
           "th": 17,
           "pos": 29,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "psico raid 01",
