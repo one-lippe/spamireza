@@ -105,9 +105,9 @@
           "atk": 5
         },
         "eles": {
-          "est": 13,
-          "destr": 30.733333333333334,
-          "atk": 5
+          "est": 15,
+          "destr": 36.8,
+          "atk": 6
         },
         "membros": [
           {
@@ -266,9 +266,14 @@
             "th": 19,
             "pos": 13,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 91,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 91
+              }
+            ]
           },
           {
             "nome": "Psico 2k25",
@@ -498,9 +503,9 @@
         "atk": 5
       },
       "eles": {
-        "est": 13,
-        "destr": 30.733333333333334,
-        "atk": 5
+        "est": 15,
+        "destr": 36.8,
+        "atk": 6
       },
       "membros": [
         {
@@ -659,9 +664,14 @@
           "th": 19,
           "pos": 13,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 91,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 91
+            }
+          ]
         },
         {
           "nome": "Psico 2k25",
@@ -1785,9 +1795,9 @@
         "inicio": "20261204T004252.000Z",
         "fim": "20261205T004252.000Z",
         "nos": {
-          "est": 34,
-          "destr": 40.766666666666666,
-          "atk": 13
+          "est": 37,
+          "destr": 44.1,
+          "atk": 14
         },
         "eles": {
           "est": 48,
@@ -2035,7 +2045,12 @@
             "tag": "#QQQ8VQPL0",
             "th": 18,
             "pos": 18,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -2583,9 +2598,9 @@
       "inicio": "20261204T004252.000Z",
       "fim": "20261205T004252.000Z",
       "nos": {
-        "est": 34,
-        "destr": 40.766666666666666,
-        "atk": 13
+        "est": 37,
+        "destr": 44.1,
+        "atk": 14
       },
       "eles": {
         "est": 48,
@@ -2833,7 +2848,12 @@
           "tag": "#QQQ8VQPL0",
           "th": 18,
           "pos": 18,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
