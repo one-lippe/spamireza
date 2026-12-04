@@ -105,9 +105,9 @@
           "atk": 5
         },
         "eles": {
-          "est": 15,
-          "destr": 36.8,
-          "atk": 6
+          "est": 18,
+          "destr": 43.46666666666667,
+          "atk": 7
         },
         "membros": [
           {
@@ -231,9 +231,14 @@
             "th": 19,
             "pos": 10,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Nesk",
@@ -503,9 +508,9 @@
         "atk": 5
       },
       "eles": {
-        "est": 15,
-        "destr": 36.8,
-        "atk": 6
+        "est": 18,
+        "destr": 43.46666666666667,
+        "atk": 7
       },
       "membros": [
         {
@@ -629,9 +634,14 @@
           "th": 19,
           "pos": 10,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Nesk",
@@ -825,9 +835,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 27,
-          "destr": 68.8,
-          "atk": 13
+          "est": 29,
+          "destr": 72.46666666666667,
+          "atk": 14
         },
         "membros": [
           {
@@ -981,9 +991,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 55,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 55
+              }
+            ]
           },
           {
             "nome": "LSWRTH",
@@ -1308,9 +1323,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 27,
-        "destr": 68.8,
-        "atk": 13
+        "est": 29,
+        "destr": 72.46666666666667,
+        "atk": 14
       },
       "membros": [
         {
@@ -1464,9 +1479,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 55,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 55
+            }
+          ]
         },
         {
           "nome": "LSWRTH",
@@ -1800,9 +1820,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 51,
-          "destr": 61.36666666666667,
-          "atk": 19
+          "est": 54,
+          "destr": 64.7,
+          "atk": 20
         },
         "membros": [
           {
@@ -1896,9 +1916,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "♣DnF◆",
@@ -2613,9 +2638,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 51,
-        "destr": 61.36666666666667,
-        "atk": 19
+        "est": 54,
+        "destr": 64.7,
+        "atk": 20
       },
       "membros": [
         {
@@ -2709,9 +2734,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "♣DnF◆",
