@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T15:00:27.035804Z",
+  "atualizado": "2026-12-04T15:10:22.176636Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -122,6 +122,25 @@
           "zona": "—"
         },
         {
+          "n": "Nesk",
+          "tag": "#99220V0Q8",
+          "th": 19,
+          "atk": 0,
+          "est": 0,
+          "spa": 0,
+          "conf": 0,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 6.9,
+          "idxb": 6.9,
+          "amostra": 0,
+          "mvp": 1,
+          "pos": 7,
+          "zona": "—"
+        },
+        {
           "n": "marinaul war",
           "tag": "#8GGCQPYP",
           "th": 19,
@@ -137,7 +156,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -156,7 +175,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -175,7 +194,7 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -194,31 +213,12 @@
           "idxb": 0.0,
           "amostra": 0,
           "mvp": 0,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
           "n": "Coyote 171 × 戦備",
           "tag": "#Y08CR0PQU",
-          "th": 19,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 0.0,
-          "idxb": 0.0,
-          "amostra": 0,
-          "mvp": 0,
-          "pos": 11,
-          "zona": "—"
-        },
-        {
-          "n": "Nesk",
-          "tag": "#99220V0Q8",
           "th": 19,
           "atk": 0,
           "est": 0,
@@ -668,28 +668,28 @@
           "zona": "—"
         },
         {
-          "n": "Gerion",
-          "tag": "#YP9L000LG",
-          "th": 17,
+          "n": "irmão do jorel",
+          "tag": "#P2JCQRPGJ",
+          "th": 19,
           "atk": 1,
           "est": 3,
           "spa": 3.0,
           "conf": 100,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
           "seg": 0,
-          "idx": 90.0,
-          "idxb": 90.0,
+          "idx": 72.0,
+          "idxb": 72.0,
           "amostra": 100,
           "mvp": 3,
           "pos": 5,
           "zona": "—"
         },
         {
-          "n": "irmão do jorel",
-          "tag": "#P2JCQRPGJ",
-          "th": 19,
+          "n": "·Holtser Ω",
+          "tag": "#8GG88V2PU",
+          "th": 17,
           "atk": 1,
           "est": 3,
           "spa": 3.0,
@@ -706,8 +706,8 @@
           "zona": "—"
         },
         {
-          "n": "·Holtser Ω",
-          "tag": "#8GG88V2PU",
+          "n": "Gerion",
+          "tag": "#YP9L000LG",
           "th": 17,
           "atk": 1,
           "est": 3,
