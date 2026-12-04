@@ -1630,9 +1630,9 @@
           "atk": 3
         },
         "eles": {
-          "est": 3,
-          "destr": 3.3333333333333335,
-          "atk": 1
+          "est": 4,
+          "destr": 6.533333333333333,
+          "atk": 2
         },
         "membros": [
           {
@@ -1786,9 +1786,14 @@
             "th": 18,
             "pos": 16,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 96,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 96
+              }
+            ]
           },
           {
             "nome": "100%War_⚡Slash⚡",
@@ -2293,9 +2298,9 @@
         "atk": 3
       },
       "eles": {
-        "est": 3,
-        "destr": 3.3333333333333335,
-        "atk": 1
+        "est": 4,
+        "destr": 6.533333333333333,
+        "atk": 2
       },
       "membros": [
         {
@@ -2449,9 +2454,14 @@
           "th": 18,
           "pos": 16,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 96,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 96
+            }
+          ]
         },
         {
           "nome": "100%War_⚡Slash⚡",
