@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-04T02:10:17.256222Z",
+  "atualizado": "2026-12-04T02:20:17.437986Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -109,25 +109,6 @@
           "zona": "—"
         },
         {
-          "n": "LSWRTH",
-          "tag": "#YVU0L88P",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 100,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 94.0,
-          "idxb": 94.0,
-          "amostra": 100,
-          "mvp": 3,
-          "pos": 6,
-          "zona": "—"
-        },
-        {
           "n": "SR • Dog Crazy",
           "tag": "#9LPJP9YPQ",
           "th": 19,
@@ -143,7 +124,7 @@
           "idxb": 94.0,
           "amostra": 100,
           "mvp": 3,
-          "pos": 7,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -162,6 +143,25 @@
           "idxb": 94.0,
           "amostra": 100,
           "mvp": 3,
+          "pos": 7,
+          "zona": "—"
+        },
+        {
+          "n": "LSWRTH",
+          "tag": "#YVU0L88P",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 67,
+          "sof": 1.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 87.7,
+          "idxb": 87.7,
+          "amostra": 100,
+          "mvp": 5,
           "pos": 8,
           "zona": "—"
         },
