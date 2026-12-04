@@ -105,9 +105,9 @@
           "atk": 10
         },
         "eles": {
-          "est": 21,
-          "destr": 50.13333333333333,
-          "atk": 8
+          "est": 23,
+          "destr": 54.86666666666667,
+          "atk": 9
         },
         "membros": [
           {
@@ -216,9 +216,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 71,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 71
+              }
+            ]
           },
           {
             "nome": "Henrique Nerath",
@@ -538,9 +543,9 @@
         "atk": 10
       },
       "eles": {
-        "est": 21,
-        "destr": 50.13333333333333,
-        "atk": 8
+        "est": 23,
+        "destr": 54.86666666666667,
+        "atk": 9
       },
       "membros": [
         {
@@ -649,9 +654,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 71,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 71
+            }
+          ]
         },
         {
           "nome": "Henrique Nerath",
@@ -1211,9 +1221,9 @@
           "atk": 3
         },
         "eles": {
-          "est": 3,
-          "destr": 6.666666666666667,
-          "atk": 1
+          "est": 6,
+          "destr": 13.333333333333334,
+          "atk": 2
         },
         "membros": [
           {
@@ -1372,9 +1382,14 @@
             "th": 19,
             "pos": 16,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Darth Revan",
@@ -1574,9 +1589,9 @@
         "atk": 3
       },
       "eles": {
-        "est": 3,
-        "destr": 6.666666666666667,
-        "atk": 1
+        "est": 6,
+        "destr": 13.333333333333334,
+        "atk": 2
       },
       "membros": [
         {
@@ -1735,9 +1750,14 @@
           "th": 19,
           "pos": 16,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Darth Revan",
@@ -1946,9 +1966,9 @@
           "atk": 19
         },
         "eles": {
-          "est": 60,
-          "destr": 72.53333333333333,
-          "atk": 23
+          "est": 62,
+          "destr": 74.83333333333333,
+          "atk": 24
         },
         "membros": [
           {
@@ -2102,9 +2122,14 @@
             "th": 19,
             "pos": 10,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 69,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 69
+              }
+            ]
           },
           {
             "nome": "KingOfBilada™",
@@ -2799,9 +2824,9 @@
         "atk": 19
       },
       "eles": {
-        "est": 60,
-        "destr": 72.53333333333333,
-        "atk": 23
+        "est": 62,
+        "destr": 74.83333333333333,
+        "atk": 24
       },
       "membros": [
         {
@@ -2955,9 +2980,14 @@
           "th": 19,
           "pos": 10,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 69,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 69
+            }
+          ]
         },
         {
           "nome": "KingOfBilada™",
