@@ -544,9 +544,9 @@
           "atk": 13
         },
         "eles": {
-          "est": 13,
-          "destr": 30.666666666666668,
-          "atk": 6
+          "est": 14,
+          "destr": 34.733333333333334,
+          "atk": 7
         },
         "membros": [
           {
@@ -580,9 +580,14 @@
                 "destr": 99
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 61,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 61
+              }
+            ]
           },
           {
             "nome": "tozim",
@@ -982,9 +987,9 @@
         "atk": 13
       },
       "eles": {
-        "est": 13,
-        "destr": 30.666666666666668,
-        "atk": 6
+        "est": 14,
+        "destr": 34.733333333333334,
+        "atk": 7
       },
       "membros": [
         {
@@ -1018,9 +1023,14 @@
               "destr": 99
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 61,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 61
+            }
+          ]
         },
         {
           "nome": "tozim",
