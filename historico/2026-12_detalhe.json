@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T15:30:19.486601Z",
+  "atualizado": "2026-12-05T15:40:21.848794Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1042,7 +1042,9 @@
               "nome": "abraão",
               "tag": "#PCGCJRLRJ",
               "th": 18,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 3
             },
             {
