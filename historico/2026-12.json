@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T06:50:16.619355Z",
+  "atualizado": "2026-12-05T07:00:21.948717Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -198,25 +198,6 @@
           "zona": "—"
         },
         {
-          "n": "dvnly",
-          "tag": "#QR2JLQ2RR",
-          "th": 19,
-          "atk": 1,
-          "est": 2,
-          "spa": 2.0,
-          "conf": 100,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 80.2,
-          "idxb": 80.2,
-          "amostra": 100,
-          "mvp": 2,
-          "pos": 11,
-          "zona": "—"
-        },
-        {
           "n": "SR • InTheDark☆",
           "tag": "#PQRRG2YCP",
           "th": 19,
@@ -232,7 +213,7 @@
           "idxb": 64.1,
           "amostra": 100,
           "mvp": 2,
-          "pos": 12,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -251,7 +232,7 @@
           "idxb": 64.1,
           "amostra": 100,
           "mvp": 2,
-          "pos": 13,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -270,12 +251,31 @@
           "idxb": 64.1,
           "amostra": 100,
           "mvp": 2,
-          "pos": 14,
+          "pos": 13,
           "zona": "—"
         },
         {
           "n": "Psico 2k25",
           "tag": "#Q2UJJ89VG",
+          "th": 19,
+          "atk": 1,
+          "est": 2,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
+          "seg": 0,
+          "idx": 64.1,
+          "idxb": 64.1,
+          "amostra": 100,
+          "mvp": 2,
+          "pos": 14,
+          "zona": "—"
+        },
+        {
+          "n": "dvnly",
+          "tag": "#QR2JLQ2RR",
           "th": 19,
           "atk": 1,
           "est": 2,
@@ -1152,7 +1152,7 @@
           "conf": 50,
           "def": 0,
           "sof": 3.0,
-          "ndef": 1,
+          "ndef": 2,
           "seg": 0,
           "idx": 44.2,
           "idxb": 44.2,
