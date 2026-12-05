@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T20:50:18.449512Z",
+  "atualizado": "2026-12-05T21:00:24.897518Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -368,7 +368,7 @@
           "sof": 1.5,
           "ndef": 2,
           "seg": 2,
-          "idx": 82.6,
+          "idx": 82.5,
           "idxb": 84.6,
           "amostra": 67,
           "mvp": 9,
@@ -395,6 +395,25 @@
           "zona": "—"
         },
         {
+          "n": "Darth Revan",
+          "tag": "#8R280VRCQ",
+          "th": 19,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 78.3,
+          "idxb": 78.3,
+          "amostra": 100,
+          "mvp": 10,
+          "pos": 4,
+          "zona": "—"
+        },
+        {
           "n": "LSWRTH",
           "tag": "#YVU0L88P",
           "th": 19,
@@ -410,7 +429,7 @@
           "idxb": 76.8,
           "amostra": 67,
           "mvp": 9,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -429,7 +448,7 @@
           "idxb": 75.2,
           "amostra": 100,
           "mvp": 9,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -448,31 +467,12 @@
           "idxb": 72.6,
           "amostra": 100,
           "mvp": 9,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
           "n": "Coyote 157 × 戦備",
           "tag": "#G0GGQRP9V",
-          "th": 19,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 67,
-          "def": 17,
-          "sof": 2.5,
-          "ndef": 2,
-          "seg": 1,
-          "idx": 70.5,
-          "idxb": 70.5,
-          "amostra": 67,
-          "mvp": 7,
-          "pos": 7,
-          "zona": "—"
-        },
-        {
-          "n": "Darth Revan",
-          "tag": "#8R280VRCQ",
           "th": 19,
           "atk": 2,
           "est": 6,
