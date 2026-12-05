@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T17:50:21.240241Z",
+  "atualizado": "2026-12-05T18:00:27.394417Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -490,25 +490,6 @@
           "zona": "—"
         },
         {
-          "n": "ＬＵＭＩＮＯＵＳ",
-          "tag": "#2LLYCQPG8",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 33,
-          "sof": 2.0,
-          "ndef": 1,
-          "seg": 1,
-          "idx": 69.7,
-          "idxb": 69.7,
-          "amostra": 33,
-          "mvp": 4,
-          "pos": 9,
-          "zona": "—"
-        },
-        {
           "n": "MAJ0R FiV3",
           "tag": "#QRJL0RGQR",
           "th": 19,
@@ -524,7 +505,7 @@
           "idxb": 69.5,
           "amostra": 67,
           "mvp": 7,
-          "pos": 10,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -543,7 +524,7 @@
           "idxb": 69.5,
           "amostra": 67,
           "mvp": 7,
-          "pos": 11,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -562,7 +543,7 @@
           "idxb": 67.4,
           "amostra": 67,
           "mvp": 6,
-          "pos": 12,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -581,7 +562,7 @@
           "idxb": 67.4,
           "amostra": 67,
           "mvp": 6,
-          "pos": 13,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -600,7 +581,7 @@
           "idxb": 67.4,
           "amostra": 67,
           "mvp": 6,
-          "pos": 14,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -619,6 +600,25 @@
           "idxb": 66.6,
           "amostra": 67,
           "mvp": 5,
+          "pos": 14,
+          "zona": "—"
+        },
+        {
+          "n": "ＬＵＭＩＮＯＵＳ",
+          "tag": "#2LLYCQPG8",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 50,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 66.6,
+          "idxb": 66.6,
+          "amostra": 33,
+          "mvp": 4,
           "pos": 15,
           "zona": "—"
         },
@@ -668,25 +668,6 @@
       "mode": "rank",
       "rank": [
         {
-          "n": "100%War_⚡Slash⚡",
-          "tag": "#8PURGU2YG",
-          "th": 18,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 100,
-          "def": null,
-          "sof": null,
-          "ndef": 0,
-          "seg": 0,
-          "idx": 90.0,
-          "idxb": 90.0,
-          "amostra": 100,
-          "mvp": 6,
-          "pos": 1,
-          "zona": "—"
-        },
-        {
           "n": "♣️Dorindo Sena♣",
           "tag": "#8Y9V2QQ82",
           "th": 18,
@@ -702,7 +683,7 @@
           "idxb": 81.0,
           "amostra": 100,
           "mvp": 9,
-          "pos": 2,
+          "pos": 1,
           "zona": "—"
         },
         {
@@ -721,7 +702,7 @@
           "idxb": 81.0,
           "amostra": 100,
           "mvp": 9,
-          "pos": 3,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -740,7 +721,7 @@
           "idxb": 81.0,
           "amostra": 100,
           "mvp": 9,
-          "pos": 4,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -759,7 +740,7 @@
           "idxb": 75.0,
           "amostra": 100,
           "mvp": 7,
-          "pos": 5,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -778,7 +759,7 @@
           "idxb": 75.0,
           "amostra": 100,
           "mvp": 7,
-          "pos": 6,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -797,13 +778,32 @@
           "idxb": 72.0,
           "amostra": 100,
           "mvp": 6,
-          "pos": 7,
+          "pos": 6,
           "zona": "—"
         },
         {
           "n": "Reikan",
           "tag": "#GJYRCJ0PR",
           "th": 19,
+          "atk": 2,
+          "est": 6,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
+          "seg": 0,
+          "idx": 72.0,
+          "idxb": 72.0,
+          "amostra": 100,
+          "mvp": 6,
+          "pos": 7,
+          "zona": "—"
+        },
+        {
+          "n": "100%War_⚡Slash⚡",
+          "tag": "#8PURGU2YG",
+          "th": 18,
           "atk": 2,
           "est": 6,
           "spa": 3.0,
@@ -869,7 +869,7 @@
           "sof": 1.5,
           "ndef": 2,
           "seg": 2,
-          "idx": 67.7,
+          "idx": 67.4,
           "idxb": 69.8,
           "amostra": 50,
           "mvp": 6,
@@ -926,7 +926,7 @@
           "sof": 2.0,
           "ndef": 2,
           "seg": 1,
-          "idx": 66.2,
+          "idx": 65.9,
           "idxb": 66.8,
           "amostra": 50,
           "mvp": 5,
@@ -991,25 +991,6 @@
           "zona": "—"
         },
         {
-          "n": "Lider André 2",
-          "tag": "#L9GRLYGVQ",
-          "th": 18,
-          "atk": 2,
-          "est": 4,
-          "spa": 2.0,
-          "conf": 100,
-          "def": 33,
-          "sof": 2.0,
-          "ndef": 1,
-          "seg": 1,
-          "idx": 61.5,
-          "idxb": 61.5,
-          "amostra": 100,
-          "mvp": 5,
-          "pos": 18,
-          "zona": "—"
-        },
-        {
           "n": "Líder André 3",
           "tag": "#GY0Q0VRL0",
           "th": 17,
@@ -1025,7 +1006,7 @@
           "idxb": 61.5,
           "amostra": 100,
           "mvp": 7,
-          "pos": 19,
+          "pos": 18,
           "zona": "—"
         },
         {
@@ -1044,7 +1025,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 20,
+          "pos": 19,
           "zona": "—"
         },
         {
@@ -1063,7 +1044,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 21,
+          "pos": 20,
           "zona": "—"
         },
         {
@@ -1082,7 +1063,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 22,
+          "pos": 21,
           "zona": "—"
         },
         {
@@ -1101,7 +1082,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 23,
+          "pos": 22,
           "zona": "—"
         },
         {
@@ -1120,7 +1101,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 24,
+          "pos": 23,
           "zona": "—"
         },
         {
@@ -1139,6 +1120,25 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
+          "pos": 24,
+          "zona": "—"
+        },
+        {
+          "n": "Lider André 2",
+          "tag": "#L9GRLYGVQ",
+          "th": 18,
+          "atk": 2,
+          "est": 4,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 58.5,
+          "idxb": 58.5,
+          "amostra": 100,
+          "mvp": 5,
           "pos": 25,
           "zona": "—"
         },

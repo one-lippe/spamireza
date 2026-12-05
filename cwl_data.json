@@ -1893,9 +1893,9 @@
           "atk": 2
         },
         "eles": {
-          "est": 16,
-          "destr": 38.666666666666664,
-          "atk": 6
+          "est": 19,
+          "destr": 45.333333333333336,
+          "atk": 7
         },
         "membros": [
           {
@@ -2049,9 +2049,14 @@
             "th": 19,
             "pos": 13,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Ligeirinh0xD",
@@ -2276,9 +2281,9 @@
         "atk": 2
       },
       "eles": {
-        "est": 16,
-        "destr": 38.666666666666664,
-        "atk": 6
+        "est": 19,
+        "destr": 45.333333333333336,
+        "atk": 7
       },
       "membros": [
         {
@@ -2432,9 +2437,14 @@
           "th": 19,
           "pos": 13,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Ligeirinh0xD",
@@ -3283,9 +3293,9 @@
           "atk": 18
         },
         "eles": {
-          "est": 72,
-          "destr": 86.86666666666666,
-          "atk": 27
+          "est": 78,
+          "destr": 93.53333333333333,
+          "atk": 29
         },
         "membros": [
           {
@@ -3549,9 +3559,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "F4KER",
@@ -3604,9 +3619,14 @@
                 "destr": 90
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Jan™",
@@ -4151,9 +4171,9 @@
         "atk": 18
       },
       "eles": {
-        "est": 72,
-        "destr": 86.86666666666666,
-        "atk": 27
+        "est": 78,
+        "destr": 93.53333333333333,
+        "atk": 29
       },
       "membros": [
         {
@@ -4417,9 +4437,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "F4KER",
@@ -4472,9 +4497,14 @@
               "destr": 90
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Jan™",
