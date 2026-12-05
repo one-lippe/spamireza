@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T12:40:22.195234Z",
+  "atualizado": "2026-12-05T12:50:19.463482Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -425,7 +425,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 79.2,
+          "idx": 79.1,
           "idxb": 81.5,
           "amostra": 50,
           "mvp": 4,
@@ -444,7 +444,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 79.2,
+          "idx": 79.1,
           "idxb": 81.5,
           "amostra": 50,
           "mvp": 4,
@@ -509,25 +509,6 @@
           "zona": "—"
         },
         {
-          "n": "LSWRTH",
-          "tag": "#YVU0L88P",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 67,
-          "sof": 1.0,
-          "ndef": 1,
-          "seg": 1,
-          "idx": 76.0,
-          "idxb": 76.0,
-          "amostra": 50,
-          "mvp": 5,
-          "pos": 10,
-          "zona": "—"
-        },
-        {
           "n": "SR • Giovanelli",
           "tag": "#PJ0YJLGJ",
           "th": 19,
@@ -543,7 +524,7 @@
           "idxb": 75.2,
           "amostra": 100,
           "mvp": 6,
-          "pos": 11,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -562,7 +543,7 @@
           "idxb": 75.2,
           "amostra": 100,
           "mvp": 6,
-          "pos": 12,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -580,6 +561,25 @@
           "idx": 75.2,
           "idxb": 75.2,
           "amostra": 100,
+          "mvp": 6,
+          "pos": 12,
+          "zona": "—"
+        },
+        {
+          "n": "LSWRTH",
+          "tag": "#YVU0L88P",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 50,
+          "def": 50,
+          "sof": 1.5,
+          "ndef": 2,
+          "seg": 2,
+          "idx": 72.8,
+          "idxb": 72.8,
+          "amostra": 50,
           "mvp": 6,
           "pos": 13,
           "zona": "—"
@@ -651,7 +651,7 @@
           "conf": 100,
           "def": 0,
           "sof": 3.0,
-          "ndef": 1,
+          "ndef": 2,
           "seg": 0,
           "idx": 66.6,
           "idxb": 66.6,
@@ -820,6 +820,25 @@
           "zona": "—"
         },
         {
+          "n": "SR • Eduhh",
+          "tag": "#2Q9RYUCCP",
+          "th": 19,
+          "atk": 2,
+          "est": 5,
+          "spa": 2.5,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 69.8,
+          "idxb": 69.8,
+          "amostra": 100,
+          "mvp": 6,
+          "pos": 9,
+          "zona": "—"
+        },
+        {
           "n": "PaiDeFamilia",
           "tag": "#2GCJ8QC92",
           "th": 19,
@@ -835,31 +854,12 @@
           "idxb": 66.8,
           "amostra": 100,
           "mvp": 6,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
           "n": "SR•InTheDark II",
           "tag": "#Q9PL0CUU",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 33,
-          "sof": 2.0,
-          "ndef": 1,
-          "seg": 1,
-          "idx": 65.4,
-          "idxb": 66.8,
-          "amostra": 50,
-          "mvp": 4,
-          "pos": 10,
-          "zona": "—"
-        },
-        {
-          "n": "SR • Eduhh",
-          "tag": "#2Q9RYUCCP",
           "th": 19,
           "atk": 1,
           "est": 3,
