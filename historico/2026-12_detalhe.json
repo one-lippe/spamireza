@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T17:20:22.995574Z",
+  "atualizado": "2026-12-05T17:30:25.179790Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -610,7 +610,9 @@
               "nome": "Renan",
               "tag": "#QLRGC8GQ",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
@@ -634,7 +636,7 @@
               "tag": "#GL0PRCU9L",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 1
             },
             {
               "nome": "MAJ0R FiV3",
@@ -676,7 +678,7 @@
               "tag": "#YJ2JLPQGR",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "Darth Revan",
