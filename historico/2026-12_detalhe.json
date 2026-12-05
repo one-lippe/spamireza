@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T13:50:20.267313Z",
+  "atualizado": "2026-12-05T14:00:34.580791Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -238,7 +238,7 @@
               "atk": [
                 1
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "Psico 2k25",
@@ -517,7 +517,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR • Dog Crazy",
@@ -899,7 +899,9 @@
               "nome": "Reikan",
               "tag": "#GJYRCJ0PR",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {

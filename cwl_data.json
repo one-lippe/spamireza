@@ -426,9 +426,9 @@
           "atk": 6
         },
         "eles": {
-          "est": 18,
-          "destr": 42.93333333333333,
-          "atk": 7
+          "est": 21,
+          "destr": 49.6,
+          "atk": 8
         },
         "membros": [
           {
@@ -577,9 +577,14 @@
                 "destr": 88
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Psico 2k25",
@@ -834,9 +839,9 @@
         "atk": 6
       },
       "eles": {
-        "est": 18,
-        "destr": 42.93333333333333,
-        "atk": 7
+        "est": 21,
+        "destr": 49.6,
+        "atk": 8
       },
       "membros": [
         {
@@ -985,9 +990,14 @@
               "destr": 88
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Psico 2k25",
@@ -1482,9 +1492,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 28,
-          "destr": 70.93333333333334,
-          "atk": 11
+          "est": 31,
+          "destr": 77.6,
+          "atk": 12
         },
         "membros": [
           {
@@ -1663,9 +1673,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • Dog Crazy",
@@ -1799,20 +1814,20 @@
             "defesas": []
           },
           {
-            "nome": "KingMpg",
-            "tag": "#22YJPYPCJ",
+            "nome": "SrNunes",
+            "tag": "#2LY8G8Y9",
             "th": 19,
-            "pos": 3,
+            "pos": 2,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
           },
           {
-            "nome": "tozim",
-            "tag": "#9G22U9U2Y",
+            "nome": "KingMpg",
+            "tag": "#22YJPYPCJ",
             "th": 19,
-            "pos": 4,
+            "pos": 3,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -1859,6 +1874,16 @@
             "defesas": []
           },
           {
+            "nome": "SR • C∆iç∆r∆",
+            "tag": "#GL0PRCU9L",
+            "th": 19,
+            "pos": 9,
+            "ataques": [],
+            "def_estrelas": null,
+            "def_destr": null,
+            "defesas": []
+          },
+          {
             "nome": "MAJ0R FiV3",
             "tag": "#QRJL0RGQR",
             "th": 19,
@@ -1893,16 +1918,6 @@
             "tag": "#2LLYCQPG8",
             "th": 19,
             "pos": 13,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
-          },
-          {
-            "nome": "SR • Dog Crazy",
-            "tag": "#9LPJP9YPQ",
-            "th": 19,
-            "pos": 14,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -1955,9 +1970,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 28,
-        "destr": 70.93333333333334,
-        "atk": 11
+        "est": 31,
+        "destr": 77.6,
+        "atk": 12
       },
       "membros": [
         {
@@ -2136,9 +2151,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • Dog Crazy",
@@ -3047,9 +3067,9 @@
         "inicio": "20261205T004259.000Z",
         "fim": "20261206T004259.000Z",
         "nos": {
-          "est": 38,
-          "destr": 47.5,
-          "atk": 15
+          "est": 41,
+          "destr": 50.833333333333336,
+          "atk": 16
         },
         "eles": {
           "est": 49,
@@ -3147,7 +3167,12 @@
             "tag": "#GJYRCJ0PR",
             "th": 19,
             "pos": 6,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -3855,9 +3880,9 @@
       "inicio": "20261205T004259.000Z",
       "fim": "20261206T004259.000Z",
       "nos": {
-        "est": 38,
-        "destr": 47.5,
-        "atk": 15
+        "est": 41,
+        "destr": 50.833333333333336,
+        "atk": 16
       },
       "eles": {
         "est": 49,
@@ -3955,7 +3980,12 @@
           "tag": "#GJYRCJ0PR",
           "th": 19,
           "pos": 6,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
