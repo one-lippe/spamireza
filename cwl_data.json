@@ -3052,9 +3052,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 43,
-          "destr": 51.833333333333336,
-          "atk": 16
+          "est": 49,
+          "destr": 58.5,
+          "atk": 18
         },
         "membros": [
           {
@@ -3118,9 +3118,14 @@
                 "destr": 83
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR . Kcatoyo",
@@ -3153,9 +3158,14 @@
             "th": 19,
             "pos": 8,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "♣DnF◆",
@@ -3850,9 +3860,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 43,
-        "destr": 51.833333333333336,
-        "atk": 16
+        "est": 49,
+        "destr": 58.5,
+        "atk": 18
       },
       "membros": [
         {
@@ -3916,9 +3926,14 @@
               "destr": 83
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR . Kcatoyo",
@@ -3951,9 +3966,14 @@
           "th": 19,
           "pos": 8,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "♣DnF◆",
