@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T04:30:27.611400Z",
+  "atualizado": "2026-12-05T04:40:16.396599Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -793,7 +793,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 65.2,
+          "idx": 65.1,
           "idxb": 66.8,
           "amostra": 50,
           "mvp": 4,
@@ -812,7 +812,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 65.2,
+          "idx": 65.1,
           "idxb": 66.8,
           "amostra": 50,
           "mvp": 4,
@@ -831,11 +831,30 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 65.2,
+          "idx": 65.1,
           "idxb": 66.8,
           "amostra": 50,
           "mvp": 4,
           "pos": 11,
+          "zona": "—"
+        },
+        {
+          "n": "PaulinhoPH",
+          "tag": "#GVLGQ098",
+          "th": 18,
+          "atk": 2,
+          "est": 5,
+          "spa": 2.5,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
+          "seg": 0,
+          "idx": 63.8,
+          "idxb": 63.8,
+          "amostra": 100,
+          "mvp": 5,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -854,7 +873,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -873,7 +892,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -892,7 +911,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -911,7 +930,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 15,
+          "pos": 16,
           "zona": "—"
         },
         {
@@ -930,31 +949,12 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 16,
+          "pos": 17,
           "zona": "—"
         },
         {
           "n": "Jan™",
           "tag": "#CJV9G22Q",
-          "th": 18,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 1,
-          "seg": 0,
-          "idx": 60.8,
-          "idxb": 60.8,
-          "amostra": 50,
-          "mvp": 3,
-          "pos": 17,
-          "zona": "—"
-        },
-        {
-          "n": "PaulinhoPH",
-          "tag": "#GVLGQ098",
           "th": 18,
           "atk": 1,
           "est": 3,
@@ -1010,25 +1010,6 @@
           "zona": "—"
         },
         {
-          "n": "Gerion",
-          "tag": "#YP9L000LG",
-          "th": 17,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 2,
-          "seg": 0,
-          "idx": 60.8,
-          "idxb": 60.8,
-          "amostra": 50,
-          "mvp": 3,
-          "pos": 21,
-          "zona": "—"
-        },
-        {
           "n": "SR • JotaErre",
           "tag": "#GRUG8UQGV",
           "th": 17,
@@ -1044,7 +1025,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 22,
+          "pos": 21,
           "zona": "—"
         },
         {
@@ -1063,6 +1044,25 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
+          "pos": 22,
+          "zona": "—"
+        },
+        {
+          "n": "Gerion",
+          "tag": "#YP9L000LG",
+          "th": 17,
+          "atk": 2,
+          "est": 4,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 2,
+          "seg": 0,
+          "idx": 55.5,
+          "idxb": 55.5,
+          "amostra": 100,
+          "mvp": 4,
           "pos": 23,
           "zona": "—"
         },
