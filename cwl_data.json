@@ -3047,9 +3047,9 @@
         "inicio": "20261205T004259.000Z",
         "fim": "20261206T004259.000Z",
         "nos": {
-          "est": 32,
-          "destr": 39.13333333333333,
-          "atk": 12
+          "est": 38,
+          "destr": 47.5,
+          "atk": 15
         },
         "eles": {
           "est": 37,
@@ -3107,7 +3107,12 @@
             "tag": "#20UUPGPCV",
             "th": 19,
             "pos": 4,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 83
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -3312,7 +3317,12 @@
             "tag": "#L9GRLYGVQ",
             "th": 18,
             "pos": 20,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 90
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -3407,7 +3417,12 @@
             "tag": "#GY0Q0VRL0",
             "th": 17,
             "pos": 26,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 78
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -3820,9 +3835,9 @@
       "inicio": "20261205T004259.000Z",
       "fim": "20261206T004259.000Z",
       "nos": {
-        "est": 32,
-        "destr": 39.13333333333333,
-        "atk": 12
+        "est": 38,
+        "destr": 47.5,
+        "atk": 15
       },
       "eles": {
         "est": 37,
@@ -3880,7 +3895,12 @@
           "tag": "#20UUPGPCV",
           "th": 19,
           "pos": 4,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 83
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -4085,7 +4105,12 @@
           "tag": "#L9GRLYGVQ",
           "th": 18,
           "pos": 20,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 90
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -4180,7 +4205,12 @@
           "tag": "#GY0Q0VRL0",
           "th": 17,
           "pos": 26,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 78
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
