@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T21:20:21.495694Z",
+  "atualizado": "2026-12-05T21:30:23.787219Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -27,6 +27,25 @@
           "zona": "—"
         },
         {
+          "n": "Jan",
+          "tag": "#2899CRJG",
+          "th": 19,
+          "atk": 2,
+          "est": 6,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 86.7,
+          "idxb": 86.7,
+          "amostra": 100,
+          "mvp": 7,
+          "pos": 2,
+          "zona": "—"
+        },
+        {
           "n": "matias?",
           "tag": "#RCQQUGC9",
           "th": 19,
@@ -42,7 +61,7 @@
           "idxb": 80.6,
           "amostra": 100,
           "mvp": 7,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -61,7 +80,7 @@
           "idxb": 77.1,
           "amostra": 100,
           "mvp": 6,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -80,7 +99,7 @@
           "idxb": 77.1,
           "amostra": 100,
           "mvp": 6,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -99,25 +118,6 @@
           "idxb": 73.7,
           "amostra": 100,
           "mvp": 5,
-          "pos": 5,
-          "zona": "—"
-        },
-        {
-          "n": "Jan",
-          "tag": "#2899CRJG",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 17,
-          "sof": 2.5,
-          "ndef": 2,
-          "seg": 1,
-          "idx": 71.8,
-          "idxb": 73.7,
-          "amostra": 50,
-          "mvp": 4,
           "pos": 6,
           "zona": "—"
         },
@@ -133,7 +133,7 @@
           "sof": 2.5,
           "ndef": 2,
           "seg": 1,
-          "idx": 71.8,
+          "idx": 72.2,
           "idxb": 73.7,
           "amostra": 50,
           "mvp": 4,
@@ -152,7 +152,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 70.5,
+          "idx": 70.9,
           "idxb": 71.1,
           "amostra": 50,
           "mvp": 3,
@@ -171,7 +171,7 @@
           "sof": 3.0,
           "ndef": 2,
           "seg": 0,
-          "idx": 70.0,
+          "idx": 70.2,
           "idxb": 70.2,
           "amostra": 50,
           "mvp": 3,
@@ -190,7 +190,7 @@
           "sof": 3.0,
           "ndef": 2,
           "seg": 0,
-          "idx": 70.0,
+          "idx": 70.2,
           "idxb": 70.2,
           "amostra": 50,
           "mvp": 3,
@@ -209,7 +209,7 @@
           "sof": 3.0,
           "ndef": 2,
           "seg": 0,
-          "idx": 70.0,
+          "idx": 70.2,
           "idxb": 70.2,
           "amostra": 50,
           "mvp": 3,

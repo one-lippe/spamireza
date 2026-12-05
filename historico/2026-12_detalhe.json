@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T21:20:21.497385Z",
+  "atualizado": "2026-12-05T21:30:23.788969Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -202,7 +202,9 @@
               "nome": "Jan",
               "tag": "#2899CRJG",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 2
             },
             {
