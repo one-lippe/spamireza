@@ -426,9 +426,9 @@
           "atk": 9
         },
         "eles": {
-          "est": 32,
-          "destr": 75.33333333333333,
-          "atk": 12
+          "est": 37,
+          "destr": 87.2,
+          "atk": 14
         },
         "membros": [
           {
@@ -512,9 +512,14 @@
                 "destr": 83
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 78,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 78
+              }
+            ]
           },
           {
             "nome": "Jan",
@@ -542,9 +547,14 @@
                 "destr": 55
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Henrique Nerath",
@@ -874,9 +884,9 @@
         "atk": 9
       },
       "eles": {
-        "est": 32,
-        "destr": 75.33333333333333,
-        "atk": 12
+        "est": 37,
+        "destr": 87.2,
+        "atk": 14
       },
       "membros": [
         {
@@ -960,9 +970,14 @@
               "destr": 83
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 78,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 78
+            }
+          ]
         },
         {
           "nome": "Jan",
@@ -990,9 +1005,14 @@
               "destr": 55
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Henrique Nerath",
@@ -3152,9 +3172,9 @@
           "atk": 17
         },
         "eles": {
-          "est": 59,
-          "destr": 71.26666666666667,
-          "atk": 22
+          "est": 61,
+          "destr": 73.66666666666667,
+          "atk": 23
         },
         "membros": [
           {
@@ -3393,9 +3413,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 72,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 72
+              }
+            ]
           },
           {
             "nome": "100%War_⚡Slash⚡",
@@ -3990,9 +4015,9 @@
         "atk": 17
       },
       "eles": {
-        "est": 59,
-        "destr": 71.26666666666667,
-        "atk": 22
+        "est": 61,
+        "destr": 73.66666666666667,
+        "atk": 23
       },
       "membros": [
         {
@@ -4231,9 +4256,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 72,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 72
+            }
+          ]
         },
         {
           "nome": "100%War_⚡Slash⚡",
