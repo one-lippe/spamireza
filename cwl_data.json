@@ -2771,9 +2771,9 @@
           "atk": 9
         },
         "eles": {
-          "est": 11,
-          "destr": 12.333333333333334,
-          "atk": 4
+          "est": 13,
+          "destr": 15.533333333333333,
+          "atk": 5
         },
         "membros": [
           {
@@ -2987,9 +2987,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 96,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 96
+              }
+            ]
           },
           {
             "nome": "Lider André 2",
@@ -3479,9 +3484,9 @@
         "atk": 9
       },
       "eles": {
-        "est": 11,
-        "destr": 12.333333333333334,
-        "atk": 4
+        "est": 13,
+        "destr": 15.533333333333333,
+        "atk": 5
       },
       "membros": [
         {
@@ -3695,9 +3700,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 96,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 96
+            }
+          ]
         },
         {
           "nome": "Lider André 2",

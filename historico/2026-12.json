@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T06:40:16.663624Z",
+  "atualizado": "2026-12-05T06:50:16.619355Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -732,14 +732,14 @@
           "est": 6,
           "spa": 3.0,
           "conf": 100,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 1,
-          "seg": 0,
-          "idx": 72.0,
-          "idxb": 72.0,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 75.0,
+          "idxb": 75.0,
           "amostra": 100,
-          "mvp": 6,
+          "mvp": 7,
           "pos": 6,
           "zona": "—"
         },
@@ -774,7 +774,7 @@
           "sof": null,
           "ndef": 0,
           "seg": 0,
-          "idx": 69.6,
+          "idx": 69.7,
           "idxb": 75.9,
           "amostra": 50,
           "mvp": 3,
