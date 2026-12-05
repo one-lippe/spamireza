@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T13:10:19.704144Z",
+  "atualizado": "2026-12-05T13:20:17.207899Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -896,25 +896,6 @@
           "zona": "—"
         },
         {
-          "n": "Líder André 3",
-          "tag": "#GY0Q0VRL0",
-          "th": 17,
-          "atk": 2,
-          "est": 4,
-          "spa": 2.0,
-          "conf": 100,
-          "def": 50,
-          "sof": 1.5,
-          "ndef": 2,
-          "seg": 2,
-          "idx": 64.5,
-          "idxb": 64.5,
-          "amostra": 100,
-          "mvp": 7,
-          "pos": 13,
-          "zona": "—"
-        },
-        {
           "n": "SR • Dennis",
           "tag": "#82R9VYVGY",
           "th": 19,
@@ -930,7 +911,7 @@
           "idxb": 63.8,
           "amostra": 50,
           "mvp": 4,
-          "pos": 14,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -949,7 +930,7 @@
           "idxb": 63.8,
           "amostra": 100,
           "mvp": 5,
-          "pos": 15,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -968,6 +949,25 @@
           "idxb": 61.5,
           "amostra": 100,
           "mvp": 5,
+          "pos": 15,
+          "zona": "—"
+        },
+        {
+          "n": "Líder André 3",
+          "tag": "#GY0Q0VRL0",
+          "th": 17,
+          "atk": 2,
+          "est": 4,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 3,
+          "seg": 2,
+          "idx": 61.5,
+          "idxb": 61.5,
+          "amostra": 100,
+          "mvp": 7,
           "pos": 16,
           "zona": "—"
         },
