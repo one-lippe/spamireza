@@ -1427,9 +1427,9 @@
         "inicio": "20261204T164912.000Z",
         "fim": "20261205T164912.000Z",
         "nos": {
-          "est": 30,
-          "destr": 72.66666666666667,
-          "atk": 11
+          "est": 33,
+          "destr": 79.33333333333333,
+          "atk": 12
         },
         "eles": {
           "est": 21,
@@ -1672,7 +1672,12 @@
             "tag": "#8R280VRCQ",
             "th": 19,
             "pos": 17,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -1865,9 +1870,9 @@
       "inicio": "20261204T164912.000Z",
       "fim": "20261205T164912.000Z",
       "nos": {
-        "est": 30,
-        "destr": 72.66666666666667,
-        "atk": 11
+        "est": 33,
+        "destr": 79.33333333333333,
+        "atk": 12
       },
       "eles": {
         "est": 21,
@@ -2110,7 +2115,12 @@
           "tag": "#8R280VRCQ",
           "th": 19,
           "pos": 17,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [

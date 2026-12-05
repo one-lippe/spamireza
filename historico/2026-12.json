@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T11:10:29.370140Z",
+  "atualizado": "2026-12-05T11:20:20.484198Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -414,6 +414,44 @@
           "zona": "—"
         },
         {
+          "n": "SR • C∆iç∆r∆",
+          "tag": "#GL0PRCU9L",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 78.5,
+          "idxb": 81.5,
+          "amostra": 50,
+          "mvp": 4,
+          "pos": 5,
+          "zona": "—"
+        },
+        {
+          "n": "ＬＵＭＩＮＯＵＳ",
+          "tag": "#2LLYCQPG8",
+          "th": 19,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 78.5,
+          "idxb": 81.5,
+          "amostra": 50,
+          "mvp": 4,
+          "pos": 6,
+          "zona": "—"
+        },
+        {
           "n": "SR • The off",
           "tag": "#YJ2JLPQGR",
           "th": 19,
@@ -429,45 +467,26 @@
           "idxb": 78.3,
           "amostra": 100,
           "mvp": 7,
-          "pos": 5,
-          "zona": "—"
-        },
-        {
-          "n": "SR • C∆iç∆r∆",
-          "tag": "#GL0PRCU9L",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 100,
-          "def": 33,
-          "sof": 2.0,
-          "ndef": 1,
-          "seg": 1,
-          "idx": 78.2,
-          "idxb": 81.5,
-          "amostra": 50,
-          "mvp": 4,
-          "pos": 6,
-          "zona": "—"
-        },
-        {
-          "n": "ＬＵＭＩＮＯＵＳ",
-          "tag": "#2LLYCQPG8",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 100,
-          "def": 33,
-          "sof": 2.0,
-          "ndef": 1,
-          "seg": 1,
-          "idx": 78.2,
-          "idxb": 81.5,
-          "amostra": 50,
-          "mvp": 4,
           "pos": 7,
+          "zona": "—"
+        },
+        {
+          "n": "Darth Revan",
+          "tag": "#8R280VRCQ",
+          "th": 19,
+          "atk": 2,
+          "est": 6,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 78.3,
+          "idxb": 78.3,
+          "amostra": 100,
+          "mvp": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -482,11 +501,11 @@
           "sof": 1.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 75.4,
+          "idx": 75.8,
           "idxb": 76.0,
           "amostra": 50,
           "mvp": 5,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -505,7 +524,7 @@
           "idxb": 75.2,
           "amostra": 100,
           "mvp": 6,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -524,7 +543,7 @@
           "idxb": 75.2,
           "amostra": 100,
           "mvp": 6,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -543,7 +562,7 @@
           "idxb": 72.5,
           "amostra": 50,
           "mvp": 2,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -562,7 +581,7 @@
           "idxb": 70.5,
           "amostra": 50,
           "mvp": 4,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -581,7 +600,7 @@
           "idxb": 69.7,
           "amostra": 100,
           "mvp": 6,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -600,31 +619,12 @@
           "idxb": 66.6,
           "amostra": 100,
           "mvp": 5,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
           "n": "GSAzevedo30",
           "tag": "#CJLVVL9L",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 17,
-          "sof": 2.5,
-          "ndef": 2,
-          "seg": 1,
-          "idx": 66.6,
-          "idxb": 66.6,
-          "amostra": 50,
-          "mvp": 4,
-          "pos": 15,
-          "zona": "—"
-        },
-        {
-          "n": "Darth Revan",
-          "tag": "#8R280VRCQ",
           "th": 19,
           "atk": 1,
           "est": 3,
