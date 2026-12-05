@@ -421,9 +421,9 @@
         "inicio": "20261205T080107.000Z",
         "fim": "20261206T080107.000Z",
         "nos": {
-          "est": 10,
-          "destr": 33.733333333333334,
-          "atk": 6
+          "est": 13,
+          "destr": 40.4,
+          "atk": 7
         },
         "eles": {
           "est": 21,
@@ -446,7 +446,12 @@
             "tag": "#90GRYGJVP",
             "th": 19,
             "pos": 2,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -834,9 +839,9 @@
       "inicio": "20261205T080107.000Z",
       "fim": "20261206T080107.000Z",
       "nos": {
-        "est": 10,
-        "destr": 33.733333333333334,
-        "atk": 6
+        "est": 13,
+        "destr": 40.4,
+        "atk": 7
       },
       "eles": {
         "est": 21,
@@ -859,7 +864,12 @@
           "tag": "#90GRYGJVP",
           "th": 19,
           "pos": 2,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
