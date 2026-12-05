@@ -426,9 +426,9 @@
           "atk": 0
         },
         "eles": {
-          "est": 0,
-          "destr": 0.0,
-          "atk": 0
+          "est": 2,
+          "destr": 5.8,
+          "atk": 1
         },
         "membros": [
           {
@@ -487,9 +487,14 @@
             "th": 19,
             "pos": 7,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 87,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 87
+              }
+            ]
           },
           {
             "nome": "MAJ0R FiV3",
@@ -769,9 +774,9 @@
         "atk": 0
       },
       "eles": {
-        "est": 0,
-        "destr": 0.0,
-        "atk": 0
+        "est": 2,
+        "destr": 5.8,
+        "atk": 1
       },
       "membros": [
         {
@@ -830,9 +835,14 @@
           "th": 19,
           "pos": 7,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 87,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 87
+            }
+          ]
         },
         {
           "nome": "MAJ0R FiV3",
@@ -2822,9 +2832,9 @@
           "atk": 9
         },
         "eles": {
-          "est": 19,
-          "destr": 22.2,
-          "atk": 7
+          "est": 21,
+          "destr": 25.366666666666667,
+          "atk": 8
         },
         "membros": [
           {
@@ -3083,9 +3093,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 95,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 95
+              }
+            ]
           },
           {
             "nome": "PaulinhoPH",
@@ -3545,9 +3560,9 @@
         "atk": 9
       },
       "eles": {
-        "est": 19,
-        "destr": 22.2,
-        "atk": 7
+        "est": 21,
+        "destr": 25.366666666666667,
+        "atk": 8
       },
       "membros": [
         {
@@ -3806,9 +3821,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 95,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 95
+            }
+          ]
         },
         {
           "nome": "PaulinhoPH",
