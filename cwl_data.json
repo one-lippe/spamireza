@@ -3172,9 +3172,9 @@
           "atk": 18
         },
         "eles": {
-          "est": 61,
-          "destr": 73.66666666666667,
-          "atk": 23
+          "est": 63,
+          "destr": 76.86666666666666,
+          "atk": 24
         },
         "membros": [
           {
@@ -3453,9 +3453,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 96,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 96
+              }
+            ]
           },
           {
             "nome": "BC NOELLE ✓",
@@ -4020,9 +4025,9 @@
         "atk": 18
       },
       "eles": {
-        "est": 61,
-        "destr": 73.66666666666667,
-        "atk": 23
+        "est": 63,
+        "destr": 76.86666666666666,
+        "atk": 24
       },
       "membros": [
         {
@@ -4301,9 +4306,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 96,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 96
+            }
+          ]
         },
         {
           "nome": "BC NOELLE ✓",
