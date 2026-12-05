@@ -2741,9 +2741,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 2,
-          "destr": 2.3333333333333335,
-          "atk": 1
+          "est": 5,
+          "destr": 5.666666666666667,
+          "atk": 2
         },
         "membros": [
           {
@@ -2827,9 +2827,14 @@
             "th": 19,
             "pos": 9,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "rei do crime",
@@ -3424,9 +3429,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 2,
-        "destr": 2.3333333333333335,
-        "atk": 1
+        "est": 5,
+        "destr": 5.666666666666667,
+        "atk": 2
       },
       "membros": [
         {
@@ -3510,9 +3515,14 @@
           "th": 19,
           "pos": 9,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "rei do crime",
