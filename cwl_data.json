@@ -426,9 +426,9 @@
           "atk": 0
         },
         "eles": {
-          "est": 8,
-          "destr": 19.133333333333333,
-          "atk": 3
+          "est": 10,
+          "destr": 24.666666666666668,
+          "atk": 4
         },
         "membros": [
           {
@@ -562,9 +562,14 @@
             "th": 19,
             "pos": 13,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 83,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 83
+              }
+            ]
           },
           {
             "nome": "matias?",
@@ -784,9 +789,9 @@
         "atk": 0
       },
       "eles": {
-        "est": 8,
-        "destr": 19.133333333333333,
-        "atk": 3
+        "est": 10,
+        "destr": 24.666666666666668,
+        "atk": 4
       },
       "membros": [
         {
@@ -920,9 +925,14 @@
           "th": 19,
           "pos": 13,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 83,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 83
+            }
+          ]
         },
         {
           "nome": "matias?",
