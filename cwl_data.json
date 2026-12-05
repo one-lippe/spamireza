@@ -426,9 +426,9 @@
           "atk": 3
         },
         "eles": {
-          "est": 13,
-          "destr": 31.333333333333332,
-          "atk": 5
+          "est": 16,
+          "destr": 38.0,
+          "atk": 6
         },
         "membros": [
           {
@@ -517,9 +517,14 @@
             "th": 19,
             "pos": 9,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Coyote 171 × 戦備",
@@ -783,10 +788,10 @@
             "defesas": []
           },
           {
-            "nome": "JohnziN~",
-            "tag": "#28JGR2Q0V",
+            "nome": "dvnly",
+            "tag": "#QR2JLQ2RR",
             "th": 19,
-            "pos": 17,
+            "pos": 16,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -809,9 +814,9 @@
         "atk": 3
       },
       "eles": {
-        "est": 13,
-        "destr": 31.333333333333332,
-        "atk": 5
+        "est": 16,
+        "destr": 38.0,
+        "atk": 6
       },
       "membros": [
         {
@@ -900,9 +905,14 @@
           "th": 19,
           "pos": 9,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Coyote 171 × 戦備",
@@ -1432,9 +1442,9 @@
           "atk": 12
         },
         "eles": {
-          "est": 21,
-          "destr": 51.93333333333333,
-          "atk": 8
+          "est": 23,
+          "destr": 58.2,
+          "atk": 9
         },
         "membros": [
           {
@@ -1543,9 +1553,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 94,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 94
+              }
+            ]
           },
           {
             "nome": "MAJ0R FiV3",
@@ -1875,9 +1890,9 @@
         "atk": 12
       },
       "eles": {
-        "est": 21,
-        "destr": 51.93333333333333,
-        "atk": 8
+        "est": 23,
+        "destr": 58.2,
+        "atk": 9
       },
       "membros": [
         {
@@ -1986,9 +2001,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 94,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 94
+            }
+          ]
         },
         {
           "nome": "MAJ0R FiV3",
