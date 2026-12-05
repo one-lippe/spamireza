@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T01:30:23.618626Z",
+  "atualizado": "2026-12-05T01:40:18.090779Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -407,7 +407,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR • The off",
@@ -921,7 +921,9 @@
               "nome": "psico raid 01",
               "tag": "#G8C9VLYVC",
               "th": 18,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
