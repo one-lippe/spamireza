@@ -1,12 +1,31 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T08:50:18.577400Z",
+  "atualizado": "2026-12-05T09:00:28.123282Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
       "liga": "Titan League II",
       "mode": "rank",
       "rank": [
+        {
+          "n": "Psico 2k25",
+          "tag": "#Q2UJJ89VG",
+          "th": 19,
+          "atk": 2,
+          "est": 5,
+          "spa": 2.5,
+          "conf": 100,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 77.1,
+          "idxb": 77.1,
+          "amostra": 100,
+          "mvp": 6,
+          "pos": 1,
+          "zona": "—"
+        },
         {
           "n": "Levi_Neiva 2",
           "tag": "#90GRYGJVP",
@@ -19,11 +38,11 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 72.4,
+          "idx": 73.1,
           "idxb": 77.1,
           "amostra": 50,
           "mvp": 4,
-          "pos": 1,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -38,11 +57,11 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 72.4,
+          "idx": 73.1,
           "idxb": 77.1,
           "amostra": 50,
           "mvp": 4,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -57,11 +76,11 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 72.4,
+          "idx": 73.1,
           "idxb": 77.1,
           "amostra": 50,
           "mvp": 4,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -76,11 +95,11 @@
           "sof": 2.5,
           "ndef": 2,
           "seg": 1,
-          "idx": 70.7,
+          "idx": 71.4,
           "idxb": 73.7,
           "amostra": 50,
           "mvp": 4,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -95,11 +114,11 @@
           "sof": 2.5,
           "ndef": 2,
           "seg": 1,
-          "idx": 70.7,
+          "idx": 71.4,
           "idxb": 73.7,
           "amostra": 50,
           "mvp": 4,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -114,11 +133,11 @@
           "sof": 3.0,
           "ndef": 1,
           "seg": 0,
-          "idx": 68.9,
+          "idx": 69.7,
           "idxb": 70.2,
           "amostra": 50,
           "mvp": 3,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -133,11 +152,11 @@
           "sof": 3.0,
           "ndef": 1,
           "seg": 0,
-          "idx": 68.9,
+          "idx": 69.7,
           "idxb": 70.2,
           "amostra": 50,
           "mvp": 3,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -152,11 +171,11 @@
           "sof": 3.0,
           "ndef": 1,
           "seg": 0,
-          "idx": 68.9,
+          "idx": 69.7,
           "idxb": 70.2,
           "amostra": 50,
           "mvp": 3,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -171,11 +190,11 @@
           "sof": 3.0,
           "ndef": 2,
           "seg": 0,
-          "idx": 68.9,
+          "idx": 69.7,
           "idxb": 70.2,
           "amostra": 50,
           "mvp": 3,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -188,13 +207,13 @@
           "conf": 50,
           "def": 0,
           "sof": 3.0,
-          "ndef": 1,
+          "ndef": 2,
           "seg": 0,
-          "idx": 68.9,
+          "idx": 69.7,
           "idxb": 70.2,
           "amostra": 50,
           "mvp": 3,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -213,7 +232,7 @@
           "idxb": 64.1,
           "amostra": 50,
           "mvp": 2,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -232,25 +251,6 @@
           "idxb": 64.1,
           "amostra": 50,
           "mvp": 2,
-          "pos": 12,
-          "zona": "—"
-        },
-        {
-          "n": "Psico 2k25",
-          "tag": "#Q2UJJ89VG",
-          "th": 19,
-          "atk": 1,
-          "est": 2,
-          "spa": 2.0,
-          "conf": 50,
-          "def": 17,
-          "sof": 2.5,
-          "ndef": 2,
-          "seg": 1,
-          "idx": 54.6,
-          "idxb": 54.6,
-          "amostra": 50,
-          "mvp": 3,
           "pos": 13,
           "zona": "—"
         },
@@ -812,7 +812,7 @@
           "sof": null,
           "ndef": 0,
           "seg": 0,
-          "idx": 69.6,
+          "idx": 69.7,
           "idxb": 75.9,
           "amostra": 50,
           "mvp": 3,
@@ -831,7 +831,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 65.1,
+          "idx": 65.2,
           "idxb": 66.8,
           "amostra": 50,
           "mvp": 4,
@@ -850,11 +850,30 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 65.1,
+          "idx": 65.2,
           "idxb": 66.8,
           "amostra": 50,
           "mvp": 4,
           "pos": 10,
+          "zona": "—"
+        },
+        {
+          "n": "Jan™",
+          "tag": "#CJV9G22Q",
+          "th": 18,
+          "atk": 1,
+          "est": 3,
+          "spa": 3.0,
+          "conf": 50,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 65.2,
+          "idxb": 66.8,
+          "amostra": 50,
+          "mvp": 5,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -873,7 +892,7 @@
           "idxb": 63.8,
           "amostra": 100,
           "mvp": 5,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -888,11 +907,11 @@
           "sof": 2.5,
           "ndef": 2,
           "seg": 1,
-          "idx": 63.6,
+          "idx": 63.7,
           "idxb": 63.8,
           "amostra": 50,
           "mvp": 4,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -911,7 +930,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -930,7 +949,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -949,7 +968,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 15,
+          "pos": 16,
           "zona": "—"
         },
         {
@@ -968,7 +987,7 @@
           "idxb": 60.8,
           "amostra": 50,
           "mvp": 3,
-          "pos": 16,
+          "pos": 17,
           "zona": "—"
         },
         {
@@ -981,26 +1000,7 @@
           "conf": 50,
           "def": 0,
           "sof": 3.0,
-          "ndef": 1,
-          "seg": 0,
-          "idx": 60.8,
-          "idxb": 60.8,
-          "amostra": 50,
-          "mvp": 3,
-          "pos": 17,
-          "zona": "—"
-        },
-        {
-          "n": "Jan™",
-          "tag": "#CJV9G22Q",
-          "th": 18,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 1,
+          "ndef": 2,
           "seg": 0,
           "idx": 60.8,
           "idxb": 60.8,
