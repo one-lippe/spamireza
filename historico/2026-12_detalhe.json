@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T12:30:22.027662Z",
+  "atualizado": "2026-12-05T12:40:22.196542Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -182,7 +182,9 @@
               "nome": "SR • JON SNOW",
               "tag": "#LYV2J2LU",
               "th": 19,
-              "atk": [],
+              "atk": [
+                1
+              ],
               "def_est": null
             },
             {
