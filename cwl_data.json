@@ -426,9 +426,9 @@
           "atk": 9
         },
         "eles": {
-          "est": 21,
-          "destr": 49.6,
-          "atk": 8
+          "est": 23,
+          "destr": 55.333333333333336,
+          "atk": 9
         },
         "membros": [
           {
@@ -662,9 +662,14 @@
                 "destr": 88
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 86,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 86
+              }
+            ]
           }
         ]
       },
@@ -854,9 +859,9 @@
         "atk": 9
       },
       "eles": {
-        "est": 21,
-        "destr": 49.6,
-        "atk": 8
+        "est": 23,
+        "destr": 55.333333333333336,
+        "atk": 9
       },
       "membros": [
         {
@@ -1090,9 +1095,14 @@
               "destr": 88
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 86,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 86
+            }
+          ]
         }
       ]
     },
@@ -3112,9 +3122,9 @@
           "atk": 16
         },
         "eles": {
-          "est": 50,
-          "destr": 61.266666666666666,
-          "atk": 19
+          "est": 53,
+          "destr": 64.6,
+          "atk": 20
         },
         "membros": [
           {
@@ -3493,9 +3503,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Líder André 3",
@@ -3930,9 +3945,9 @@
         "atk": 16
       },
       "eles": {
-        "est": 50,
-        "destr": 61.266666666666666,
-        "atk": 19
+        "est": 53,
+        "destr": 64.6,
+        "atk": 20
       },
       "membros": [
         {
@@ -4311,9 +4326,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Líder André 3",
