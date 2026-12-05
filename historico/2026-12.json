@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T12:20:23.600291Z",
+  "atualizado": "2026-12-05T12:30:22.026117Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -425,7 +425,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 78.9,
+          "idx": 79.2,
           "idxb": 81.5,
           "amostra": 50,
           "mvp": 4,
@@ -444,7 +444,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 78.9,
+          "idx": 79.2,
           "idxb": 81.5,
           "amostra": 50,
           "mvp": 4,
@@ -547,6 +547,25 @@
           "zona": "—"
         },
         {
+          "n": "SR - JON SNOW 2",
+          "tag": "#9VV909C89",
+          "th": 19,
+          "atk": 2,
+          "est": 6,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 2,
+          "seg": 0,
+          "idx": 75.2,
+          "idxb": 75.2,
+          "amostra": 100,
+          "mvp": 6,
+          "pos": 12,
+          "zona": "—"
+        },
+        {
           "n": "Ligeirinh0xD",
           "tag": "#GRR2G9LP0",
           "th": 19,
@@ -562,7 +581,7 @@
           "idxb": 75.2,
           "amostra": 100,
           "mvp": 6,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -581,7 +600,7 @@
           "idxb": 72.5,
           "amostra": 50,
           "mvp": 2,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -600,7 +619,7 @@
           "idxb": 70.5,
           "amostra": 50,
           "mvp": 4,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -619,7 +638,7 @@
           "idxb": 69.7,
           "amostra": 100,
           "mvp": 6,
-          "pos": 15,
+          "pos": 16,
           "zona": "—"
         },
         {
@@ -638,25 +657,6 @@
           "idxb": 66.6,
           "amostra": 100,
           "mvp": 5,
-          "pos": 16,
-          "zona": "—"
-        },
-        {
-          "n": "SR - JON SNOW 2",
-          "tag": "#9VV909C89",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 2,
-          "seg": 0,
-          "idx": 63.4,
-          "idxb": 63.4,
-          "amostra": 50,
-          "mvp": 3,
           "pos": 17,
           "zona": "—"
         }
