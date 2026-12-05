@@ -2741,9 +2741,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 5,
-          "destr": 5.666666666666667,
-          "atk": 2
+          "est": 8,
+          "destr": 9.0,
+          "atk": 3
         },
         "membros": [
           {
@@ -3037,9 +3037,14 @@
             "th": 17,
             "pos": 27,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Ghostface",
@@ -3429,9 +3434,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 5,
-        "destr": 5.666666666666667,
-        "atk": 2
+        "est": 8,
+        "destr": 9.0,
+        "atk": 3
       },
       "membros": [
         {
@@ -3725,9 +3730,14 @@
           "th": 17,
           "pos": 27,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Ghostface",
