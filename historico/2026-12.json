@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-05T01:40:18.089856Z",
+  "atualizado": "2026-12-05T01:50:19.454235Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -630,6 +630,25 @@
       "mode": "rank",
       "rank": [
         {
+          "n": "♣️Dorindo Sena♣",
+          "tag": "#8Y9V2QQ82",
+          "th": 18,
+          "atk": 2,
+          "est": 6,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 67,
+          "sof": 1.0,
+          "ndef": 1,
+          "seg": 1,
+          "idx": 84.0,
+          "idxb": 84.0,
+          "amostra": 100,
+          "mvp": 8,
+          "pos": 1,
+          "zona": "—"
+        },
+        {
           "n": "F4KER",
           "tag": "#QQQ8VQPL0",
           "th": 18,
@@ -645,7 +664,7 @@
           "idxb": 84.0,
           "amostra": 100,
           "mvp": 8,
-          "pos": 1,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -664,7 +683,7 @@
           "idxb": 78.0,
           "amostra": 100,
           "mvp": 7,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -683,7 +702,7 @@
           "idxb": 72.0,
           "amostra": 100,
           "mvp": 6,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -698,11 +717,11 @@
           "sof": null,
           "ndef": 0,
           "seg": 0,
-          "idx": 68.9,
+          "idx": 69.1,
           "idxb": 75.9,
           "amostra": 50,
           "mvp": 3,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -717,29 +736,10 @@
           "sof": null,
           "ndef": 0,
           "seg": 0,
-          "idx": 68.9,
+          "idx": 69.1,
           "idxb": 75.9,
           "amostra": 50,
           "mvp": 3,
-          "pos": 5,
-          "zona": "—"
-        },
-        {
-          "n": "♣️Dorindo Sena♣",
-          "tag": "#8Y9V2QQ82",
-          "th": 18,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 67,
-          "sof": 1.0,
-          "ndef": 1,
-          "seg": 1,
-          "idx": 67.4,
-          "idxb": 72.8,
-          "amostra": 50,
-          "mvp": 5,
           "pos": 6,
           "zona": "—"
         },
@@ -755,7 +755,7 @@
           "sof": 1.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 67.4,
+          "idx": 67.6,
           "idxb": 72.8,
           "amostra": 50,
           "mvp": 5,
@@ -774,7 +774,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 64.4,
+          "idx": 64.6,
           "idxb": 66.8,
           "amostra": 50,
           "mvp": 4,
@@ -793,7 +793,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 64.4,
+          "idx": 64.6,
           "idxb": 66.8,
           "amostra": 50,
           "mvp": 4,
@@ -812,7 +812,7 @@
           "sof": 2.0,
           "ndef": 1,
           "seg": 1,
-          "idx": 64.4,
+          "idx": 64.6,
           "idxb": 66.8,
           "amostra": 50,
           "mvp": 4,
@@ -1114,12 +1114,12 @@
           "conf": 50,
           "def": 33,
           "sof": 2.0,
-          "ndef": 1,
-          "seg": 1,
+          "ndef": 2,
+          "seg": 2,
           "idx": 50.2,
           "idxb": 50.2,
           "amostra": 50,
-          "mvp": 3,
+          "mvp": 4,
           "pos": 26,
           "zona": "—"
         },
