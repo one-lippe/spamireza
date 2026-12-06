@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T00:01:09.765343Z",
+  "atualizado": "2026-12-06T00:10:27.699607Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -159,7 +159,9 @@
               "nome": "marinaul war",
               "tag": "#8GGCQPYP",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
@@ -713,7 +715,7 @@
     },
     "3": {
       "nome": "ScamiReza",
-      "liga": null,
+      "liga": "Master League II",
       "guerras": [
         {
           "g": 1,
