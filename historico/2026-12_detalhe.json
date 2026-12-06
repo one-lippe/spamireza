@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T16:30:25.251384Z",
+  "atualizado": "2026-12-06T16:40:19.376145Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -807,7 +807,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "Coyote 157 × 戦備",
@@ -1592,8 +1592,10 @@
               "nome": "abraão",
               "tag": "#PCGCJRLRJ",
               "th": 18,
-              "atk": [],
-              "def_est": null
+              "atk": [
+                3
+              ],
+              "def_est": 3
             },
             {
               "nome": "·Holtser Ω",

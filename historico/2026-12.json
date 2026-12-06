@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T16:30:25.249604Z",
+  "atualizado": "2026-12-06T16:40:19.374780Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -338,25 +338,6 @@
       "mode": "rank",
       "rank": [
         {
-          "n": "LSWRTH",
-          "tag": "#YVU0L88P",
-          "th": 19,
-          "atk": 3,
-          "est": 9,
-          "spa": 3.0,
-          "conf": 100,
-          "def": 50,
-          "sof": 1.5,
-          "ndef": 2,
-          "seg": 2,
-          "idx": 84.6,
-          "idxb": 84.6,
-          "amostra": 100,
-          "mvp": 12,
-          "pos": 1,
-          "zona": "promo"
-        },
-        {
           "n": "SR • THIAGO",
           "tag": "#89G0YGUJY",
           "th": 19,
@@ -372,7 +353,7 @@
           "idxb": 83.6,
           "amostra": 100,
           "mvp": 13,
-          "pos": 2,
+          "pos": 1,
           "zona": "promo"
         },
         {
@@ -387,10 +368,29 @@
           "sof": 1.5,
           "ndef": 2,
           "seg": 2,
-          "idx": 82.7,
+          "idx": 82.6,
           "idxb": 84.6,
           "amostra": 67,
           "mvp": 9,
+          "pos": 2,
+          "zona": "—"
+        },
+        {
+          "n": "LSWRTH",
+          "tag": "#YVU0L88P",
+          "th": 19,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 3,
+          "seg": 2,
+          "idx": 81.5,
+          "idxb": 81.5,
+          "amostra": 100,
+          "mvp": 12,
           "pos": 3,
           "zona": "—"
         },
@@ -915,6 +915,25 @@
           "zona": "—"
         },
         {
+          "n": "abraão",
+          "tag": "#PCGCJRLRJ",
+          "th": 18,
+          "atk": 3,
+          "est": 8,
+          "spa": 2.67,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 3,
+          "seg": 0,
+          "idx": 66.5,
+          "idxb": 66.5,
+          "amostra": 100,
+          "mvp": 8,
+          "pos": 14,
+          "zona": "—"
+        },
+        {
           "n": "Reikan",
           "tag": "#GJYRCJ0PR",
           "th": 19,
@@ -930,7 +949,7 @@
           "idxb": 64.5,
           "amostra": 67,
           "mvp": 6,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -949,7 +968,7 @@
           "idxb": 64.5,
           "amostra": 67,
           "mvp": 6,
-          "pos": 15,
+          "pos": 16,
           "zona": "—"
         },
         {
@@ -968,7 +987,7 @@
           "idxb": 64.5,
           "amostra": 67,
           "mvp": 6,
-          "pos": 16,
+          "pos": 17,
           "zona": "—"
         },
         {
@@ -987,7 +1006,7 @@
           "idxb": 62.3,
           "amostra": 67,
           "mvp": 8,
-          "pos": 17,
+          "pos": 18,
           "zona": "—"
         },
         {
@@ -1006,7 +1025,7 @@
           "idxb": 59.3,
           "amostra": 67,
           "mvp": 6,
-          "pos": 18,
+          "pos": 19,
           "zona": "—"
         },
         {
@@ -1025,7 +1044,7 @@
           "idxb": 57.0,
           "amostra": 33,
           "mvp": 3,
-          "pos": 19,
+          "pos": 20,
           "zona": "—"
         },
         {
@@ -1044,7 +1063,7 @@
           "idxb": 57.0,
           "amostra": 33,
           "mvp": 3,
-          "pos": 20,
+          "pos": 21,
           "zona": "—"
         },
         {
@@ -1063,7 +1082,7 @@
           "idxb": 56.3,
           "amostra": 67,
           "mvp": 5,
-          "pos": 21,
+          "pos": 22,
           "zona": "—"
         },
         {
@@ -1082,7 +1101,7 @@
           "idxb": 56.3,
           "amostra": 67,
           "mvp": 5,
-          "pos": 22,
+          "pos": 23,
           "zona": "—"
         },
         {
@@ -1101,7 +1120,7 @@
           "idxb": 56.3,
           "amostra": 67,
           "mvp": 5,
-          "pos": 23,
+          "pos": 24,
           "zona": "—"
         },
         {
@@ -1115,25 +1134,6 @@
           "def": 0,
           "sof": 3.0,
           "ndef": 3,
-          "seg": 0,
-          "idx": 56.3,
-          "idxb": 56.3,
-          "amostra": 67,
-          "mvp": 5,
-          "pos": 24,
-          "zona": "—"
-        },
-        {
-          "n": "abraão",
-          "tag": "#PCGCJRLRJ",
-          "th": 18,
-          "atk": 2,
-          "est": 5,
-          "spa": 2.5,
-          "conf": 67,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 2,
           "seg": 0,
           "idx": 56.3,
           "idxb": 56.3,

@@ -2184,9 +2184,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 31,
-          "destr": 78.73333333333333,
-          "atk": 13
+          "est": 34,
+          "destr": 85.4,
+          "atk": 14
         },
         "membros": [
           {
@@ -2380,9 +2380,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Coyote 157 × 戦備",
@@ -2667,9 +2672,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 31,
-        "destr": 78.73333333333333,
-        "atk": 13
+        "est": 34,
+        "destr": 85.4,
+        "atk": 14
       },
       "membros": [
         {
@@ -2863,9 +2868,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Coyote 157 × 戦備",
@@ -4365,14 +4375,14 @@
         "inicio": "20261206T010615.000Z",
         "fim": "20261207T010615.000Z",
         "nos": {
-          "est": 35,
-          "destr": 39.666666666666664,
-          "atk": 12
+          "est": 38,
+          "destr": 43.0,
+          "atk": 13
         },
         "eles": {
-          "est": 37,
-          "destr": 45.36666666666667,
-          "atk": 14
+          "est": 40,
+          "destr": 48.7,
+          "atk": 15
         },
         "membros": [
           {
@@ -4700,10 +4710,20 @@
             "tag": "#PCGCJRLRJ",
             "th": 18,
             "pos": 24,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "·Holtser Ω",
@@ -5138,14 +5158,14 @@
       "inicio": "20261206T010615.000Z",
       "fim": "20261207T010615.000Z",
       "nos": {
-        "est": 35,
-        "destr": 39.666666666666664,
-        "atk": 12
+        "est": 38,
+        "destr": 43.0,
+        "atk": 13
       },
       "eles": {
-        "est": 37,
-        "destr": 45.36666666666667,
-        "atk": 14
+        "est": 40,
+        "destr": 48.7,
+        "atk": 15
       },
       "membros": [
         {
@@ -5473,10 +5493,20 @@
           "tag": "#PCGCJRLRJ",
           "th": 18,
           "pos": 24,
-          "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "·Holtser Ω",
