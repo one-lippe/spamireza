@@ -4436,9 +4436,9 @@
           "atk": 14
         },
         "eles": {
-          "est": 49,
-          "destr": 58.7,
-          "atk": 18
+          "est": 53,
+          "destr": 65.0,
+          "atk": 20
         },
         "membros": [
           {
@@ -4662,9 +4662,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "♣️Dorindo Sena♣",
@@ -4857,9 +4862,14 @@
             "th": 17,
             "pos": 29,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 89,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 89
+              }
+            ]
           },
           {
             "nome": "psico raid 01",
@@ -5239,9 +5249,9 @@
         "atk": 14
       },
       "eles": {
-        "est": 49,
-        "destr": 58.7,
-        "atk": 18
+        "est": 53,
+        "destr": 65.0,
+        "atk": 20
       },
       "membros": [
         {
@@ -5465,9 +5475,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "♣️Dorindo Sena♣",
@@ -5660,9 +5675,14 @@
           "th": 17,
           "pos": 29,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 89,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 89
+            }
+          ]
         },
         {
           "nome": "psico raid 01",
