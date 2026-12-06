@@ -2510,9 +2510,9 @@
           "atk": 2
         },
         "eles": {
-          "est": 3,
-          "destr": 6.666666666666667,
-          "atk": 1
+          "est": 6,
+          "destr": 13.333333333333334,
+          "atk": 2
         },
         "membros": [
           {
@@ -2536,9 +2536,14 @@
             "th": 19,
             "pos": 3,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "tozim",
@@ -2868,9 +2873,9 @@
         "atk": 2
       },
       "eles": {
-        "est": 3,
-        "destr": 6.666666666666667,
-        "atk": 1
+        "est": 6,
+        "destr": 13.333333333333334,
+        "atk": 2
       },
       "membros": [
         {
@@ -2894,9 +2899,14 @@
           "th": 19,
           "pos": 3,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "tozim",
@@ -4441,9 +4451,9 @@
         "inicio": "20261206T010615.000Z",
         "fim": "20261207T010615.000Z",
         "nos": {
-          "est": 47,
-          "destr": 55.6,
-          "atk": 18
+          "est": 50,
+          "destr": 58.93333333333333,
+          "atk": 19
         },
         "eles": {
           "est": 56,
@@ -4806,7 +4816,12 @@
             "tag": "#GVLGQ098",
             "th": 18,
             "pos": 23,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -4998,10 +5013,10 @@
             "defesas": []
           },
           {
-            "nome": "Lider Andre",
-            "tag": "#20UUPGPCV",
+            "nome": "Santa",
+            "tag": "#9CU9VLY2",
             "th": 19,
-            "pos": 4,
+            "pos": 5,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -5248,20 +5263,20 @@
             "defesas": []
           },
           {
-            "nome": "psico raid 01",
-            "tag": "#G8C9VLYVC",
-            "th": 18,
-            "pos": 30,
+            "nome": "GSAzevedo30 #2",
+            "tag": "#29882J2L2",
+            "th": 17,
+            "pos": 31,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
           },
           {
-            "nome": "GSAzevedo30 #2",
-            "tag": "#29882J2L2",
-            "th": 17,
-            "pos": 31,
+            "nome": "Ligeirinh2xD",
+            "tag": "#GCC98R22R",
+            "th": 16,
+            "pos": 32,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -5279,9 +5294,9 @@
       "inicio": "20261206T010615.000Z",
       "fim": "20261207T010615.000Z",
       "nos": {
-        "est": 47,
-        "destr": 55.6,
-        "atk": 18
+        "est": 50,
+        "destr": 58.93333333333333,
+        "atk": 19
       },
       "eles": {
         "est": 56,
@@ -5644,7 +5659,12 @@
           "tag": "#GVLGQ098",
           "th": 18,
           "pos": 23,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [

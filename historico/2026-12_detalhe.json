@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T20:20:22.475828Z",
+  "atualizado": "2026-12-06T20:30:21.591084Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -876,7 +876,7 @@
               "tag": "#2LY8G8Y9",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "tozim",
@@ -1712,7 +1712,9 @@
               "nome": "PaulinhoPH",
               "tag": "#GVLGQ098",
               "th": 18,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
