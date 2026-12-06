@@ -747,9 +747,9 @@
           "atk": 2
         },
         "eles": {
-          "est": 20,
-          "destr": 52.46666666666667,
-          "atk": 9
+          "est": 25,
+          "destr": 64.6,
+          "atk": 11
         },
         "membros": [
           {
@@ -773,9 +773,14 @@
             "th": 19,
             "pos": 2,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Levi_Neiva 2",
@@ -843,9 +848,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 82,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 82
+              }
+            ]
           },
           {
             "nome": "Coyote 171 × 戦備",
@@ -1145,9 +1155,9 @@
         "atk": 2
       },
       "eles": {
-        "est": 20,
-        "destr": 52.46666666666667,
-        "atk": 9
+        "est": 25,
+        "destr": 64.6,
+        "atk": 11
       },
       "membros": [
         {
@@ -1171,9 +1181,14 @@
           "th": 19,
           "pos": 2,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Levi_Neiva 2",
@@ -1241,9 +1256,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 82,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 82
+            }
+          ]
         },
         {
           "nome": "Coyote 171 × 戦備",
@@ -2089,9 +2109,9 @@
         "inicio": "20261205T164956.000Z",
         "fim": "20261206T164956.000Z",
         "nos": {
-          "est": 36,
-          "destr": 85.86666666666666,
-          "atk": 13
+          "est": 39,
+          "destr": 92.53333333333333,
+          "atk": 14
         },
         "eles": {
           "est": 29,
@@ -2104,7 +2124,12 @@
             "tag": "#PJ0YJLGJ",
             "th": 19,
             "pos": 1,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -2557,9 +2582,9 @@
       "inicio": "20261205T164956.000Z",
       "fim": "20261206T164956.000Z",
       "nos": {
-        "est": 36,
-        "destr": 85.86666666666666,
-        "atk": 13
+        "est": 39,
+        "destr": 92.53333333333333,
+        "atk": 14
       },
       "eles": {
         "est": 29,
@@ -2572,7 +2597,12 @@
           "tag": "#PJ0YJLGJ",
           "th": 19,
           "pos": 1,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
