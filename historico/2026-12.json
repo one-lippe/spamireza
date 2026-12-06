@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T02:10:20.051636Z",
+  "atualizado": "2026-12-06T02:20:18.778942Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -103,6 +103,25 @@
           "zona": "—"
         },
         {
+          "n": "Nesk",
+          "tag": "#99220V0Q8",
+          "th": 19,
+          "atk": 2,
+          "est": 5,
+          "spa": 2.5,
+          "conf": 100,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 77.1,
+          "idxb": 77.1,
+          "amostra": 100,
+          "mvp": 6,
+          "pos": 6,
+          "zona": "—"
+        },
+        {
           "n": "Psico 2k25",
           "tag": "#Q2UJJ89VG",
           "th": 19,
@@ -118,7 +137,7 @@
           "idxb": 77.1,
           "amostra": 100,
           "mvp": 6,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -137,7 +156,7 @@
           "idxb": 73.7,
           "amostra": 100,
           "mvp": 5,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -156,25 +175,6 @@
           "idxb": 73.7,
           "amostra": 100,
           "mvp": 5,
-          "pos": 8,
-          "zona": "—"
-        },
-        {
-          "n": "Nesk",
-          "tag": "#99220V0Q8",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 17,
-          "sof": 2.5,
-          "ndef": 2,
-          "seg": 1,
-          "idx": 72.6,
-          "idxb": 73.7,
-          "amostra": 50,
-          "mvp": 4,
           "pos": 9,
           "zona": "—"
         },
