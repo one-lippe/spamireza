@@ -1963,9 +1963,9 @@
           "atk": 11
         },
         "eles": {
-          "est": 26,
-          "destr": 62.666666666666664,
-          "atk": 10
+          "est": 27,
+          "destr": 67.93333333333334,
+          "atk": 11
         },
         "membros": [
           {
@@ -2029,9 +2029,14 @@
             "th": 19,
             "pos": 5,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 79,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 79
+              }
+            ]
           },
           {
             "nome": "Renan",
@@ -2411,9 +2416,9 @@
         "atk": 11
       },
       "eles": {
-        "est": 26,
-        "destr": 62.666666666666664,
-        "atk": 10
+        "est": 27,
+        "destr": 67.93333333333334,
+        "atk": 11
       },
       "membros": [
         {
@@ -2477,9 +2482,14 @@
           "th": 19,
           "pos": 5,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 79,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 79
+            }
+          ]
         },
         {
           "nome": "Renan",
