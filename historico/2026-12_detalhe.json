@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T19:40:28.088177Z",
+  "atualizado": "2026-12-06T19:50:21.617843Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1681,7 +1681,9 @@
               "nome": "Lider André 2",
               "tag": "#L9GRLYGVQ",
               "th": 18,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 3
             },
             {
