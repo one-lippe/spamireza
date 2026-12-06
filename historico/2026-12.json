@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T12:40:23.346059Z",
+  "atualizado": "2026-12-06T12:50:21.994645Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -706,6 +706,25 @@
           "zona": "promo"
         },
         {
+          "n": "Jan™",
+          "tag": "#CJV9G22Q",
+          "th": 18,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 78.0,
+          "idxb": 78.0,
+          "amostra": 100,
+          "mvp": 11,
+          "pos": 3,
+          "zona": "—"
+        },
+        {
           "n": "Ghostface",
           "tag": "#QQUC9JQ9R",
           "th": 17,
@@ -721,7 +740,7 @@
           "idxb": 75.0,
           "amostra": 100,
           "mvp": 10,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -740,7 +759,7 @@
           "idxb": 73.5,
           "amostra": 67,
           "mvp": 9,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -759,25 +778,6 @@
           "idxb": 73.5,
           "amostra": 67,
           "mvp": 9,
-          "pos": 5,
-          "zona": "—"
-        },
-        {
-          "n": "Jan™",
-          "tag": "#CJV9G22Q",
-          "th": 18,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 67,
-          "def": 33,
-          "sof": 2.0,
-          "ndef": 2,
-          "seg": 1,
-          "idx": 70.5,
-          "idxb": 70.5,
-          "amostra": 67,
-          "mvp": 8,
           "pos": 6,
           "zona": "—"
         },
