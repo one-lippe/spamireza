@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T08:00:35.448295Z",
+  "atualizado": "2026-12-06T08:10:23.707855Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -152,7 +152,7 @@
         {
           "g": 2,
           "vs": "Lớp Thầy Ba",
-          "state": "inWar",
+          "state": "warEnded",
           "size": 15,
           "jogadores": [
             {
@@ -289,6 +289,119 @@
                 1
               ],
               "def_est": 2
+            }
+          ]
+        },
+        {
+          "g": 3,
+          "vs": "alpha provn 2.0",
+          "state": "inWar",
+          "size": 15,
+          "jogadores": [
+            {
+              "nome": "marinaul war",
+              "tag": "#8GGCQPYP",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "SR - Legacy PX",
+              "tag": "#8PUL8JPC",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Levi_Neiva 2",
+              "tag": "#90GRYGJVP",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "SR • InTheDark☆",
+              "tag": "#PQRRG2YCP",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Jan",
+              "tag": "#2899CRJG",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "SR • Dog Apollo",
+              "tag": "#YJ9R2GPJG",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "MAJ0R FiV3",
+              "tag": "#LCR9YQGYY",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Coyote 171 × 戦備",
+              "tag": "#Y08CR0PQU",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Henrique Nerath",
+              "tag": "#2U8P0YQ92",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Nesk",
+              "tag": "#99220V0Q8",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "TomorrowBr",
+              "tag": "#YPJLVPL9U",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Psico 2k25",
+              "tag": "#Q2UJJ89VG",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "matias?",
+              "tag": "#RCQQUGC9",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "SR • Neskau",
+              "tag": "#P8GLGPRP",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "dvnly",
+              "tag": "#QR2JLQ2RR",
+              "th": 19,
+              "atk": [],
+              "def_est": null
             }
           ]
         }
