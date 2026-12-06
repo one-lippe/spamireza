@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T13:30:25.469375Z",
+  "atualizado": "2026-12-06T13:40:17.880368Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -339,7 +339,9 @@
               "nome": "SR • Dog Apollo",
               "tag": "#YJ9R2GPJG",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 2
             },
             {
