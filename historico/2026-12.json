@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T21:50:25.075404Z",
+  "atualizado": "2026-12-06T22:00:33.312087Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -744,6 +744,25 @@
           "zona": "—"
         },
         {
+          "n": "Reikan",
+          "tag": "#GJYRCJ0PR",
+          "th": 19,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 78.0,
+          "idxb": 78.0,
+          "amostra": 100,
+          "mvp": 11,
+          "pos": 5,
+          "zona": "—"
+        },
+        {
           "n": "qvnly",
           "tag": "#GUCJQPVR9",
           "th": 19,
@@ -759,7 +778,7 @@
           "idxb": 78.0,
           "amostra": 100,
           "mvp": 12,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -778,7 +797,7 @@
           "idxb": 76.0,
           "amostra": 100,
           "mvp": 11,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -797,7 +816,7 @@
           "idxb": 74.0,
           "amostra": 100,
           "mvp": 10,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -816,7 +835,7 @@
           "idxb": 74.0,
           "amostra": 100,
           "mvp": 10,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -835,7 +854,7 @@
           "idxb": 72.5,
           "amostra": 100,
           "mvp": 11,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -849,25 +868,6 @@
           "def": 0,
           "sof": 3.0,
           "ndef": 3,
-          "seg": 0,
-          "idx": 72.0,
-          "idxb": 72.0,
-          "amostra": 100,
-          "mvp": 9,
-          "pos": 10,
-          "zona": "—"
-        },
-        {
-          "n": "Reikan",
-          "tag": "#GJYRCJ0PR",
-          "th": 19,
-          "atk": 3,
-          "est": 9,
-          "spa": 3.0,
-          "conf": 100,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 1,
           "seg": 0,
           "idx": 72.0,
           "idxb": 72.0,
