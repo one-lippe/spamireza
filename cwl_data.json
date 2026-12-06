@@ -747,9 +747,9 @@
           "atk": 2
         },
         "eles": {
-          "est": 5,
-          "destr": 11.533333333333333,
-          "atk": 2
+          "est": 9,
+          "destr": 22.466666666666665,
+          "atk": 4
         },
         "membros": [
           {
@@ -808,9 +808,14 @@
             "th": 19,
             "pos": 6,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 73,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 73
+              }
+            ]
           },
           {
             "nome": "SR • Dog Apollo",
@@ -918,9 +923,14 @@
             "th": 19,
             "pos": 16,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 91,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 91
+              }
+            ]
           }
         ]
       },
@@ -1110,9 +1120,9 @@
         "atk": 2
       },
       "eles": {
-        "est": 5,
-        "destr": 11.533333333333333,
-        "atk": 2
+        "est": 9,
+        "destr": 22.466666666666665,
+        "atk": 4
       },
       "membros": [
         {
@@ -1171,9 +1181,14 @@
           "th": 19,
           "pos": 6,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 73,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 73
+            }
+          ]
         },
         {
           "nome": "SR • Dog Apollo",
@@ -1281,9 +1296,14 @@
           "th": 19,
           "pos": 16,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 91,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 91
+            }
+          ]
         }
       ]
     },
@@ -2024,9 +2044,9 @@
           "atk": 11
         },
         "eles": {
-          "est": 27,
-          "destr": 67.93333333333334,
-          "atk": 11
+          "est": 29,
+          "destr": 73.06666666666666,
+          "atk": 12
         },
         "membros": [
           {
@@ -2245,9 +2265,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 77,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 77
+              }
+            ]
           },
           {
             "nome": "SR • The off",
@@ -2477,9 +2502,9 @@
         "atk": 11
       },
       "eles": {
-        "est": 27,
-        "destr": 67.93333333333334,
-        "atk": 11
+        "est": 29,
+        "destr": 73.06666666666666,
+        "atk": 12
       },
       "membros": [
         {
@@ -2698,9 +2723,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 77,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 77
+            }
+          ]
         },
         {
           "nome": "SR • The off",
