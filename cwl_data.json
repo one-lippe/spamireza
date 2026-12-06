@@ -742,9 +742,9 @@
         "inicio": "20261206T080554.000Z",
         "fim": "20261207T080554.000Z",
         "nos": {
-          "est": 25,
-          "destr": 57.13333333333333,
-          "atk": 9
+          "est": 27,
+          "destr": 62.8,
+          "atk": 10
         },
         "eles": {
           "est": 27,
@@ -772,7 +772,12 @@
             "tag": "#8PUL8JPC",
             "th": 19,
             "pos": 2,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 85
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -1190,9 +1195,9 @@
       "inicio": "20261206T080554.000Z",
       "fim": "20261207T080554.000Z",
       "nos": {
-        "est": 25,
-        "destr": 57.13333333333333,
-        "atk": 9
+        "est": 27,
+        "destr": 62.8,
+        "atk": 10
       },
       "eles": {
         "est": 27,
@@ -1220,7 +1225,12 @@
           "tag": "#8PUL8JPC",
           "th": 19,
           "pos": 2,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 85
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -2510,9 +2520,9 @@
           "atk": 2
         },
         "eles": {
-          "est": 6,
-          "destr": 13.333333333333334,
-          "atk": 2
+          "est": 9,
+          "destr": 20.0,
+          "atk": 3
         },
         "membros": [
           {
@@ -2551,9 +2561,14 @@
             "th": 19,
             "pos": 4,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR - JON SNOW 2",
@@ -2873,9 +2888,9 @@
         "atk": 2
       },
       "eles": {
-        "est": 6,
-        "destr": 13.333333333333334,
-        "atk": 2
+        "est": 9,
+        "destr": 20.0,
+        "atk": 3
       },
       "membros": [
         {
@@ -2914,9 +2929,14 @@
           "th": 19,
           "pos": 4,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR - JON SNOW 2",
@@ -4451,9 +4471,9 @@
         "inicio": "20261206T010615.000Z",
         "fim": "20261207T010615.000Z",
         "nos": {
-          "est": 50,
-          "destr": 58.93333333333333,
-          "atk": 19
+          "est": 53,
+          "destr": 62.266666666666666,
+          "atk": 20
         },
         "eles": {
           "est": 56,
@@ -4546,7 +4566,12 @@
             "tag": "#20GJVUJLU",
             "th": 19,
             "pos": 5,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 2,
             "def_destr": 99,
             "defesas": [
@@ -5294,9 +5319,9 @@
       "inicio": "20261206T010615.000Z",
       "fim": "20261207T010615.000Z",
       "nos": {
-        "est": 50,
-        "destr": 58.93333333333333,
-        "atk": 19
+        "est": 53,
+        "destr": 62.266666666666666,
+        "atk": 20
       },
       "eles": {
         "est": 56,
@@ -5389,7 +5414,12 @@
           "tag": "#20GJVUJLU",
           "th": 19,
           "pos": 5,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 2,
           "def_destr": 99,
           "defesas": [
