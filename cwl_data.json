@@ -747,9 +747,9 @@
           "atk": 0
         },
         "eles": {
-          "est": 0,
-          "destr": 0.0,
-          "atk": 0
+          "est": 2,
+          "destr": 4.866666666666666,
+          "atk": 1
         },
         "membros": [
           {
@@ -758,9 +758,14 @@
             "th": 19,
             "pos": 1,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 73,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 73
+              }
+            ]
           },
           {
             "nome": "SR - Legacy PX",
@@ -1090,9 +1095,9 @@
         "atk": 0
       },
       "eles": {
-        "est": 0,
-        "destr": 0.0,
-        "atk": 0
+        "est": 2,
+        "destr": 4.866666666666666,
+        "atk": 1
       },
       "membros": [
         {
@@ -1101,9 +1106,14 @@
           "th": 19,
           "pos": 1,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 73,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 73
+            }
+          ]
         },
         {
           "nome": "SR - Legacy PX",
