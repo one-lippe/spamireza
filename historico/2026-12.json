@@ -1,12 +1,31 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T20:10:22.195725Z",
+  "atualizado": "2026-12-06T20:20:22.473974Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
       "liga": "Titan League II",
       "mode": "rank",
       "rank": [
+        {
+          "n": "Levi_Neiva 2",
+          "tag": "#90GRYGJVP",
+          "th": 19,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 22,
+          "sof": 2.3,
+          "ndef": 3,
+          "seg": 2,
+          "idx": 87.8,
+          "idxb": 87.8,
+          "amostra": 100,
+          "mvp": 11,
+          "pos": 1,
+          "zona": "—"
+        },
         {
           "n": "Jan",
           "tag": "#2899CRJG",
@@ -23,7 +42,7 @@
           "idxb": 87.8,
           "amostra": 100,
           "mvp": 11,
-          "pos": 1,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -42,7 +61,7 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 10,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -61,7 +80,7 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 10,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -80,25 +99,6 @@
           "idxb": 81.5,
           "amostra": 100,
           "mvp": 10,
-          "pos": 4,
-          "zona": "—"
-        },
-        {
-          "n": "Levi_Neiva 2",
-          "tag": "#90GRYGJVP",
-          "th": 19,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 67,
-          "def": 22,
-          "sof": 2.3,
-          "ndef": 3,
-          "seg": 2,
-          "idx": 79.2,
-          "idxb": 79.2,
-          "amostra": 67,
-          "mvp": 8,
           "pos": 5,
           "zona": "—"
         },
