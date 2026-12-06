@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T10:30:26.454109Z",
+  "atualizado": "2026-12-06T10:40:20.210088Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -283,7 +283,7 @@
           "conf": 50,
           "def": 0,
           "sof": 3.0,
-          "ndef": 1,
+          "ndef": 2,
           "seg": 0,
           "idx": 51.1,
           "idxb": 51.1,
@@ -801,6 +801,25 @@
           "zona": "—"
         },
         {
+          "n": "GSAzevedo30 #2",
+          "tag": "#29882J2L2",
+          "th": 17,
+          "atk": 2,
+          "est": 6,
+          "spa": 3.0,
+          "conf": 67,
+          "def": 22,
+          "sof": 2.3,
+          "ndef": 3,
+          "seg": 1,
+          "idx": 68.5,
+          "idxb": 68.5,
+          "amostra": 67,
+          "mvp": 8,
+          "pos": 8,
+          "zona": "—"
+        },
+        {
           "n": "BC NOELLE ✓",
           "tag": "#LCJ8JG09V",
           "th": 18,
@@ -816,7 +835,7 @@
           "idxb": 67.5,
           "amostra": 67,
           "mvp": 7,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -835,7 +854,7 @@
           "idxb": 66.5,
           "amostra": 100,
           "mvp": 8,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -854,7 +873,7 @@
           "idxb": 64.5,
           "amostra": 67,
           "mvp": 6,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -873,7 +892,7 @@
           "idxb": 64.5,
           "amostra": 67,
           "mvp": 6,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -892,7 +911,7 @@
           "idxb": 64.5,
           "amostra": 67,
           "mvp": 6,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -911,32 +930,13 @@
           "idxb": 64.5,
           "amostra": 67,
           "mvp": 6,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
           "n": "psico raid 01",
           "tag": "#G8C9VLYVC",
           "th": 18,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 67,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 2,
-          "seg": 0,
-          "idx": 64.5,
-          "idxb": 64.5,
-          "amostra": 67,
-          "mvp": 6,
-          "pos": 14,
-          "zona": "—"
-        },
-        {
-          "n": "GSAzevedo30 #2",
-          "tag": "#29882J2L2",
-          "th": 17,
           "atk": 2,
           "est": 6,
           "spa": 3.0,
