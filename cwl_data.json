@@ -4433,7 +4433,7 @@
         "nos": {
           "est": 47,
           "destr": 55.6,
-          "atk": 17
+          "atk": 18
         },
         "eles": {
           "est": 56,
@@ -4506,7 +4506,12 @@
             "tag": "#20UUPGPCV",
             "th": 19,
             "pos": 4,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 65
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -5266,7 +5271,7 @@
       "nos": {
         "est": 47,
         "destr": 55.6,
-        "atk": 17
+        "atk": 18
       },
       "eles": {
         "est": 56,
@@ -5339,7 +5344,12 @@
           "tag": "#20UUPGPCV",
           "th": 19,
           "pos": 4,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 65
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
