@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T00:40:21.969054Z",
+  "atualizado": "2026-12-06T00:50:19.297504Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -189,7 +189,7 @@
               "atk": [
                 1
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR • Dog Apollo",
@@ -1000,7 +1000,7 @@
         {
           "g": 2,
           "vs": "kurd",
-          "state": "inWar",
+          "state": "warEnded",
           "size": 30,
           "jogadores": [
             {
