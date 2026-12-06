@@ -2184,9 +2184,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 29,
-          "destr": 73.06666666666666,
-          "atk": 12
+          "est": 31,
+          "destr": 78.73333333333333,
+          "atk": 13
         },
         "membros": [
           {
@@ -2300,9 +2300,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 85,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 85
+              }
+            ]
           },
           {
             "nome": "GSAzevedo30",
@@ -2662,9 +2667,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 29,
-        "destr": 73.06666666666666,
-        "atk": 12
+        "est": 31,
+        "destr": 78.73333333333333,
+        "atk": 13
       },
       "membros": [
         {
@@ -2778,9 +2783,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 85,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 85
+            }
+          ]
         },
         {
           "nome": "GSAzevedo30",
