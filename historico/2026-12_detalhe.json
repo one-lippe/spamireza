@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T14:50:20.640329Z",
+  "atualizado": "2026-12-06T15:00:26.922106Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -403,7 +403,9 @@
               "nome": "SR • Neskau",
               "tag": "#P8GLGPRP",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
@@ -1444,7 +1446,7 @@
               "tag": "#20UUPGPCV",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR . Kcatoyo",
