@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T02:20:18.778942Z",
+  "atualizado": "2026-12-06T02:30:20.659976Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -687,6 +687,25 @@
           "zona": "promo"
         },
         {
+          "n": "qvnly",
+          "tag": "#GUCJQPVR9",
+          "th": 19,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 50,
+          "sof": 1.5,
+          "ndef": 2,
+          "seg": 2,
+          "idx": 81.0,
+          "idxb": 81.0,
+          "amostra": 100,
+          "mvp": 12,
+          "pos": 2,
+          "zona": "promo"
+        },
+        {
           "n": "Ghostface",
           "tag": "#QQUC9JQ9R",
           "th": 17,
@@ -702,8 +721,8 @@
           "idxb": 75.0,
           "amostra": 100,
           "mvp": 10,
-          "pos": 2,
-          "zona": "promo"
+          "pos": 3,
+          "zona": "—"
         },
         {
           "n": "SR•InTheDark II",
@@ -721,32 +740,13 @@
           "idxb": 73.5,
           "amostra": 67,
           "mvp": 9,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
           "n": "♣️Dorindo Sena♣",
           "tag": "#8Y9V2QQ82",
           "th": 18,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 67,
-          "def": 50,
-          "sof": 1.5,
-          "ndef": 2,
-          "seg": 2,
-          "idx": 73.5,
-          "idxb": 73.5,
-          "amostra": 67,
-          "mvp": 9,
-          "pos": 4,
-          "zona": "—"
-        },
-        {
-          "n": "qvnly",
-          "tag": "#GUCJQPVR9",
-          "th": 19,
           "atk": 2,
           "est": 6,
           "spa": 3.0,
@@ -1010,25 +1010,6 @@
           "zona": "—"
         },
         {
-          "n": "nonick",
-          "tag": "#G890RJVCR",
-          "th": 19,
-          "atk": 1,
-          "est": 3,
-          "spa": 3.0,
-          "conf": 33,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 1,
-          "seg": 0,
-          "idx": 57.0,
-          "idxb": 57.0,
-          "amostra": 33,
-          "mvp": 3,
-          "pos": 19,
-          "zona": "—"
-        },
-        {
           "n": "SR • JotaErre",
           "tag": "#GRUG8UQGV",
           "th": 17,
@@ -1044,7 +1025,7 @@
           "idxb": 57.0,
           "amostra": 33,
           "mvp": 3,
-          "pos": 20,
+          "pos": 19,
           "zona": "—"
         },
         {
@@ -1063,7 +1044,7 @@
           "idxb": 56.3,
           "amostra": 67,
           "mvp": 5,
-          "pos": 21,
+          "pos": 20,
           "zona": "—"
         },
         {
@@ -1077,6 +1058,25 @@
           "def": 0,
           "sof": 3.0,
           "ndef": 2,
+          "seg": 0,
+          "idx": 56.3,
+          "idxb": 56.3,
+          "amostra": 67,
+          "mvp": 5,
+          "pos": 21,
+          "zona": "—"
+        },
+        {
+          "n": "nonick",
+          "tag": "#G890RJVCR",
+          "th": 19,
+          "atk": 2,
+          "est": 5,
+          "spa": 2.5,
+          "conf": 67,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
           "seg": 0,
           "idx": 56.3,
           "idxb": 56.3,
