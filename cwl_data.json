@@ -747,9 +747,9 @@
           "atk": 2
         },
         "eles": {
-          "est": 25,
-          "destr": 64.6,
-          "atk": 11
+          "est": 27,
+          "destr": 70.2,
+          "atk": 12
         },
         "membros": [
           {
@@ -788,9 +788,14 @@
             "th": 19,
             "pos": 3,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 84,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 84
+              }
+            ]
           },
           {
             "nome": "SR • InTheDark☆",
@@ -1155,9 +1160,9 @@
         "atk": 2
       },
       "eles": {
-        "est": 25,
-        "destr": 64.6,
-        "atk": 11
+        "est": 27,
+        "destr": 70.2,
+        "atk": 12
       },
       "membros": [
         {
@@ -1196,9 +1201,14 @@
           "th": 19,
           "pos": 3,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 84,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 84
+            }
+          ]
         },
         {
           "nome": "SR • InTheDark☆",
