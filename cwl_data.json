@@ -742,9 +742,9 @@
         "inicio": "20261206T080554.000Z",
         "fim": "20261207T080554.000Z",
         "nos": {
-          "est": 27,
-          "destr": 62.8,
-          "atk": 10
+          "est": 30,
+          "destr": 69.46666666666667,
+          "atk": 11
         },
         "eles": {
           "est": 27,
@@ -757,7 +757,12 @@
             "tag": "#8GGCQPYP",
             "th": 19,
             "pos": 1,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 2,
             "def_destr": 73,
             "defesas": [
@@ -1195,9 +1200,9 @@
       "inicio": "20261206T080554.000Z",
       "fim": "20261207T080554.000Z",
       "nos": {
-        "est": 27,
-        "destr": 62.8,
-        "atk": 10
+        "est": 30,
+        "destr": 69.46666666666667,
+        "atk": 11
       },
       "eles": {
         "est": 27,
@@ -1210,7 +1215,12 @@
           "tag": "#8GGCQPYP",
           "th": 19,
           "pos": 1,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 2,
           "def_destr": 73,
           "defesas": [
@@ -4481,14 +4491,14 @@
         "inicio": "20261206T010615.000Z",
         "fim": "20261207T010615.000Z",
         "nos": {
-          "est": 56,
-          "destr": 65.6,
-          "atk": 21
+          "est": 62,
+          "destr": 72.26666666666667,
+          "atk": 23
         },
         "eles": {
-          "est": 60,
-          "destr": 74.56666666666666,
-          "atk": 23
+          "est": 61,
+          "destr": 77.66666666666667,
+          "atk": 24
         },
         "membros": [
           {
@@ -4752,16 +4762,26 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 93,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 93
+              }
+            ]
           },
           {
             "nome": "100%War_⚡Slash⚡",
             "tag": "#8PURGU2YG",
             "th": 18,
             "pos": 17,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -4796,7 +4816,12 @@
             "tag": "#LCJ8JG09V",
             "th": 18,
             "pos": 19,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -5063,16 +5088,6 @@
             "defesas": []
           },
           {
-            "nome": "Lider Andre",
-            "tag": "#20UUPGPCV",
-            "th": 19,
-            "pos": 4,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
-          },
-          {
             "nome": "Santa",
             "tag": "#9CU9VLY2",
             "th": 19,
@@ -5331,6 +5346,16 @@
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
+          },
+          {
+            "nome": "unshaken",
+            "tag": "#QL89UQ0Q9",
+            "th": 14,
+            "pos": 34,
+            "ataques": [],
+            "def_estrelas": null,
+            "def_destr": null,
+            "defesas": []
           }
         ]
       }
@@ -5344,14 +5369,14 @@
       "inicio": "20261206T010615.000Z",
       "fim": "20261207T010615.000Z",
       "nos": {
-        "est": 56,
-        "destr": 65.6,
-        "atk": 21
+        "est": 62,
+        "destr": 72.26666666666667,
+        "atk": 23
       },
       "eles": {
-        "est": 60,
-        "destr": 74.56666666666666,
-        "atk": 23
+        "est": 61,
+        "destr": 77.66666666666667,
+        "atk": 24
       },
       "membros": [
         {
@@ -5615,16 +5640,26 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 93,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 93
+            }
+          ]
         },
         {
           "nome": "100%War_⚡Slash⚡",
           "tag": "#8PURGU2YG",
           "th": 18,
           "pos": 17,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -5659,7 +5694,12 @@
           "tag": "#LCJ8JG09V",
           "th": 18,
           "pos": 19,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
