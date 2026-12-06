@@ -2530,9 +2530,9 @@
           "atk": 3
         },
         "eles": {
-          "est": 22,
-          "destr": 52.0,
-          "atk": 8
+          "est": 33,
+          "destr": 78.26666666666667,
+          "atk": 12
         },
         "membros": [
           {
@@ -2671,9 +2671,14 @@
             "th": 19,
             "pos": 11,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Coyote 157 × 戦備",
@@ -2681,9 +2686,14 @@
             "th": 19,
             "pos": 12,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "ＬＵＭＩＮＯＵＳ",
@@ -2691,9 +2701,14 @@
             "th": 19,
             "pos": 13,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 94,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 94
+              }
+            ]
           },
           {
             "nome": "SR • Dog Crazy",
@@ -2716,9 +2731,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • The off",
@@ -2928,9 +2948,9 @@
         "atk": 3
       },
       "eles": {
-        "est": 22,
-        "destr": 52.0,
-        "atk": 8
+        "est": 33,
+        "destr": 78.26666666666667,
+        "atk": 12
       },
       "membros": [
         {
@@ -3069,9 +3089,14 @@
           "th": 19,
           "pos": 11,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Coyote 157 × 戦備",
@@ -3079,9 +3104,14 @@
           "th": 19,
           "pos": 12,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "ＬＵＭＩＮＯＵＳ",
@@ -3089,9 +3119,14 @@
           "th": 19,
           "pos": 13,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 94,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 94
+            }
+          ]
         },
         {
           "nome": "SR • Dog Crazy",
@@ -3114,9 +3149,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • The off",
@@ -4546,9 +4586,9 @@
           "atk": 23
         },
         "eles": {
-          "est": 70,
-          "destr": 89.2,
-          "atk": 28
+          "est": 73,
+          "destr": 92.53333333333333,
+          "atk": 29
         },
         "membros": [
           {
@@ -5047,9 +5087,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • JotaErre",
@@ -5444,9 +5489,9 @@
         "atk": 23
       },
       "eles": {
-        "est": 70,
-        "destr": 89.2,
-        "atk": 28
+        "est": 73,
+        "destr": 92.53333333333333,
+        "atk": 29
       },
       "membros": [
         {
@@ -5945,9 +5990,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • JotaErre",
