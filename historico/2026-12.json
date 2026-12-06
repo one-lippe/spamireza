@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T15:10:17.087662Z",
+  "atualizado": "2026-12-06T15:20:22.270425Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -236,6 +236,25 @@
           "zona": "—"
         },
         {
+          "n": "SR • InTheDark☆",
+          "tag": "#PQRRG2YCP",
+          "th": 19,
+          "atk": 2,
+          "est": 4,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 2,
+          "seg": 0,
+          "idx": 64.1,
+          "idxb": 64.1,
+          "amostra": 67,
+          "mvp": 4,
+          "pos": 13,
+          "zona": "—"
+        },
+        {
           "n": "SR • JON SNOW",
           "tag": "#LYV2J2LU",
           "th": 19,
@@ -251,7 +270,7 @@
           "idxb": 64.1,
           "amostra": 67,
           "mvp": 4,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -270,7 +289,7 @@
           "idxb": 55.5,
           "amostra": 67,
           "mvp": 4,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -287,25 +306,6 @@
           "seg": 1,
           "idx": 52.0,
           "idxb": 52.0,
-          "amostra": 33,
-          "mvp": 2,
-          "pos": 15,
-          "zona": "—"
-        },
-        {
-          "n": "SR • InTheDark☆",
-          "tag": "#PQRRG2YCP",
-          "th": 19,
-          "atk": 1,
-          "est": 2,
-          "spa": 2.0,
-          "conf": 50,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 2,
-          "seg": 0,
-          "idx": 51.1,
-          "idxb": 51.1,
           "amostra": 33,
           "mvp": 2,
           "pos": 16,
@@ -744,6 +744,25 @@
           "zona": "—"
         },
         {
+          "n": "GSAzevedo30 #2",
+          "tag": "#29882J2L2",
+          "th": 17,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 22,
+          "sof": 2.3,
+          "ndef": 3,
+          "seg": 1,
+          "idx": 76.0,
+          "idxb": 76.0,
+          "amostra": 100,
+          "mvp": 11,
+          "pos": 5,
+          "zona": "—"
+        },
+        {
           "n": "Ghostface",
           "tag": "#QQUC9JQ9R",
           "th": 17,
@@ -759,7 +778,7 @@
           "idxb": 75.0,
           "amostra": 100,
           "mvp": 10,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -778,7 +797,7 @@
           "idxb": 73.5,
           "amostra": 67,
           "mvp": 9,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -797,7 +816,7 @@
           "idxb": 72.0,
           "amostra": 100,
           "mvp": 9,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -816,7 +835,7 @@
           "idxb": 70.5,
           "amostra": 100,
           "mvp": 10,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -835,7 +854,7 @@
           "idxb": 69.5,
           "amostra": 100,
           "mvp": 9,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -854,25 +873,6 @@
           "idxb": 68.5,
           "amostra": 100,
           "mvp": 9,
-          "pos": 10,
-          "zona": "—"
-        },
-        {
-          "n": "GSAzevedo30 #2",
-          "tag": "#29882J2L2",
-          "th": 17,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 67,
-          "def": 22,
-          "sof": 2.3,
-          "ndef": 3,
-          "seg": 1,
-          "idx": 68.5,
-          "idxb": 68.5,
-          "amostra": 67,
-          "mvp": 8,
           "pos": 11,
           "zona": "—"
         },
@@ -981,12 +981,12 @@
           "conf": 67,
           "def": 33,
           "sof": 2.0,
-          "ndef": 2,
-          "seg": 2,
+          "ndef": 3,
+          "seg": 3,
           "idx": 62.3,
           "idxb": 62.3,
           "amostra": 67,
-          "mvp": 7,
+          "mvp": 8,
           "pos": 17,
           "zona": "—"
         },

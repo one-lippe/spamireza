@@ -742,9 +742,9 @@
         "inicio": "20261206T080554.000Z",
         "fim": "20261207T080554.000Z",
         "nos": {
-          "est": 20,
-          "destr": 45.2,
-          "atk": 7
+          "est": 22,
+          "destr": 50.46666666666667,
+          "atk": 8
         },
         "eles": {
           "est": 27,
@@ -802,7 +802,12 @@
             "tag": "#PQRRG2YCP",
             "th": 19,
             "pos": 4,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 79
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -1180,9 +1185,9 @@
       "inicio": "20261206T080554.000Z",
       "fim": "20261207T080554.000Z",
       "nos": {
-        "est": 20,
-        "destr": 45.2,
-        "atk": 7
+        "est": 22,
+        "destr": 50.46666666666667,
+        "atk": 8
       },
       "eles": {
         "est": 27,
@@ -1240,7 +1245,12 @@
           "tag": "#PQRRG2YCP",
           "th": 19,
           "pos": 4,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 79
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -4345,14 +4355,14 @@
         "inicio": "20261206T010615.000Z",
         "fim": "20261207T010615.000Z",
         "nos": {
-          "est": 29,
-          "destr": 33.0,
-          "atk": 10
+          "est": 32,
+          "destr": 36.333333333333336,
+          "atk": 11
         },
         "eles": {
-          "est": 20,
-          "destr": 25.4,
-          "atk": 8
+          "est": 22,
+          "destr": 28.7,
+          "atk": 9
         },
         "membros": [
           {
@@ -4436,9 +4446,14 @@
             "th": 19,
             "pos": 5,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 99,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 99
+              }
+            ]
           },
           {
             "nome": "Reikan",
@@ -4735,7 +4750,12 @@
             "tag": "#29882J2L2",
             "th": 17,
             "pos": 31,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 1,
             "def_destr": 90,
             "defesas": [
@@ -5078,14 +5098,14 @@
       "inicio": "20261206T010615.000Z",
       "fim": "20261207T010615.000Z",
       "nos": {
-        "est": 29,
-        "destr": 33.0,
-        "atk": 10
+        "est": 32,
+        "destr": 36.333333333333336,
+        "atk": 11
       },
       "eles": {
-        "est": 20,
-        "destr": 25.4,
-        "atk": 8
+        "est": 22,
+        "destr": 28.7,
+        "atk": 9
       },
       "membros": [
         {
@@ -5169,9 +5189,14 @@
           "th": 19,
           "pos": 5,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 99,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 99
+            }
+          ]
         },
         {
           "nome": "Reikan",
@@ -5468,7 +5493,12 @@
           "tag": "#29882J2L2",
           "th": 17,
           "pos": 31,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 1,
           "def_destr": 90,
           "defesas": [

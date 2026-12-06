@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T15:10:17.089043Z",
+  "atualizado": "2026-12-06T15:20:22.271847Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -323,7 +323,9 @@
               "nome": "SR • InTheDark☆",
               "tag": "#PQRRG2YCP",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 3
             },
             {
@@ -1453,7 +1455,7 @@
               "tag": "#20GJVUJLU",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "Reikan",
@@ -1641,7 +1643,9 @@
               "nome": "GSAzevedo30 #2",
               "tag": "#29882J2L2",
               "th": 17,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 1
             }
           ]
