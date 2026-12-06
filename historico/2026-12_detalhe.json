@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T16:10:23.734009Z",
+  "atualizado": "2026-12-06T16:20:19.538635Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1483,7 +1483,7 @@
               "tag": "#RP8VCCUV",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR•InTheDark II",
@@ -1636,8 +1636,10 @@
               "nome": "psico raid 01",
               "tag": "#G8C9VLYVC",
               "th": 18,
-              "atk": [],
-              "def_est": null
+              "atk": [
+                3
+              ],
+              "def_est": 3
             },
             {
               "nome": "GSAzevedo30 #2",
