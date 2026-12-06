@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T12:10:21.586926Z",
+  "atualizado": "2026-12-06T12:20:20.106620Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -338,7 +338,7 @@
               "tag": "#YJ9R2GPJG",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "MAJ0R FiV3",
@@ -368,7 +368,7 @@
               "tag": "#99220V0Q8",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "TomorrowBr",
@@ -384,7 +384,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "matias?",
@@ -736,7 +736,9 @@
               "nome": "SR - JON SNOW 2",
               "tag": "#9VV909C89",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 1
             },
             {
@@ -1403,7 +1405,7 @@
               "tag": "#LLLU0VQCL",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "Sene",
