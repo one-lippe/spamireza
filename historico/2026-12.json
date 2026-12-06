@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T20:50:24.234491Z",
+  "atualizado": "2026-12-06T21:00:29.228248Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -357,6 +357,25 @@
           "zona": "promo"
         },
         {
+          "n": "Ligeirinh0xD",
+          "tag": "#GRR2G9LP0",
+          "th": 19,
+          "atk": 4,
+          "est": 12,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 78.3,
+          "idxb": 78.3,
+          "amostra": 100,
+          "mvp": 13,
+          "pos": 2,
+          "zona": "promo"
+        },
+        {
           "n": "SR • C∆iç∆r∆",
           "tag": "#GL0PRCU9L",
           "th": 19,
@@ -368,11 +387,11 @@
           "sof": 1.5,
           "ndef": 2,
           "seg": 2,
-          "idx": 75.3,
+          "idx": 75.6,
           "idxb": 76.8,
           "amostra": 50,
           "mvp": 9,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -387,11 +406,11 @@
           "sof": 2.0,
           "ndef": 3,
           "seg": 2,
-          "idx": 75.2,
+          "idx": 75.4,
           "idxb": 75.7,
           "amostra": 75,
           "mvp": 11,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -406,11 +425,11 @@
           "sof": 2.0,
           "ndef": 3,
           "seg": 2,
-          "idx": 75.2,
+          "idx": 75.3,
           "idxb": 75.6,
           "amostra": 75,
           "mvp": 12,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -429,7 +448,7 @@
           "idxb": 73.5,
           "amostra": 75,
           "mvp": 11,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -448,7 +467,7 @@
           "idxb": 73.5,
           "amostra": 75,
           "mvp": 11,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -467,31 +486,12 @@
           "idxb": 73.0,
           "amostra": 100,
           "mvp": 12,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
           "n": "Coyote 157 × 戦備",
           "tag": "#G0GGQRP9V",
-          "th": 19,
-          "atk": 3,
-          "est": 9,
-          "spa": 3.0,
-          "conf": 75,
-          "def": 17,
-          "sof": 2.5,
-          "ndef": 2,
-          "seg": 1,
-          "idx": 72.5,
-          "idxb": 72.5,
-          "amostra": 75,
-          "mvp": 10,
-          "pos": 8,
-          "zona": "—"
-        },
-        {
-          "n": "Ligeirinh0xD",
-          "tag": "#GRR2G9LP0",
           "th": 19,
           "atk": 3,
           "est": 9,
@@ -668,6 +668,25 @@
       "mode": "rank",
       "rank": [
         {
+          "n": "F4KER",
+          "tag": "#QQQ8VQPL0",
+          "th": 18,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 56,
+          "sof": 1.3,
+          "ndef": 3,
+          "seg": 3,
+          "idx": 82.0,
+          "idxb": 82.0,
+          "amostra": 100,
+          "mvp": 14,
+          "pos": 1,
+          "zona": "promo"
+        },
+        {
           "n": "SR•InTheDark II",
           "tag": "#Q9PL0CUU",
           "th": 19,
@@ -683,12 +702,12 @@
           "idxb": 81.0,
           "amostra": 100,
           "mvp": 12,
-          "pos": 1,
+          "pos": 2,
           "zona": "promo"
         },
         {
-          "n": "F4KER",
-          "tag": "#QQQ8VQPL0",
+          "n": "♣️Dorindo Sena♣",
+          "tag": "#8Y9V2QQ82",
           "th": 18,
           "atk": 3,
           "est": 9,
@@ -702,8 +721,8 @@
           "idxb": 81.0,
           "amostra": 100,
           "mvp": 12,
-          "pos": 2,
-          "zona": "promo"
+          "pos": 3,
+          "zona": "—"
         },
         {
           "n": "qvnly",
@@ -721,7 +740,7 @@
           "idxb": 81.0,
           "amostra": 100,
           "mvp": 12,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -740,7 +759,7 @@
           "idxb": 78.0,
           "amostra": 100,
           "mvp": 11,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -759,7 +778,7 @@
           "idxb": 76.0,
           "amostra": 100,
           "mvp": 11,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -778,7 +797,7 @@
           "idxb": 75.0,
           "amostra": 100,
           "mvp": 10,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -797,25 +816,6 @@
           "idxb": 72.5,
           "amostra": 100,
           "mvp": 11,
-          "pos": 7,
-          "zona": "—"
-        },
-        {
-          "n": "♣️Dorindo Sena♣",
-          "tag": "#8Y9V2QQ82",
-          "th": 18,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 67,
-          "def": 50,
-          "sof": 1.5,
-          "ndef": 2,
-          "seg": 2,
-          "idx": 72.4,
-          "idxb": 73.5,
-          "amostra": 67,
-          "mvp": 9,
           "pos": 8,
           "zona": "—"
         },
@@ -1038,7 +1038,7 @@
           "conf": 67,
           "def": 0,
           "sof": 3.0,
-          "ndef": 2,
+          "ndef": 3,
           "seg": 0,
           "idx": 64.5,
           "idxb": 64.5,

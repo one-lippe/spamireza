@@ -2515,9 +2515,9 @@
         "inicio": "20261206T170127.000Z",
         "fim": "20261207T170127.000Z",
         "nos": {
-          "est": 5,
-          "destr": 12.8,
-          "atk": 2
+          "est": 8,
+          "destr": 19.466666666666665,
+          "atk": 3
         },
         "eles": {
           "est": 9,
@@ -2675,7 +2675,12 @@
             "tag": "#GRR2G9LP0",
             "th": 19,
             "pos": 15,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -2883,9 +2888,9 @@
       "inicio": "20261206T170127.000Z",
       "fim": "20261207T170127.000Z",
       "nos": {
-        "est": 5,
-        "destr": 12.8,
-        "atk": 2
+        "est": 8,
+        "destr": 19.466666666666665,
+        "atk": 3
       },
       "eles": {
         "est": 9,
@@ -3043,7 +3048,12 @@
           "tag": "#GRR2G9LP0",
           "th": 19,
           "pos": 15,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -4471,14 +4481,14 @@
         "inicio": "20261206T010615.000Z",
         "fim": "20261207T010615.000Z",
         "nos": {
-          "est": 53,
-          "destr": 62.266666666666666,
-          "atk": 20
+          "est": 56,
+          "destr": 65.6,
+          "atk": 21
         },
         "eles": {
-          "est": 56,
-          "destr": 68.33333333333333,
-          "atk": 21
+          "est": 60,
+          "destr": 74.56666666666666,
+          "atk": 23
         },
         "membros": [
           {
@@ -4736,7 +4746,12 @@
             "tag": "#8Y9V2QQ82",
             "th": 18,
             "pos": 16,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -4767,9 +4782,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 87,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 87
+              }
+            ]
           },
           {
             "nome": "BC NOELLE ✓",
@@ -4882,9 +4902,14 @@
             "th": 17,
             "pos": 25,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Líder André 3",
@@ -5319,14 +5344,14 @@
       "inicio": "20261206T010615.000Z",
       "fim": "20261207T010615.000Z",
       "nos": {
-        "est": 53,
-        "destr": 62.266666666666666,
-        "atk": 20
+        "est": 56,
+        "destr": 65.6,
+        "atk": 21
       },
       "eles": {
-        "est": 56,
-        "destr": 68.33333333333333,
-        "atk": 21
+        "est": 60,
+        "destr": 74.56666666666666,
+        "atk": 23
       },
       "membros": [
         {
@@ -5584,7 +5609,12 @@
           "tag": "#8Y9V2QQ82",
           "th": 18,
           "pos": 16,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -5615,9 +5645,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 87,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 87
+            }
+          ]
         },
         {
           "nome": "BC NOELLE ✓",
@@ -5730,9 +5765,14 @@
           "th": 17,
           "pos": 25,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Líder André 3",
