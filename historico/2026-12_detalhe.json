@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T14:40:17.893933Z",
+  "atualizado": "2026-12-06T14:50:20.640329Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -371,7 +371,9 @@
               "nome": "Nesk",
               "tag": "#99220V0Q8",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 2
             },
             {
@@ -1426,7 +1428,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "PaiDeFamilia",
@@ -1435,7 +1437,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "Lider Andre",
@@ -1483,7 +1485,9 @@
               "nome": "SR•InTheDark II",
               "tag": "#Q9PL0CUU",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
