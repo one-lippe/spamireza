@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-06T14:00:28.183058Z",
+  "atualizado": "2026-12-06T14:10:21.749396Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -798,7 +798,9 @@
               "nome": "LSWRTH",
               "tag": "#YVU0L88P",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
