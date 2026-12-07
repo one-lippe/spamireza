@@ -3172,9 +3172,9 @@
           "atk": 3
         },
         "eles": {
-          "est": 20,
-          "destr": 46.4,
-          "atk": 7
+          "est": 23,
+          "destr": 53.06666666666667,
+          "atk": 8
         },
         "membros": [
           {
@@ -3363,9 +3363,14 @@
             "th": 19,
             "pos": 16,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Darth Revan",
@@ -3565,9 +3570,9 @@
         "atk": 3
       },
       "eles": {
-        "est": 20,
-        "destr": 46.4,
-        "atk": 7
+        "est": 23,
+        "destr": 53.06666666666667,
+        "atk": 8
       },
       "membros": [
         {
@@ -3756,9 +3761,14 @@
           "th": 19,
           "pos": 16,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Darth Revan",
