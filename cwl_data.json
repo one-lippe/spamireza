@@ -1068,9 +1068,9 @@
           "atk": 4
         },
         "eles": {
-          "est": 23,
-          "destr": 52.06666666666667,
-          "atk": 8
+          "est": 26,
+          "destr": 58.733333333333334,
+          "atk": 9
         },
         "membros": [
           {
@@ -1264,9 +1264,14 @@
             "th": 19,
             "pos": 15,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • Neskau",
@@ -1471,9 +1476,9 @@
         "atk": 4
       },
       "eles": {
-        "est": 23,
-        "destr": 52.06666666666667,
-        "atk": 8
+        "est": 26,
+        "destr": 58.733333333333334,
+        "atk": 9
       },
       "membros": [
         {
@@ -1667,9 +1672,14 @@
           "th": 19,
           "pos": 15,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • Neskau",
