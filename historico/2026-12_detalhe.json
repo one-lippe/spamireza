@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T20:20:27.286148Z",
+  "atualizado": "2026-12-07T20:30:34.036818Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -503,7 +503,7 @@
               "tag": "#Y08CR0PQU",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "Henrique Nerath",
@@ -1157,7 +1157,7 @@
               "tag": "#PJ0YJLGJ",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "SrNunes",
@@ -1238,7 +1238,7 @@
               "tag": "#9LPJP9YPQ",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "Ligeirinh0xD",
@@ -2160,7 +2160,9 @@
               "nome": "rei do crime",
               "tag": "#RP8VCCUV",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {

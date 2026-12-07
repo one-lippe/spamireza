@@ -1068,9 +1068,9 @@
           "atk": 10
         },
         "eles": {
-          "est": 31,
-          "destr": 71.26666666666667,
-          "atk": 11
+          "est": 34,
+          "destr": 77.93333333333334,
+          "atk": 12
         },
         "membros": [
           {
@@ -1199,9 +1199,14 @@
             "th": 19,
             "pos": 9,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Henrique Nerath",
@@ -1516,9 +1521,9 @@
         "atk": 10
       },
       "eles": {
-        "est": 31,
-        "destr": 71.26666666666667,
-        "atk": 11
+        "est": 34,
+        "destr": 77.93333333333334,
+        "atk": 12
       },
       "membros": [
         {
@@ -1647,9 +1652,14 @@
           "th": 19,
           "pos": 9,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Henrique Nerath",
@@ -3152,9 +3162,9 @@
           "atk": 2
         },
         "eles": {
-          "est": 12,
-          "destr": 26.666666666666668,
-          "atk": 4
+          "est": 17,
+          "destr": 39.733333333333334,
+          "atk": 6
         },
         "membros": [
           {
@@ -3163,9 +3173,14 @@
             "th": 19,
             "pos": 1,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 96,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 96
+              }
+            ]
           },
           {
             "nome": "SrNunes",
@@ -3303,9 +3318,14 @@
             "th": 19,
             "pos": 14,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Ligeirinh0xD",
@@ -3525,9 +3545,9 @@
         "atk": 2
       },
       "eles": {
-        "est": 12,
-        "destr": 26.666666666666668,
-        "atk": 4
+        "est": 17,
+        "destr": 39.733333333333334,
+        "atk": 6
       },
       "membros": [
         {
@@ -3536,9 +3556,14 @@
           "th": 19,
           "pos": 1,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 96,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 96
+            }
+          ]
         },
         {
           "nome": "SrNunes",
@@ -3676,9 +3701,14 @@
           "th": 19,
           "pos": 14,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Ligeirinh0xD",
@@ -5734,9 +5764,9 @@
         "inicio": "20261207T010621.000Z",
         "fim": "20261208T010621.000Z",
         "nos": {
-          "est": 39,
-          "destr": 45.4,
-          "atk": 14
+          "est": 42,
+          "destr": 48.733333333333334,
+          "atk": 15
         },
         "eles": {
           "est": 76,
@@ -5869,7 +5899,12 @@
             "tag": "#RP8VCCUV",
             "th": 19,
             "pos": 10,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -6582,9 +6617,9 @@
       "inicio": "20261207T010621.000Z",
       "fim": "20261208T010621.000Z",
       "nos": {
-        "est": 39,
-        "destr": 45.4,
-        "atk": 14
+        "est": 42,
+        "destr": 48.733333333333334,
+        "atk": 15
       },
       "eles": {
         "est": 76,
@@ -6717,7 +6752,12 @@
           "tag": "#RP8VCCUV",
           "th": 19,
           "pos": 10,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
