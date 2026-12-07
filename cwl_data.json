@@ -1063,9 +1063,9 @@
         "inicio": "20261207T080601.000Z",
         "fim": "20261208T080601.000Z",
         "nos": {
-          "est": 14,
-          "destr": 43.8,
-          "atk": 7
+          "est": 15,
+          "destr": 49.266666666666666,
+          "atk": 8
         },
         "eles": {
           "est": 26,
@@ -1208,7 +1208,12 @@
             "tag": "#YPJLVPL9U",
             "th": 19,
             "pos": 11,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 1,
+                "destr": 82
+              }
+            ],
             "def_estrelas": 2,
             "def_destr": 81,
             "defesas": [
@@ -1395,6 +1400,16 @@
             "defesas": []
           },
           {
+            "nome": "MAJ0R FiV3",
+            "tag": "#LCR9YQGYY",
+            "th": 19,
+            "pos": 8,
+            "ataques": [],
+            "def_estrelas": null,
+            "def_destr": null,
+            "defesas": []
+          },
+          {
             "nome": "Coyote 171 × 戦備",
             "tag": "#Y08CR0PQU",
             "th": 19,
@@ -1425,16 +1440,6 @@
             "defesas": []
           },
           {
-            "nome": "TomorrowBr",
-            "tag": "#YPJLVPL9U",
-            "th": 19,
-            "pos": 12,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
-          },
-          {
             "nome": "Psico 2k25",
             "tag": "#Q2UJJ89VG",
             "th": 19,
@@ -1455,20 +1460,20 @@
             "defesas": []
           },
           {
-            "nome": "dvnly",
-            "tag": "#QR2JLQ2RR",
+            "nome": "SR • Neskau",
+            "tag": "#P8GLGPRP",
             "th": 19,
-            "pos": 15,
+            "pos": 16,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
           },
           {
-            "nome": "SR • Neskau",
-            "tag": "#P8GLGPRP",
+            "nome": "JohnziN~",
+            "tag": "#28JGR2Q0V",
             "th": 19,
-            "pos": 16,
+            "pos": 17,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -1486,9 +1491,9 @@
       "inicio": "20261207T080601.000Z",
       "fim": "20261208T080601.000Z",
       "nos": {
-        "est": 14,
-        "destr": 43.8,
-        "atk": 7
+        "est": 15,
+        "destr": 49.266666666666666,
+        "atk": 8
       },
       "eles": {
         "est": 26,
@@ -1631,7 +1636,12 @@
           "tag": "#YPJLVPL9U",
           "th": 19,
           "pos": 11,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 1,
+              "destr": 82
+            }
+          ],
           "def_estrelas": 2,
           "def_destr": 81,
           "defesas": [

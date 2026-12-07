@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T14:20:26.907973Z",
+  "atualizado": "2026-12-07T14:30:32.007512Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -57,7 +57,7 @@
           "sof": 2.3,
           "ndef": 3,
           "seg": 2,
-          "idx": 79.3,
+          "idx": 79.4,
           "idxb": 81.3,
           "amostra": 75,
           "mvp": 11,
@@ -95,7 +95,7 @@
           "sof": 2.8,
           "ndef": 4,
           "seg": 1,
-          "idx": 77.1,
+          "idx": 77.2,
           "idxb": 78.4,
           "amostra": 75,
           "mvp": 10,
@@ -114,7 +114,7 @@
           "sof": 2.2,
           "ndef": 4,
           "seg": 3,
-          "idx": 74.9,
+          "idx": 75.0,
           "idxb": 75.5,
           "amostra": 75,
           "mvp": 11,
@@ -274,6 +274,25 @@
           "zona": "—"
         },
         {
+          "n": "TomorrowBr",
+          "tag": "#YPJLVPL9U",
+          "th": 19,
+          "atk": 4,
+          "est": 6,
+          "spa": 1.5,
+          "conf": 100,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 4,
+          "seg": 2,
+          "idx": 58.1,
+          "idxb": 58.1,
+          "amostra": 100,
+          "mvp": 8,
+          "pos": 15,
+          "zona": "—"
+        },
+        {
           "n": "SR • InTheDark☆",
           "tag": "#PQRRG2YCP",
           "th": 19,
@@ -289,27 +308,8 @@
           "idxb": 55.5,
           "amostra": 50,
           "mvp": 4,
-          "pos": 15,
-          "zona": "—"
-        },
-        {
-          "n": "TomorrowBr",
-          "tag": "#YPJLVPL9U",
-          "th": 19,
-          "atk": 3,
-          "est": 5,
-          "spa": 1.67,
-          "conf": 75,
-          "def": 17,
-          "sof": 2.5,
-          "ndef": 4,
-          "seg": 2,
-          "idx": 54.7,
-          "idxb": 54.7,
-          "amostra": 75,
-          "mvp": 7,
           "pos": 16,
-          "zona": "rebx"
+          "zona": "—"
         },
         {
           "n": "JohnziN~",
