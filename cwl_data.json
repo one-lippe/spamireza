@@ -1477,8 +1477,8 @@
         }
       ]
     },
-    "liga": null,
-    "mult": 0.85,
+    "liga": "Titan League II",
+    "mult": 1.04,
     "season": "2026-12"
   },
   {
@@ -4591,9 +4591,9 @@
         "inicio": "20261206T010615.000Z",
         "fim": "20261207T010615.000Z",
         "nos": {
-          "est": 79,
-          "destr": 91.83333333333333,
-          "atk": 29
+          "est": 82,
+          "destr": 95.16666666666667,
+          "atk": 30
         },
         "eles": {
           "est": 74,
@@ -4766,7 +4766,12 @@
             "tag": "#RP8VCCUV",
             "th": 19,
             "pos": 10,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -5529,9 +5534,9 @@
       "inicio": "20261206T010615.000Z",
       "fim": "20261207T010615.000Z",
       "nos": {
-        "est": 79,
-        "destr": 91.83333333333333,
-        "atk": 29
+        "est": 82,
+        "destr": 95.16666666666667,
+        "atk": 30
       },
       "eles": {
         "est": 74,
@@ -5704,7 +5709,12 @@
           "tag": "#RP8VCCUV",
           "th": 19,
           "pos": 10,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
