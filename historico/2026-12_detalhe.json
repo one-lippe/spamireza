@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T03:10:20.241408Z",
+  "atualizado": "2026-12-07T03:20:26.333294Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -366,7 +366,7 @@
               "tag": "#Y08CR0PQU",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "Henrique Nerath",
@@ -390,7 +390,9 @@
               "nome": "TomorrowBr",
               "tag": "#YPJLVPL9U",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": null
             },
             {

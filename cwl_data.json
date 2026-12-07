@@ -742,14 +742,14 @@
         "inicio": "20261206T080554.000Z",
         "fim": "20261207T080554.000Z",
         "nos": {
-          "est": 35,
-          "destr": 81.66666666666667,
-          "atk": 13
+          "est": 37,
+          "destr": 85.86666666666666,
+          "atk": 14
         },
         "eles": {
-          "est": 27,
-          "destr": 70.2,
-          "atk": 12
+          "est": 30,
+          "destr": 76.86666666666666,
+          "atk": 13
         },
         "membros": [
           {
@@ -898,9 +898,14 @@
             "th": 19,
             "pos": 9,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Henrique Nerath",
@@ -942,7 +947,12 @@
             "tag": "#YPJLVPL9U",
             "th": 19,
             "pos": 12,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 63
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -1210,14 +1220,14 @@
       "inicio": "20261206T080554.000Z",
       "fim": "20261207T080554.000Z",
       "nos": {
-        "est": 35,
-        "destr": 81.66666666666667,
-        "atk": 13
+        "est": 37,
+        "destr": 85.86666666666666,
+        "atk": 14
       },
       "eles": {
-        "est": 27,
-        "destr": 70.2,
-        "atk": 12
+        "est": 30,
+        "destr": 76.86666666666666,
+        "atk": 13
       },
       "membros": [
         {
@@ -1366,9 +1376,14 @@
           "th": 19,
           "pos": 9,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Henrique Nerath",
@@ -1410,7 +1425,12 @@
           "tag": "#YPJLVPL9U",
           "th": 19,
           "pos": 12,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 63
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
