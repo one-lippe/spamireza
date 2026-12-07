@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T02:20:32.882169Z",
+  "atualizado": "2026-12-07T02:30:25.676245Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -357,6 +357,25 @@
           "zona": "promo"
         },
         {
+          "n": "SR • C∆iç∆r∆",
+          "tag": "#GL0PRCU9L",
+          "th": 19,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 44,
+          "sof": 1.7,
+          "ndef": 3,
+          "seg": 3,
+          "idx": 81.5,
+          "idxb": 83.6,
+          "amostra": 75,
+          "mvp": 13,
+          "pos": 2,
+          "zona": "promo"
+        },
+        {
           "n": "ＬＵＭＩＮＯＵＳ",
           "tag": "#2LLYCQPG8",
           "th": 19,
@@ -368,12 +387,12 @@
           "sof": 2.3,
           "ndef": 3,
           "seg": 2,
-          "idx": 78.2,
+          "idx": 78.4,
           "idxb": 79.4,
           "amostra": 75,
           "mvp": 11,
-          "pos": 2,
-          "zona": "promo"
+          "pos": 3,
+          "zona": "—"
         },
         {
           "n": "Ligeirinh0xD",
@@ -391,7 +410,7 @@
           "idxb": 77.3,
           "amostra": 100,
           "mvp": 13,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -410,7 +429,7 @@
           "idxb": 77.3,
           "amostra": 100,
           "mvp": 13,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -425,29 +444,10 @@
           "sof": 2.0,
           "ndef": 3,
           "seg": 2,
-          "idx": 75.4,
+          "idx": 75.6,
           "idxb": 75.7,
           "amostra": 75,
           "mvp": 11,
-          "pos": 5,
-          "zona": "—"
-        },
-        {
-          "n": "SR • C∆iç∆r∆",
-          "tag": "#GL0PRCU9L",
-          "th": 19,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 67,
-          "def": 44,
-          "sof": 1.7,
-          "ndef": 3,
-          "seg": 3,
-          "idx": 75.2,
-          "idxb": 75.7,
-          "amostra": 50,
-          "mvp": 10,
           "pos": 6,
           "zona": "—"
         },
