@@ -5332,14 +5332,14 @@
         "inicio": "20261207T010621.000Z",
         "fim": "20261208T010621.000Z",
         "nos": {
-          "est": 14,
-          "destr": 16.466666666666665,
-          "atk": 5
+          "est": 17,
+          "destr": 19.8,
+          "atk": 6
         },
         "eles": {
-          "est": 6,
-          "destr": 6.666666666666667,
-          "atk": 2
+          "est": 11,
+          "destr": 12.833333333333334,
+          "atk": 4
         },
         "membros": [
           {
@@ -5348,9 +5348,14 @@
             "th": 19,
             "pos": 1,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Sene",
@@ -5358,9 +5363,14 @@
             "th": 19,
             "pos": 2,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 85,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 85
+              }
+            ]
           },
           {
             "nome": "PaiDeFamilia",
@@ -5547,7 +5557,12 @@
             "tag": "#GUCJQPVR9",
             "th": 19,
             "pos": 22,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -6010,14 +6025,14 @@
       "inicio": "20261207T010621.000Z",
       "fim": "20261208T010621.000Z",
       "nos": {
-        "est": 14,
-        "destr": 16.466666666666665,
-        "atk": 5
+        "est": 17,
+        "destr": 19.8,
+        "atk": 6
       },
       "eles": {
-        "est": 6,
-        "destr": 6.666666666666667,
-        "atk": 2
+        "est": 11,
+        "destr": 12.833333333333334,
+        "atk": 4
       },
       "membros": [
         {
@@ -6026,9 +6041,14 @@
           "th": 19,
           "pos": 1,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Sene",
@@ -6036,9 +6056,14 @@
           "th": 19,
           "pos": 2,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 85,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 85
+            }
+          ]
         },
         {
           "nome": "PaiDeFamilia",
@@ -6225,7 +6250,12 @@
           "tag": "#GUCJQPVR9",
           "th": 19,
           "pos": 22,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
