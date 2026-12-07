@@ -747,9 +747,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 30,
-          "destr": 76.86666666666666,
-          "atk": 13
+          "est": 34,
+          "destr": 88.2,
+          "atk": 15
         },
         "membros": [
           {
@@ -923,9 +923,14 @@
                 "destr": 83
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 83,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 83
+              }
+            ]
           },
           {
             "nome": "Nesk",
@@ -958,9 +963,14 @@
                 "destr": 63
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 87,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 87
+              }
+            ]
           },
           {
             "nome": "Psico 2k25",
@@ -1230,9 +1240,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 30,
-        "destr": 76.86666666666666,
-        "atk": 13
+        "est": 34,
+        "destr": 88.2,
+        "atk": 15
       },
       "membros": [
         {
@@ -1406,9 +1416,14 @@
               "destr": 83
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 83,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 83
+            }
+          ]
         },
         {
           "nome": "Nesk",
@@ -1441,9 +1456,14 @@
               "destr": 63
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 87,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 87
+            }
+          ]
         },
         {
           "nome": "Psico 2k25",
