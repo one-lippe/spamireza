@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T23:30:30.019076Z",
+  "atualizado": "2026-12-07T23:40:24.229678Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -801,25 +801,6 @@
           "zona": "—"
         },
         {
-          "n": "♣️Dorindo Sena♣",
-          "tag": "#8Y9V2QQ82",
-          "th": 18,
-          "atk": 3,
-          "est": 9,
-          "spa": 3.0,
-          "conf": 75,
-          "def": 42,
-          "sof": 1.8,
-          "ndef": 4,
-          "seg": 3,
-          "idx": 72.5,
-          "idxb": 73.9,
-          "amostra": 75,
-          "mvp": 14,
-          "pos": 8,
-          "zona": "—"
-        },
-        {
           "n": "PaiDeFamilia",
           "tag": "#2GCJ8QC92",
           "th": 19,
@@ -835,7 +816,7 @@
           "idxb": 72.4,
           "amostra": 100,
           "mvp": 14,
-          "pos": 9,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -854,7 +835,7 @@
           "idxb": 72.4,
           "amostra": 100,
           "mvp": 14,
-          "pos": 10,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -873,7 +854,7 @@
           "idxb": 72.0,
           "amostra": 100,
           "mvp": 12,
-          "pos": 11,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -892,6 +873,25 @@
           "idxb": 72.0,
           "amostra": 100,
           "mvp": 12,
+          "pos": 11,
+          "zona": "—"
+        },
+        {
+          "n": "♣️Dorindo Sena♣",
+          "tag": "#8Y9V2QQ82",
+          "th": 18,
+          "atk": 4,
+          "est": 10,
+          "spa": 2.5,
+          "conf": 100,
+          "def": 42,
+          "sof": 1.8,
+          "ndef": 4,
+          "seg": 3,
+          "idx": 71.2,
+          "idxb": 71.2,
+          "amostra": 100,
+          "mvp": 15,
           "pos": 12,
           "zona": "—"
         },
