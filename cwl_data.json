@@ -2806,9 +2806,9 @@
         "inicio": "20261206T170127.000Z",
         "fim": "20261207T170127.000Z",
         "nos": {
-          "est": 34,
-          "destr": 80.46666666666667,
-          "atk": 13
+          "est": 40,
+          "destr": 92.26666666666667,
+          "atk": 15
         },
         "eles": {
           "est": 39,
@@ -2981,7 +2981,12 @@
             "tag": "#YVU0L88P",
             "th": 19,
             "pos": 11,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -2996,7 +3001,12 @@
             "tag": "#G0GGQRP9V",
             "th": 19,
             "pos": 12,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -3289,9 +3299,9 @@
       "inicio": "20261206T170127.000Z",
       "fim": "20261207T170127.000Z",
       "nos": {
-        "est": 34,
-        "destr": 80.46666666666667,
-        "atk": 13
+        "est": 40,
+        "destr": 92.26666666666667,
+        "atk": 15
       },
       "eles": {
         "est": 39,
@@ -3464,7 +3474,12 @@
           "tag": "#YVU0L88P",
           "th": 19,
           "pos": 11,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -3479,7 +3494,12 @@
           "tag": "#G0GGQRP9V",
           "th": 19,
           "pos": 12,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -5618,9 +5638,9 @@
           "atk": 11
         },
         "eles": {
-          "est": 73,
-          "destr": 84.33333333333333,
-          "atk": 26
+          "est": 76,
+          "destr": 87.66666666666667,
+          "atk": 27
         },
         "membros": [
           {
@@ -5979,9 +5999,14 @@
                 "destr": 94
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Líder André 3",
@@ -6446,9 +6471,9 @@
         "atk": 11
       },
       "eles": {
-        "est": 73,
-        "destr": 84.33333333333333,
-        "atk": 26
+        "est": 76,
+        "destr": 87.66666666666667,
+        "atk": 27
       },
       "membros": [
         {
@@ -6807,9 +6832,14 @@
               "destr": 94
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Líder André 3",
