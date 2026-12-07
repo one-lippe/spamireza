@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T05:20:25.744203Z",
+  "atualizado": "2026-12-07T05:30:26.345211Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -744,25 +744,6 @@
           "zona": "—"
         },
         {
-          "n": "SR•InTheDark II",
-          "tag": "#Q9PL0CUU",
-          "th": 19,
-          "atk": 3,
-          "est": 9,
-          "spa": 3.0,
-          "conf": 75,
-          "def": 44,
-          "sof": 1.7,
-          "ndef": 3,
-          "seg": 3,
-          "idx": 72.4,
-          "idxb": 74.4,
-          "amostra": 75,
-          "mvp": 13,
-          "pos": 5,
-          "zona": "—"
-        },
-        {
           "n": "Jan™",
           "tag": "#CJV9G22Q",
           "th": 18,
@@ -778,6 +759,25 @@
           "idxb": 74.4,
           "amostra": 75,
           "mvp": 13,
+          "pos": 5,
+          "zona": "—"
+        },
+        {
+          "n": "SR•InTheDark II",
+          "tag": "#Q9PL0CUU",
+          "th": 19,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 75,
+          "def": 42,
+          "sof": 1.8,
+          "ndef": 4,
+          "seg": 4,
+          "idx": 72.1,
+          "idxb": 73.9,
+          "amostra": 75,
+          "mvp": 14,
           "pos": 6,
           "zona": "—"
         },
@@ -1190,7 +1190,7 @@
           "conf": 50,
           "def": 0,
           "sof": 3.0,
-          "ndef": 2,
+          "ndef": 3,
           "seg": 0,
           "idx": 52.5,
           "idxb": 52.5,

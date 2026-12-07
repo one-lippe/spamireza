@@ -5337,9 +5337,9 @@
           "atk": 6
         },
         "eles": {
-          "est": 27,
-          "destr": 31.8,
-          "atk": 10
+          "est": 32,
+          "destr": 37.93333333333333,
+          "atk": 12
         },
         "membros": [
           {
@@ -5468,9 +5468,14 @@
             "th": 19,
             "pos": 11,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 84,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 84
+              }
+            ]
           },
           {
             "nome": "nonick",
@@ -5478,9 +5483,14 @@
             "th": 19,
             "pos": 12,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • Eduhh",
@@ -6060,9 +6070,9 @@
         "atk": 6
       },
       "eles": {
-        "est": 27,
-        "destr": 31.8,
-        "atk": 10
+        "est": 32,
+        "destr": 37.93333333333333,
+        "atk": 12
       },
       "membros": [
         {
@@ -6191,9 +6201,14 @@
           "th": 19,
           "pos": 11,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 84,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 84
+            }
+          ]
         },
         {
           "nome": "nonick",
@@ -6201,9 +6216,14 @@
           "th": 19,
           "pos": 12,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • Eduhh",
