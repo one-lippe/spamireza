@@ -5337,9 +5337,9 @@
           "atk": 6
         },
         "eles": {
-          "est": 61,
-          "destr": 71.0,
-          "atk": 22
+          "est": 64,
+          "destr": 74.33333333333333,
+          "atk": 23
         },
         "membros": [
           {
@@ -5613,9 +5613,14 @@
             "th": 18,
             "pos": 21,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "qvnly",
@@ -6120,9 +6125,9 @@
         "atk": 6
       },
       "eles": {
-        "est": 61,
-        "destr": 71.0,
-        "atk": 22
+        "est": 64,
+        "destr": 74.33333333333333,
+        "atk": 23
       },
       "membros": [
         {
@@ -6396,9 +6401,14 @@
           "th": 18,
           "pos": 21,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "qvnly",
