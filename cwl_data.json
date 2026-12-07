@@ -5337,9 +5337,9 @@
           "atk": 6
         },
         "eles": {
-          "est": 32,
-          "destr": 37.93333333333333,
-          "atk": 12
+          "est": 38,
+          "destr": 44.6,
+          "atk": 14
         },
         "membros": [
           {
@@ -5513,9 +5513,14 @@
             "th": 19,
             "pos": 15,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "♣️Dorindo Sena♣",
@@ -5613,9 +5618,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "abraão",
@@ -6070,9 +6080,9 @@
         "atk": 6
       },
       "eles": {
-        "est": 32,
-        "destr": 37.93333333333333,
-        "atk": 12
+        "est": 38,
+        "destr": 44.6,
+        "atk": 14
       },
       "membros": [
         {
@@ -6246,9 +6256,14 @@
           "th": 19,
           "pos": 15,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "♣️Dorindo Sena♣",
@@ -6346,9 +6361,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "abraão",
