@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T12:30:31.255226Z",
+  "atualizado": "2026-12-07T12:40:26.314251Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1017,7 +1017,9 @@
               "nome": "tozim",
               "tag": "#9G22U9U2Y",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
