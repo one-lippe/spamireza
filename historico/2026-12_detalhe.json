@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T03:20:26.333294Z",
+  "atualizado": "2026-12-07T03:30:26.443084Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -885,7 +885,9 @@
               "nome": "SrNunes",
               "tag": "#2LY8G8Y9",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
@@ -1933,7 +1935,7 @@
               "tag": "#8PURGU2YG",
               "th": 18,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "F4KER",
