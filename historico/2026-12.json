@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T16:40:26.529226Z",
+  "atualizado": "2026-12-07T16:50:29.910338Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -839,6 +839,25 @@
           "zona": "—"
         },
         {
+          "n": "Jan™",
+          "tag": "#CJV9G22Q",
+          "th": 18,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 75,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 4,
+          "seg": 2,
+          "idx": 71.0,
+          "idxb": 72.4,
+          "amostra": 75,
+          "mvp": 13,
+          "pos": 10,
+          "zona": "—"
+        },
+        {
           "n": "SR • Eduhh",
           "tag": "#2Q9RYUCCP",
           "th": 19,
@@ -854,26 +873,26 @@
           "idxb": 70.9,
           "amostra": 100,
           "mvp": 13,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
-          "n": "Jan™",
-          "tag": "#CJV9G22Q",
-          "th": 18,
+          "n": "SR • JotaErre",
+          "tag": "#GRUG8UQGV",
+          "th": 17,
           "atk": 3,
           "est": 9,
           "spa": 3.0,
           "conf": 75,
-          "def": 33,
-          "sof": 2.0,
-          "ndef": 4,
-          "seg": 2,
-          "idx": 70.9,
-          "idxb": 72.4,
+          "def": 22,
+          "sof": 2.3,
+          "ndef": 3,
+          "seg": 1,
+          "idx": 69.5,
+          "idxb": 70.4,
           "amostra": 75,
-          "mvp": 13,
-          "pos": 11,
+          "mvp": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -892,7 +911,7 @@
           "idxb": 67.9,
           "amostra": 100,
           "mvp": 11,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -911,7 +930,7 @@
           "idxb": 67.9,
           "amostra": 100,
           "mvp": 11,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -930,7 +949,7 @@
           "idxb": 67.9,
           "amostra": 75,
           "mvp": 10,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -949,7 +968,7 @@
           "idxb": 66.4,
           "amostra": 75,
           "mvp": 9,
-          "pos": 15,
+          "pos": 16,
           "zona": "—"
         },
         {
@@ -968,7 +987,7 @@
           "idxb": 65.4,
           "amostra": 75,
           "mvp": 11,
-          "pos": 16,
+          "pos": 17,
           "zona": "—"
         },
         {
@@ -987,25 +1006,6 @@
           "idxb": 65.4,
           "amostra": 75,
           "mvp": 11,
-          "pos": 17,
-          "zona": "—"
-        },
-        {
-          "n": "SR • JotaErre",
-          "tag": "#GRUG8UQGV",
-          "th": 17,
-          "atk": 2,
-          "est": 6,
-          "spa": 3.0,
-          "conf": 50,
-          "def": 22,
-          "sof": 2.3,
-          "ndef": 3,
-          "seg": 1,
-          "idx": 64.8,
-          "idxb": 64.8,
-          "amostra": 50,
-          "mvp": 8,
           "pos": 18,
           "zona": "—"
         },
