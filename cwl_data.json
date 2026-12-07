@@ -1068,9 +1068,9 @@
           "atk": 10
         },
         "eles": {
-          "est": 29,
-          "destr": 65.4,
-          "atk": 10
+          "est": 31,
+          "destr": 71.26666666666667,
+          "atk": 11
         },
         "membros": [
           {
@@ -1184,9 +1184,14 @@
                 "destr": 97
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 88,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 88
+              }
+            ]
           },
           {
             "nome": "Coyote 171 × 戦備",
@@ -1511,9 +1516,9 @@
         "atk": 10
       },
       "eles": {
-        "est": 29,
-        "destr": 65.4,
-        "atk": 10
+        "est": 31,
+        "destr": 71.26666666666667,
+        "atk": 11
       },
       "membros": [
         {
@@ -1627,9 +1632,14 @@
               "destr": 97
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 88,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 88
+            }
+          ]
         },
         {
           "nome": "Coyote 171 × 戦備",
