@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T01:00:29.708605Z",
+  "atualizado": "2026-12-07T01:10:22.755339Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1546,7 +1546,7 @@
         {
           "g": 3,
           "vs": "king of persia",
-          "state": "inWar",
+          "state": "warEnded",
           "size": 30,
           "jogadores": [
             {
@@ -1818,6 +1818,224 @@
                 3
               ],
               "def_est": 1
+            }
+          ]
+        },
+        {
+          "g": 4,
+          "vs": "دوري لكلانات",
+          "state": "inWar",
+          "size": 30,
+          "jogadores": [
+            {
+              "nome": "MTZ",
+              "tag": "#LLLU0VQCL",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Sene",
+              "tag": "#8JQJYQC",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "PaiDeFamilia",
+              "tag": "#2GCJ8QC92",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Santa",
+              "tag": "#9CU9VLY2",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "SR . Kcatoyo",
+              "tag": "#20GJVUJLU",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Reikan",
+              "tag": "#GJYRCJ0PR",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "♣DnF◆",
+              "tag": "#8UY0889P9",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "rei do crime",
+              "tag": "#RP8VCCUV",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "SR•InTheDark II",
+              "tag": "#Q9PL0CUU",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "nonick",
+              "tag": "#G890RJVCR",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "SR • Eduhh",
+              "tag": "#2Q9RYUCCP",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "SR • Dennis",
+              "tag": "#82R9VYVGY",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "♣️Dorindo Sena♣",
+              "tag": "#8Y9V2QQ82",
+              "th": 18,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "100%War_⚡Slash⚡",
+              "tag": "#8PURGU2YG",
+              "th": 18,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "F4KER",
+              "tag": "#QQQ8VQPL0",
+              "th": 18,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "BC NOELLE ✓",
+              "tag": "#LCJ8JG09V",
+              "th": 18,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Lider André 2",
+              "tag": "#L9GRLYGVQ",
+              "th": 18,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Jan™",
+              "tag": "#CJV9G22Q",
+              "th": 18,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "qvnly",
+              "tag": "#GUCJQPVR9",
+              "th": 19,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "PaulinhoPH",
+              "tag": "#GVLGQ098",
+              "th": 18,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "abraão",
+              "tag": "#PCGCJRLRJ",
+              "th": 18,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "·Holtser Ω",
+              "tag": "#8GG88V2PU",
+              "th": 17,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Líder André 3",
+              "tag": "#GY0Q0VRL0",
+              "th": 17,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Gerion",
+              "tag": "#YP9L000LG",
+              "th": 17,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Ghostface",
+              "tag": "#QQUC9JQ9R",
+              "th": 17,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "SR • JotaErre",
+              "tag": "#GRUG8UQGV",
+              "th": 17,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "psico raid 01",
+              "tag": "#G8C9VLYVC",
+              "th": 18,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "GSAzevedo30 #2",
+              "tag": "#29882J2L2",
+              "th": 17,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "Ligeirinh2xD",
+              "tag": "#GCC98R22R",
+              "th": 16,
+              "atk": [],
+              "def_est": null
+            },
+            {
+              "nome": "unshaken",
+              "tag": "#QL89UQ0Q9",
+              "th": 14,
+              "atk": [],
+              "def_est": null
             }
           ]
         }
