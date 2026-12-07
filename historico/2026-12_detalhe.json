@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T20:40:30.495971Z",
+  "atualizado": "2026-12-07T20:50:28.145992Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -539,7 +539,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "matias?",
@@ -2279,7 +2279,9 @@
               "nome": "Líder André 3",
               "tag": "#GY0Q0VRL0",
               "th": 17,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 3
             },
             {

@@ -1068,9 +1068,9 @@
           "atk": 10
         },
         "eles": {
-          "est": 34,
-          "destr": 77.93333333333334,
-          "atk": 12
+          "est": 36,
+          "destr": 83.6,
+          "atk": 13
         },
         "membros": [
           {
@@ -1274,9 +1274,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 85,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 85
+              }
+            ]
           },
           {
             "nome": "matias?",
@@ -1521,9 +1526,9 @@
         "atk": 10
       },
       "eles": {
-        "est": 34,
-        "destr": 77.93333333333334,
-        "atk": 12
+        "est": 36,
+        "destr": 83.6,
+        "atk": 13
       },
       "membros": [
         {
@@ -1727,9 +1732,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 85,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 85
+            }
+          ]
         },
         {
           "nome": "matias?",
@@ -5764,9 +5774,9 @@
         "inicio": "20261207T010621.000Z",
         "fim": "20261208T010621.000Z",
         "nos": {
-          "est": 42,
-          "destr": 48.733333333333334,
-          "atk": 15
+          "est": 44,
+          "destr": 51.13333333333333,
+          "atk": 16
         },
         "eles": {
           "est": 76,
@@ -6159,7 +6169,12 @@
             "tag": "#GY0Q0VRL0",
             "th": 17,
             "pos": 26,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 72
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -6617,9 +6632,9 @@
       "inicio": "20261207T010621.000Z",
       "fim": "20261208T010621.000Z",
       "nos": {
-        "est": 42,
-        "destr": 48.733333333333334,
-        "atk": 15
+        "est": 44,
+        "destr": 51.13333333333333,
+        "atk": 16
       },
       "eles": {
         "est": 76,
@@ -7012,7 +7027,12 @@
           "tag": "#GY0Q0VRL0",
           "th": 17,
           "pos": 26,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 72
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
