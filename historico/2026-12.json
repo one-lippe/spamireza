@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T14:50:26.138904Z",
+  "atualizado": "2026-12-07T15:00:42.743843Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -57,7 +57,7 @@
           "sof": 2.3,
           "ndef": 3,
           "seg": 2,
-          "idx": 79.4,
+          "idx": 79.2,
           "idxb": 81.3,
           "amostra": 75,
           "mvp": 11,
@@ -95,7 +95,7 @@
           "sof": 2.8,
           "ndef": 4,
           "seg": 1,
-          "idx": 77.2,
+          "idx": 77.0,
           "idxb": 78.4,
           "amostra": 75,
           "mvp": 10,
@@ -114,7 +114,7 @@
           "sof": 2.2,
           "ndef": 4,
           "seg": 3,
-          "idx": 75.0,
+          "idx": 74.8,
           "idxb": 75.5,
           "amostra": 75,
           "mvp": 11,
@@ -217,6 +217,25 @@
           "zona": "—"
         },
         {
+          "n": "SR • InTheDark☆",
+          "tag": "#PQRRG2YCP",
+          "th": 19,
+          "atk": 3,
+          "est": 6,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 3,
+          "seg": 0,
+          "idx": 64.1,
+          "idxb": 64.1,
+          "amostra": 75,
+          "mvp": 6,
+          "pos": 12,
+          "zona": "—"
+        },
+        {
           "n": "SR • JON SNOW",
           "tag": "#LYV2J2LU",
           "th": 19,
@@ -232,7 +251,7 @@
           "idxb": 64.1,
           "amostra": 50,
           "mvp": 4,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -251,7 +270,7 @@
           "idxb": 64.0,
           "amostra": 75,
           "mvp": 7,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -270,7 +289,7 @@
           "idxb": 60.1,
           "amostra": 50,
           "mvp": 6,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -289,27 +308,8 @@
           "idxb": 58.1,
           "amostra": 100,
           "mvp": 8,
-          "pos": 15,
-          "zona": "—"
-        },
-        {
-          "n": "SR • InTheDark☆",
-          "tag": "#PQRRG2YCP",
-          "th": 19,
-          "atk": 2,
-          "est": 4,
-          "spa": 2.0,
-          "conf": 67,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 3,
-          "seg": 0,
-          "idx": 55.5,
-          "idxb": 55.5,
-          "amostra": 50,
-          "mvp": 4,
           "pos": 16,
-          "zona": "—"
+          "zona": "rebx"
         },
         {
           "n": "JohnziN~",
