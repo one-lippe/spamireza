@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T21:00:36.237963Z",
+  "atualizado": "2026-12-07T21:10:31.671967Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -850,7 +850,7 @@
           "sof": 2.0,
           "ndef": 4,
           "seg": 2,
-          "idx": 71.1,
+          "idx": 71.2,
           "idxb": 72.4,
           "amostra": 75,
           "mvp": 13,
@@ -907,7 +907,7 @@
           "sof": 2.3,
           "ndef": 3,
           "seg": 1,
-          "idx": 69.6,
+          "idx": 69.7,
           "idxb": 70.4,
           "amostra": 75,
           "mvp": 11,
@@ -1124,6 +1124,25 @@
           "zona": "—"
         },
         {
+          "n": "Lider André 2",
+          "tag": "#L9GRLYGVQ",
+          "th": 18,
+          "atk": 4,
+          "est": 8,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 8,
+          "sof": 2.8,
+          "ndef": 4,
+          "seg": 1,
+          "idx": 57.0,
+          "idxb": 57.0,
+          "amostra": 100,
+          "mvp": 9,
+          "pos": 25,
+          "zona": "—"
+        },
+        {
           "n": "Lider Andre",
           "tag": "#20UUPGPCV",
           "th": 19,
@@ -1139,7 +1158,7 @@
           "idxb": 55.5,
           "amostra": 75,
           "mvp": 6,
-          "pos": 25,
+          "pos": 26,
           "zona": "—"
         },
         {
@@ -1158,7 +1177,7 @@
           "idxb": 55.5,
           "amostra": 75,
           "mvp": 6,
-          "pos": 26,
+          "pos": 27,
           "zona": "—"
         },
         {
@@ -1177,7 +1196,7 @@
           "idxb": 55.5,
           "amostra": 25,
           "mvp": 2,
-          "pos": 27,
+          "pos": 28,
           "zona": "—"
         },
         {
@@ -1196,7 +1215,7 @@
           "idxb": 55.4,
           "amostra": 75,
           "mvp": 7,
-          "pos": 28,
+          "pos": 29,
           "zona": "—"
         },
         {
@@ -1213,25 +1232,6 @@
           "seg": 0,
           "idx": 55.4,
           "idxb": 55.4,
-          "amostra": 75,
-          "mvp": 7,
-          "pos": 29,
-          "zona": "—"
-        },
-        {
-          "n": "Lider André 2",
-          "tag": "#L9GRLYGVQ",
-          "th": 18,
-          "atk": 3,
-          "est": 6,
-          "spa": 2.0,
-          "conf": 75,
-          "def": 8,
-          "sof": 2.8,
-          "ndef": 4,
-          "seg": 1,
-          "idx": 51.4,
-          "idxb": 51.4,
           "amostra": 75,
           "mvp": 7,
           "pos": 30,
