@@ -2600,9 +2600,9 @@
           "atk": 10
         },
         "eles": {
-          "est": 33,
-          "destr": 78.26666666666667,
-          "atk": 12
+          "est": 39,
+          "destr": 95.4,
+          "atk": 15
         },
         "membros": [
           {
@@ -2811,9 +2811,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 73,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 73
+              }
+            ]
           },
           {
             "nome": "Ligeirinh0xD",
@@ -2846,9 +2851,14 @@
                 "destr": 23
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 84,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 84
+              }
+            ]
           },
           {
             "nome": "Darth Revan",
@@ -2861,9 +2871,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           }
         ]
       },
@@ -3053,9 +3068,9 @@
         "atk": 10
       },
       "eles": {
-        "est": 33,
-        "destr": 78.26666666666667,
-        "atk": 12
+        "est": 39,
+        "destr": 95.4,
+        "atk": 15
       },
       "membros": [
         {
@@ -3264,9 +3279,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 73,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 73
+            }
+          ]
         },
         {
           "nome": "Ligeirinh0xD",
@@ -3299,9 +3319,14 @@
               "destr": 23
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 84,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 84
+            }
+          ]
         },
         {
           "nome": "Darth Revan",
@@ -3314,9 +3339,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         }
       ]
     },
