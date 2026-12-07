@@ -5242,9 +5242,9 @@
         "inicio": "20261207T010621.000Z",
         "fim": "20261208T010621.000Z",
         "nos": {
-          "est": 6,
-          "destr": 6.666666666666667,
-          "atk": 2
+          "est": 11,
+          "destr": 13.133333333333333,
+          "atk": 4
         },
         "eles": {
           "est": 0,
@@ -5402,7 +5402,12 @@
             "tag": "#QQQ8VQPL0",
             "th": 18,
             "pos": 18,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -5477,7 +5482,12 @@
             "tag": "#8GG88V2PU",
             "th": 17,
             "pos": 25,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 94
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -5895,9 +5905,9 @@
       "inicio": "20261207T010621.000Z",
       "fim": "20261208T010621.000Z",
       "nos": {
-        "est": 6,
-        "destr": 6.666666666666667,
-        "atk": 2
+        "est": 11,
+        "destr": 13.133333333333333,
+        "atk": 4
       },
       "eles": {
         "est": 0,
@@ -6055,7 +6065,12 @@
           "tag": "#QQQ8VQPL0",
           "th": 18,
           "pos": 18,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -6130,7 +6145,12 @@
           "tag": "#8GG88V2PU",
           "th": 17,
           "pos": 25,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 94
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
