@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T15:50:26.806747Z",
+  "atualizado": "2026-12-07T16:00:31.472208Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -57,7 +57,7 @@
           "sof": 2.3,
           "ndef": 3,
           "seg": 2,
-          "idx": 79.2,
+          "idx": 79.4,
           "idxb": 81.3,
           "amostra": 75,
           "mvp": 11,
@@ -95,7 +95,7 @@
           "sof": 2.8,
           "ndef": 4,
           "seg": 1,
-          "idx": 77.0,
+          "idx": 77.2,
           "idxb": 78.4,
           "amostra": 75,
           "mvp": 10,
@@ -114,11 +114,30 @@
           "sof": 2.2,
           "ndef": 4,
           "seg": 3,
-          "idx": 74.8,
+          "idx": 75.0,
           "idxb": 75.5,
           "amostra": 75,
           "mvp": 11,
           "pos": 6,
+          "zona": "—"
+        },
+        {
+          "n": "SR - Legacy PX",
+          "tag": "#8PUL8JPC",
+          "th": 19,
+          "atk": 4,
+          "est": 10,
+          "spa": 2.5,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 4,
+          "seg": 0,
+          "idx": 73.7,
+          "idxb": 73.7,
+          "amostra": 100,
+          "mvp": 10,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -137,7 +156,7 @@
           "idxb": 73.5,
           "amostra": 100,
           "mvp": 11,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -156,7 +175,7 @@
           "idxb": 73.5,
           "amostra": 100,
           "mvp": 11,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -175,7 +194,7 @@
           "idxb": 70.3,
           "amostra": 75,
           "mvp": 8,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -194,7 +213,7 @@
           "idxb": 66.4,
           "amostra": 100,
           "mvp": 9,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -213,7 +232,7 @@
           "idxb": 66.4,
           "amostra": 75,
           "mvp": 7,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -232,7 +251,7 @@
           "idxb": 64.1,
           "amostra": 75,
           "mvp": 6,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -251,25 +270,6 @@
           "idxb": 64.1,
           "amostra": 50,
           "mvp": 4,
-          "pos": 13,
-          "zona": "—"
-        },
-        {
-          "n": "SR - Legacy PX",
-          "tag": "#8PUL8JPC",
-          "th": 19,
-          "atk": 3,
-          "est": 7,
-          "spa": 2.33,
-          "conf": 75,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 4,
-          "seg": 0,
-          "idx": 64.0,
-          "idxb": 64.0,
-          "amostra": 75,
-          "mvp": 7,
           "pos": 14,
           "zona": "—"
         },
