@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T11:40:19.832750Z",
+  "atualizado": "2026-12-07T11:50:25.772543Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -489,7 +489,9 @@
               "nome": "MAJ0R FiV3",
               "tag": "#LCR9YQGYY",
               "th": 19,
-              "atk": [],
+              "atk": [
+                1
+              ],
               "def_est": null
             },
             {

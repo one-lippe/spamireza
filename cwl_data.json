@@ -1063,9 +1063,9 @@
         "inicio": "20261207T080601.000Z",
         "fim": "20261208T080601.000Z",
         "nos": {
-          "est": 5,
-          "destr": 11.933333333333334,
-          "atk": 2
+          "est": 6,
+          "destr": 18.4,
+          "atk": 3
         },
         "eles": {
           "est": 17,
@@ -1158,7 +1158,12 @@
             "tag": "#LCR9YQGYY",
             "th": 19,
             "pos": 8,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 1,
+                "destr": 97
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -1335,20 +1340,20 @@
             "defesas": []
           },
           {
-            "nome": "Jan",
-            "tag": "#2899CRJG",
+            "nome": "SR • JON SNOW",
+            "tag": "#LYV2J2LU",
             "th": 19,
-            "pos": 7,
+            "pos": 6,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
           },
           {
-            "nome": "MAJ0R FiV3",
-            "tag": "#LCR9YQGYY",
+            "nome": "Jan",
+            "tag": "#2899CRJG",
             "th": 19,
-            "pos": 8,
+            "pos": 7,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -1446,9 +1451,9 @@
       "inicio": "20261207T080601.000Z",
       "fim": "20261208T080601.000Z",
       "nos": {
-        "est": 5,
-        "destr": 11.933333333333334,
-        "atk": 2
+        "est": 6,
+        "destr": 18.4,
+        "atk": 3
       },
       "eles": {
         "est": 17,
@@ -1541,7 +1546,12 @@
           "tag": "#LCR9YQGYY",
           "th": 19,
           "pos": 8,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 1,
+              "destr": 97
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
