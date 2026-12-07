@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T02:40:27.305135Z",
+  "atualizado": "2026-12-07T02:50:23.281589Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -961,7 +961,9 @@
               "nome": "SR • Dog Crazy",
               "tag": "#9LPJP9YPQ",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {

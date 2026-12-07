@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T02:40:27.303218Z",
+  "atualizado": "2026-12-07T02:50:23.279958Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -387,7 +387,7 @@
           "sof": 2.3,
           "ndef": 3,
           "seg": 2,
-          "idx": 78.3,
+          "idx": 78.2,
           "idxb": 79.4,
           "amostra": 75,
           "mvp": 11,
@@ -444,7 +444,7 @@
           "sof": 2.0,
           "ndef": 3,
           "seg": 2,
-          "idx": 75.5,
+          "idx": 75.4,
           "idxb": 75.7,
           "amostra": 75,
           "mvp": 11,
@@ -490,6 +490,25 @@
           "zona": "—"
         },
         {
+          "n": "SR • Dog Crazy",
+          "tag": "#9LPJP9YPQ",
+          "th": 19,
+          "atk": 3,
+          "est": 8,
+          "spa": 2.67,
+          "conf": 100,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 2,
+          "seg": 1,
+          "idx": 72.6,
+          "idxb": 72.6,
+          "amostra": 75,
+          "mvp": 9,
+          "pos": 9,
+          "zona": "—"
+        },
+        {
           "n": "SR - JON SNOW 2",
           "tag": "#9VV909C89",
           "th": 19,
@@ -505,7 +524,7 @@
           "idxb": 72.5,
           "amostra": 75,
           "mvp": 11,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -524,7 +543,7 @@
           "idxb": 72.5,
           "amostra": 100,
           "mvp": 12,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -543,7 +562,7 @@
           "idxb": 71.4,
           "amostra": 75,
           "mvp": 10,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -562,7 +581,7 @@
           "idxb": 69.3,
           "amostra": 75,
           "mvp": 9,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -581,25 +600,6 @@
           "idxb": 64.4,
           "amostra": 100,
           "mvp": 10,
-          "pos": 13,
-          "zona": "—"
-        },
-        {
-          "n": "SR • Dog Crazy",
-          "tag": "#9LPJP9YPQ",
-          "th": 19,
-          "atk": 2,
-          "est": 5,
-          "spa": 2.5,
-          "conf": 67,
-          "def": 17,
-          "sof": 2.5,
-          "ndef": 2,
-          "seg": 1,
-          "idx": 61.9,
-          "idxb": 61.9,
-          "amostra": 50,
-          "mvp": 6,
           "pos": 14,
           "zona": "—"
         },
