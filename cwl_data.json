@@ -3167,14 +3167,14 @@
         "inicio": "20261207T170133.000Z",
         "fim": "20261208T170133.000Z",
         "nos": {
-          "est": 6,
-          "destr": 13.333333333333334,
-          "atk": 2
+          "est": 9,
+          "destr": 20.0,
+          "atk": 3
         },
         "eles": {
-          "est": 17,
-          "destr": 39.733333333333334,
-          "atk": 6
+          "est": 20,
+          "destr": 46.4,
+          "atk": 7
         },
         "membros": [
           {
@@ -3212,7 +3212,12 @@
             "tag": "#9G22U9U2Y",
             "th": 19,
             "pos": 4,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -3258,9 +3263,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • C∆iç∆r∆",
@@ -3550,14 +3560,14 @@
       "inicio": "20261207T170133.000Z",
       "fim": "20261208T170133.000Z",
       "nos": {
-        "est": 6,
-        "destr": 13.333333333333334,
-        "atk": 2
+        "est": 9,
+        "destr": 20.0,
+        "atk": 3
       },
       "eles": {
-        "est": 17,
-        "destr": 39.733333333333334,
-        "atk": 6
+        "est": 20,
+        "destr": 46.4,
+        "atk": 7
       },
       "membros": [
         {
@@ -3595,7 +3605,12 @@
           "tag": "#9G22U9U2Y",
           "th": 19,
           "pos": 4,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -3641,9 +3656,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • C∆iç∆r∆",
