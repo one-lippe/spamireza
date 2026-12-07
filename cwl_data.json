@@ -1068,9 +1068,9 @@
           "atk": 4
         },
         "eles": {
-          "est": 20,
-          "destr": 45.4,
-          "atk": 7
+          "est": 23,
+          "destr": 52.06666666666667,
+          "atk": 8
         },
         "membros": [
           {
@@ -1099,9 +1099,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR - Legacy PX",
@@ -1466,9 +1471,9 @@
         "atk": 4
       },
       "eles": {
-        "est": 20,
-        "destr": 45.4,
-        "atk": 7
+        "est": 23,
+        "destr": 52.06666666666667,
+        "atk": 8
       },
       "membros": [
         {
@@ -1497,9 +1502,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR - Legacy PX",
@@ -5523,9 +5533,9 @@
         "inicio": "20261207T010621.000Z",
         "fim": "20261208T010621.000Z",
         "nos": {
-          "est": 26,
-          "destr": 29.8,
-          "atk": 9
+          "est": 29,
+          "destr": 33.13333333333333,
+          "atk": 10
         },
         "eles": {
           "est": 67,
@@ -5948,7 +5958,12 @@
             "tag": "#G8C9VLYVC",
             "th": 18,
             "pos": 30,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -6331,9 +6346,9 @@
       "inicio": "20261207T010621.000Z",
       "fim": "20261208T010621.000Z",
       "nos": {
-        "est": 26,
-        "destr": 29.8,
-        "atk": 9
+        "est": 29,
+        "destr": 33.13333333333333,
+        "atk": 10
       },
       "eles": {
         "est": 67,
@@ -6756,7 +6771,12 @@
           "tag": "#G8C9VLYVC",
           "th": 18,
           "pos": 30,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []

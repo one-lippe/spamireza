@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T12:40:26.314251Z",
+  "atualizado": "2026-12-07T12:50:20.830322Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -455,7 +455,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR - Legacy PX",
@@ -2168,7 +2168,9 @@
               "nome": "psico raid 01",
               "tag": "#G8C9VLYVC",
               "th": 18,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
