@@ -5608,9 +5608,9 @@
           "atk": 11
         },
         "eles": {
-          "est": 70,
-          "destr": 81.0,
-          "atk": 25
+          "est": 73,
+          "destr": 84.33333333333333,
+          "atk": 26
         },
         "membros": [
           {
@@ -5979,9 +5979,14 @@
             "th": 17,
             "pos": 26,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Gerion",
@@ -6431,9 +6436,9 @@
         "atk": 11
       },
       "eles": {
-        "est": 70,
-        "destr": 81.0,
-        "atk": 25
+        "est": 73,
+        "destr": 84.33333333333333,
+        "atk": 26
       },
       "membros": [
         {
@@ -6802,9 +6807,14 @@
           "th": 17,
           "pos": 26,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Gerion",
