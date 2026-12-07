@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-07T00:40:18.862887Z",
+  "atualizado": "2026-12-07T00:50:23.200298Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -372,7 +372,9 @@
               "nome": "Henrique Nerath",
               "tag": "#2U8P0YQ92",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": null
             },
             {
