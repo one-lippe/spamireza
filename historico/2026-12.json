@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T06:50:29.740183Z",
+  "atualizado": "2026-12-08T07:40:23.863883Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -934,25 +934,6 @@
           "zona": "—"
         },
         {
-          "n": "SR . Kcatoyo",
-          "tag": "#20GJVUJLU",
-          "th": 19,
-          "atk": 4,
-          "est": 11,
-          "spa": 2.75,
-          "conf": 80,
-          "def": 25,
-          "sof": 2.2,
-          "ndef": 4,
-          "seg": 3,
-          "idx": 67.4,
-          "idxb": 67.9,
-          "amostra": 80,
-          "mvp": 14,
-          "pos": 15,
-          "zona": "—"
-        },
-        {
           "n": "MTZ",
           "tag": "#LLLU0VQCL",
           "th": 19,
@@ -968,6 +949,25 @@
           "idxb": 67.5,
           "amostra": 80,
           "mvp": 12,
+          "pos": 15,
+          "zona": "—"
+        },
+        {
+          "n": "SR . Kcatoyo",
+          "tag": "#20GJVUJLU",
+          "th": 19,
+          "atk": 4,
+          "est": 11,
+          "spa": 2.75,
+          "conf": 80,
+          "def": 20,
+          "sof": 2.4,
+          "ndef": 5,
+          "seg": 3,
+          "idx": 66.6,
+          "idxb": 67.0,
+          "amostra": 80,
+          "mvp": 14,
           "pos": 16,
           "zona": "—"
         },

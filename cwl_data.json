@@ -1061,7 +1061,7 @@
         "adversario": "⚡АльтаирJunior⚡",
         "prep": "20261206T080717.000Z",
         "inicio": "20261207T080601.000Z",
-        "fim": "20261208T080601.000Z",
+        "fim": "20261208T083901.000Z",
         "nos": {
           "est": 34,
           "destr": 92.4,
@@ -1381,8 +1381,8 @@
         "teamSize": 15,
         "adversario": "Kannada premi",
         "prep": "20261207T080611.000Z",
-        "inicio": "20261208T080608.000Z",
-        "fim": "20261209T080608.000Z",
+        "inicio": "20261208T083725.000Z",
+        "fim": "20261209T083725.000Z",
         "nos": {
           "est": 0,
           "destr": 0.0,
@@ -1554,7 +1554,7 @@
       "adversario": "⚡АльтаирJunior⚡",
       "prep": "20261206T080717.000Z",
       "inicio": "20261207T080601.000Z",
-      "fim": "20261208T080601.000Z",
+      "fim": "20261208T083901.000Z",
       "nos": {
         "est": 34,
         "destr": 92.4,
@@ -3235,7 +3235,7 @@
         "adversario": "الرئاسة",
         "prep": "20261206T170135.000Z",
         "inicio": "20261207T170133.000Z",
-        "fim": "20261208T170133.000Z",
+        "fim": "20261208T173433.000Z",
         "nos": {
           "est": 24,
           "destr": 53.333333333333336,
@@ -3505,8 +3505,8 @@
         "teamSize": 15,
         "adversario": "HOME STAY",
         "prep": "20261207T170146.000Z",
-        "inicio": "20261208T170144.000Z",
-        "fim": "20261209T170144.000Z",
+        "inicio": "20261208T173404.000Z",
+        "fim": "20261209T173404.000Z",
         "nos": {
           "est": 0,
           "destr": 0.0,
@@ -3678,7 +3678,7 @@
       "adversario": "الرئاسة",
       "prep": "20261206T170135.000Z",
       "inicio": "20261207T170133.000Z",
-      "fim": "20261208T170133.000Z",
+      "fim": "20261208T173433.000Z",
       "nos": {
         "est": 24,
         "destr": 53.333333333333336,
@@ -6583,16 +6583,16 @@
         "adversario": "Eesti Klann",
         "prep": "20261207T010628.000Z",
         "inicio": "20261208T010626.000Z",
-        "fim": "20261209T010626.000Z",
+        "fim": "20261209T013846.000Z",
         "nos": {
           "est": 17,
           "destr": 21.733333333333334,
           "atk": 7
         },
         "eles": {
-          "est": 23,
-          "destr": 26.366666666666667,
-          "atk": 8
+          "est": 26,
+          "destr": 29.7,
+          "atk": 9
         },
         "membros": [
           {
@@ -6666,9 +6666,14 @@
             "th": 19,
             "pos": 6,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Reikan",
@@ -6978,8 +6983,8 @@
         "teamSize": 30,
         "adversario": "Insanos 2.1",
         "prep": "20261208T010944.000Z",
-        "inicio": "20261209T010941.000Z",
-        "fim": "20261210T010941.000Z",
+        "inicio": "20261209T014241.000Z",
+        "fim": "20261210T014241.000Z",
         "nos": {
           "est": 0,
           "destr": 0.0,
@@ -7301,16 +7306,16 @@
       "adversario": "Eesti Klann",
       "prep": "20261207T010628.000Z",
       "inicio": "20261208T010626.000Z",
-      "fim": "20261209T010626.000Z",
+      "fim": "20261209T013846.000Z",
       "nos": {
         "est": 17,
         "destr": 21.733333333333334,
         "atk": 7
       },
       "eles": {
-        "est": 23,
-        "destr": 26.366666666666667,
-        "atk": 8
+        "est": 26,
+        "destr": 29.7,
+        "atk": 9
       },
       "membros": [
         {
@@ -7384,9 +7389,14 @@
           "th": 19,
           "pos": 6,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Reikan",
