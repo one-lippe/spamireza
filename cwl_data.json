@@ -6590,9 +6590,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 35,
-          "destr": 39.7,
-          "atk": 12
+          "est": 38,
+          "destr": 43.03333333333333,
+          "atk": 13
         },
         "membros": [
           {
@@ -6941,9 +6941,14 @@
                 "destr": 91
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "psico raid 01",
@@ -7328,9 +7333,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 35,
-        "destr": 39.7,
-        "atk": 12
+        "est": 38,
+        "destr": 43.03333333333333,
+        "atk": 13
       },
       "membros": [
         {
@@ -7679,9 +7684,14 @@
               "destr": 91
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "psico raid 01",
