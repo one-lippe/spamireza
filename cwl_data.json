@@ -3403,9 +3403,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 39,
-          "destr": 91.86666666666666,
-          "atk": 14
+          "est": 42,
+          "destr": 98.53333333333333,
+          "atk": 15
         },
         "membros": [
           {
@@ -3619,9 +3619,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • Dog Crazy",
@@ -3891,9 +3896,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 39,
-        "destr": 91.86666666666666,
-        "atk": 14
+        "est": 42,
+        "destr": 98.53333333333333,
+        "atk": 15
       },
       "membros": [
         {
@@ -4107,9 +4112,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • Dog Crazy",
