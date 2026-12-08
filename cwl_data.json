@@ -6570,9 +6570,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 14,
-          "destr": 16.366666666666667,
-          "atk": 5
+          "est": 20,
+          "destr": 23.033333333333335,
+          "atk": 7
         },
         "membros": [
           {
@@ -6616,9 +6616,14 @@
             "th": 19,
             "pos": 4,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Santa",
@@ -6626,9 +6631,14 @@
             "th": 19,
             "pos": 5,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR . Kcatoyo",
@@ -7273,9 +7283,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 14,
-        "destr": 16.366666666666667,
-        "atk": 5
+        "est": 20,
+        "destr": 23.033333333333335,
+        "atk": 7
       },
       "membros": [
         {
@@ -7319,9 +7329,14 @@
           "th": 19,
           "pos": 4,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Santa",
@@ -7329,9 +7344,14 @@
           "th": 19,
           "pos": 5,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR . Kcatoyo",
