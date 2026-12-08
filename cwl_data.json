@@ -6927,14 +6927,14 @@
         "inicio": "20261208T010626.000Z",
         "fim": "20261209T013846.000Z",
         "nos": {
-          "est": 46,
-          "destr": 54.53333333333333,
-          "atk": 17
+          "est": 49,
+          "destr": 57.86666666666667,
+          "atk": 18
         },
         "eles": {
-          "est": 79,
-          "destr": 90.16666666666667,
-          "atk": 28
+          "est": 81,
+          "destr": 92.93333333333334,
+          "atk": 29
         },
         "membros": [
           {
@@ -7067,7 +7067,12 @@
             "tag": "#92PQV82G0",
             "th": 19,
             "pos": 8,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -7173,9 +7178,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 83,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 83
+              }
+            ]
           },
           {
             "nome": "100%War_⚡Slash⚡",
@@ -7795,14 +7805,14 @@
       "inicio": "20261208T010626.000Z",
       "fim": "20261209T013846.000Z",
       "nos": {
-        "est": 46,
-        "destr": 54.53333333333333,
-        "atk": 17
+        "est": 49,
+        "destr": 57.86666666666667,
+        "atk": 18
       },
       "eles": {
-        "est": 79,
-        "destr": 90.16666666666667,
-        "atk": 28
+        "est": 81,
+        "destr": 92.93333333333334,
+        "atk": 29
       },
       "membros": [
         {
@@ -7935,7 +7945,12 @@
           "tag": "#92PQV82G0",
           "th": 19,
           "pos": 8,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -8041,9 +8056,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 83,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 83
+            }
+          ]
         },
         {
           "nome": "100%War_⚡Slash⚡",
