@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T05:10:28.288861Z",
+  "atualizado": "2026-12-08T05:20:24.289055Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -668,6 +668,25 @@
       "mode": "rank",
       "rank": [
         {
+          "n": "qvnly",
+          "tag": "#GUCJQPVR9",
+          "th": 19,
+          "atk": 5,
+          "est": 15,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 25,
+          "sof": 2.2,
+          "ndef": 4,
+          "seg": 2,
+          "idx": 76.5,
+          "idxb": 76.5,
+          "amostra": 100,
+          "mvp": 18,
+          "pos": 1,
+          "zona": "promo"
+        },
+        {
           "n": "F4KER",
           "tag": "#QQQ8VQPL0",
           "th": 18,
@@ -683,7 +702,7 @@
           "idxb": 75.0,
           "amostra": 80,
           "mvp": 17,
-          "pos": 1,
+          "pos": 2,
           "zona": "promo"
         },
         {
@@ -702,8 +721,8 @@
           "idxb": 74.7,
           "amostra": 80,
           "mvp": 18,
-          "pos": 2,
-          "zona": "promo"
+          "pos": 3,
+          "zona": "—"
         },
         {
           "n": "psico raid 01",
@@ -721,7 +740,7 @@
           "idxb": 72.0,
           "amostra": 100,
           "mvp": 15,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -740,7 +759,7 @@
           "idxb": 73.5,
           "amostra": 80,
           "mvp": 16,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -759,25 +778,6 @@
           "idxb": 71.7,
           "amostra": 100,
           "mvp": 16,
-          "pos": 5,
-          "zona": "—"
-        },
-        {
-          "n": "qvnly",
-          "tag": "#GUCJQPVR9",
-          "th": 19,
-          "atk": 4,
-          "est": 12,
-          "spa": 3.0,
-          "conf": 80,
-          "def": 25,
-          "sof": 2.2,
-          "ndef": 4,
-          "seg": 2,
-          "idx": 70.6,
-          "idxb": 72.0,
-          "amostra": 80,
-          "mvp": 15,
           "pos": 6,
           "zona": "—"
         },
@@ -926,7 +926,7 @@
           "sof": 2.2,
           "ndef": 4,
           "seg": 3,
-          "idx": 67.3,
+          "idx": 67.4,
           "idxb": 67.9,
           "amostra": 80,
           "mvp": 14,
@@ -945,7 +945,7 @@
           "sof": 2.2,
           "ndef": 4,
           "seg": 3,
-          "idx": 67.3,
+          "idx": 67.4,
           "idxb": 67.9,
           "amostra": 80,
           "mvp": 14,
@@ -983,7 +983,7 @@
           "sof": 2.5,
           "ndef": 4,
           "seg": 1,
-          "idx": 65.6,
+          "idx": 65.7,
           "idxb": 66.0,
           "amostra": 60,
           "mvp": 11,
