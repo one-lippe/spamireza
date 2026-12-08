@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T00:30:28.981807Z",
+  "atualizado": "2026-12-08T00:40:31.493207Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -2322,7 +2322,9 @@
               "nome": "Gerion",
               "tag": "#YP9L000LG",
               "th": 17,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
@@ -2365,7 +2367,9 @@
               "nome": "Ligeirinh2xD",
               "tag": "#GCC98R22R",
               "th": 16,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 2
             },
             {
