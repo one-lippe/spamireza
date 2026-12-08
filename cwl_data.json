@@ -6716,14 +6716,14 @@
         "inicio": "20261208T010626.000Z",
         "fim": "20261209T013846.000Z",
         "nos": {
-          "est": 26,
-          "destr": 31.733333333333334,
-          "atk": 10
+          "est": 31,
+          "destr": 37.86666666666667,
+          "atk": 12
         },
         "eles": {
-          "est": 47,
-          "destr": 53.96666666666667,
-          "atk": 17
+          "est": 50,
+          "destr": 57.3,
+          "atk": 18
         },
         "membros": [
           {
@@ -6846,7 +6846,12 @@
             "tag": "#RP8VCCUV",
             "th": 19,
             "pos": 10,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 84
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -6887,9 +6892,14 @@
             "th": 19,
             "pos": 13,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • Eduhh",
@@ -7081,7 +7091,12 @@
             "tag": "#GRUG8UQGV",
             "th": 17,
             "pos": 29,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -7494,14 +7509,14 @@
       "inicio": "20261208T010626.000Z",
       "fim": "20261209T013846.000Z",
       "nos": {
-        "est": 26,
-        "destr": 31.733333333333334,
-        "atk": 10
+        "est": 31,
+        "destr": 37.86666666666667,
+        "atk": 12
       },
       "eles": {
-        "est": 47,
-        "destr": 53.96666666666667,
-        "atk": 17
+        "est": 50,
+        "destr": 57.3,
+        "atk": 18
       },
       "membros": [
         {
@@ -7624,7 +7639,12 @@
           "tag": "#RP8VCCUV",
           "th": 19,
           "pos": 10,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 84
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -7665,9 +7685,14 @@
           "th": 19,
           "pos": 13,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • Eduhh",
@@ -7859,7 +7884,12 @@
           "tag": "#GRUG8UQGV",
           "th": 17,
           "pos": 29,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [

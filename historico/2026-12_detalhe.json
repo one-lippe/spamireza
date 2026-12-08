@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T12:50:29.863996Z",
+  "atualizado": "2026-12-08T13:00:36.876766Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -2597,7 +2597,9 @@
               "nome": "rei do crime",
               "tag": "#RP8VCCUV",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": null
             },
             {
@@ -2619,7 +2621,7 @@
               "tag": "#82R9VYVGY",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR • Eduhh",
@@ -2719,7 +2721,9 @@
               "nome": "SR • JotaErre",
               "tag": "#GRUG8UQGV",
               "th": 17,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
