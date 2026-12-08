@@ -1389,9 +1389,9 @@
           "atk": 8
         },
         "eles": {
-          "est": 22,
-          "destr": 52.06666666666667,
-          "atk": 8
+          "est": 24,
+          "destr": 58.2,
+          "atk": 9
         },
         "membros": [
           {
@@ -1505,9 +1505,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 92,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 92
+              }
+            ]
           },
           {
             "nome": "Coyote 171 × 戦備",
@@ -1812,9 +1817,9 @@
         "atk": 8
       },
       "eles": {
-        "est": 22,
-        "destr": 52.06666666666667,
-        "atk": 8
+        "est": 24,
+        "destr": 58.2,
+        "atk": 9
       },
       "membros": [
         {
@@ -1928,9 +1933,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 92,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 92
+            }
+          ]
         },
         {
           "nome": "Coyote 171 × 戦備",
@@ -4304,8 +4314,8 @@
         }
       ]
     },
-    "liga": "Champion League III",
-    "mult": 0.94,
+    "liga": null,
+    "mult": 0.85,
     "season": "2026-12"
   },
   {

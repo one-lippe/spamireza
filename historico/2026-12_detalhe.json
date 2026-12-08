@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T21:00:38.897709Z",
+  "atualizado": "2026-12-08T21:11:25.662117Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -644,7 +644,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "Coyote 171 × 戦備",
@@ -711,7 +711,7 @@
     },
     "2": {
       "nome": "RezaSpamandu",
-      "liga": "Champion League III",
+      "liga": null,
       "guerras": [
         {
           "g": 1,
