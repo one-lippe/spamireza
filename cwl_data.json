@@ -3764,9 +3764,9 @@
           "atk": 4
         },
         "eles": {
-          "est": 17,
-          "destr": 38.93333333333333,
-          "atk": 6
+          "est": 19,
+          "destr": 44.266666666666666,
+          "atk": 7
         },
         "membros": [
           {
@@ -3840,9 +3840,14 @@
             "th": 19,
             "pos": 7,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 80,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 80
+              }
+            ]
           },
           {
             "nome": "GSAzevedo30",
@@ -4157,9 +4162,9 @@
         "atk": 4
       },
       "eles": {
-        "est": 17,
-        "destr": 38.93333333333333,
-        "atk": 6
+        "est": 19,
+        "destr": 44.266666666666666,
+        "atk": 7
       },
       "membros": [
         {
@@ -4233,9 +4238,14 @@
           "th": 19,
           "pos": 7,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 80,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 80
+            }
+          ]
         },
         {
           "nome": "GSAzevedo30",
