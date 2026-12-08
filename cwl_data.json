@@ -6550,9 +6550,9 @@
           "atk": 5
         },
         "eles": {
-          "est": 6,
-          "destr": 6.666666666666667,
-          "atk": 2
+          "est": 11,
+          "destr": 13.033333333333333,
+          "atk": 4
         },
         "membros": [
           {
@@ -6666,9 +6666,14 @@
             "th": 19,
             "pos": 11,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 91,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 91
+              }
+            ]
           },
           {
             "nome": "nonick",
@@ -6676,9 +6681,14 @@
             "th": 19,
             "pos": 12,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • Dennis",
@@ -7228,9 +7238,9 @@
         "atk": 5
       },
       "eles": {
-        "est": 6,
-        "destr": 6.666666666666667,
-        "atk": 2
+        "est": 11,
+        "destr": 13.033333333333333,
+        "atk": 4
       },
       "membros": [
         {
@@ -7344,9 +7354,14 @@
           "th": 19,
           "pos": 11,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 91,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 91
+            }
+          ]
         },
         {
           "nome": "nonick",
@@ -7354,9 +7369,14 @@
           "th": 19,
           "pos": 12,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • Dennis",
