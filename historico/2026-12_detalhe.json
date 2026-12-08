@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T02:40:25.753615Z",
+  "atualizado": "2026-12-08T02:50:25.812133Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -2410,7 +2410,9 @@
               "nome": "Sene",
               "tag": "#8JQJYQC",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": null
             },
             {
