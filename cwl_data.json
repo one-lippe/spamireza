@@ -3745,10 +3745,10 @@
             "defesas": []
           },
           {
-            "nome": "tozim",
-            "tag": "#9G22U9U2Y",
+            "nome": "KingMpg",
+            "tag": "#22YJPYPCJ",
             "th": 19,
-            "pos": 4,
+            "pos": 3,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -3865,10 +3865,10 @@
             "defesas": []
           },
           {
-            "nome": "Darth Revan",
-            "tag": "#8R280VRCQ",
+            "nome": "SR • The off",
+            "tag": "#YJ2JLPQGR",
             "th": 19,
-            "pos": 17,
+            "pos": 16,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -6841,9 +6841,9 @@
           "atk": 16
         },
         "eles": {
-          "est": 64,
-          "destr": 73.5,
-          "atk": 23
+          "est": 67,
+          "destr": 76.83333333333333,
+          "atk": 24
         },
         "membros": [
           {
@@ -6977,9 +6977,14 @@
             "th": 19,
             "pos": 9,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "rei do crime",
@@ -7679,9 +7684,9 @@
         "atk": 16
       },
       "eles": {
-        "est": 64,
-        "destr": 73.5,
-        "atk": 23
+        "est": 67,
+        "destr": 76.83333333333333,
+        "atk": 24
       },
       "membros": [
         {
@@ -7815,9 +7820,14 @@
           "th": 19,
           "pos": 9,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "rei do crime",
