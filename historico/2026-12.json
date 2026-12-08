@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T13:20:25.833092Z",
+  "atualizado": "2026-12-08T13:30:28.589356Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -349,7 +349,7 @@
           "sof": 1.7,
           "ndef": 3,
           "seg": 3,
-          "idx": 81.8,
+          "idx": 81.9,
           "idxb": 83.6,
           "amostra": 80,
           "mvp": 16,
@@ -406,7 +406,7 @@
           "sof": 2.3,
           "ndef": 3,
           "seg": 2,
-          "idx": 78.4,
+          "idx": 78.5,
           "idxb": 79.4,
           "amostra": 80,
           "mvp": 14,
@@ -482,11 +482,30 @@
           "sof": 2.0,
           "ndef": 3,
           "seg": 2,
-          "idx": 75.3,
+          "idx": 75.5,
           "idxb": 75.7,
           "amostra": 60,
           "mvp": 11,
           "pos": 8,
+          "zona": "—"
+        },
+        {
+          "n": "SR • Dog Crazy",
+          "tag": "#9LPJP9YPQ",
+          "th": 19,
+          "atk": 4,
+          "est": 11,
+          "spa": 2.75,
+          "conf": 100,
+          "def": 25,
+          "sof": 2.2,
+          "ndef": 4,
+          "seg": 2,
+          "idx": 75.5,
+          "idxb": 75.6,
+          "amostra": 80,
+          "mvp": 14,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -505,7 +524,7 @@
           "idxb": 74.3,
           "amostra": 80,
           "mvp": 15,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -524,7 +543,7 @@
           "idxb": 74.3,
           "amostra": 100,
           "mvp": 16,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -543,7 +562,7 @@
           "idxb": 72.1,
           "amostra": 80,
           "mvp": 13,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -562,7 +581,7 @@
           "idxb": 70.9,
           "amostra": 80,
           "mvp": 11,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -581,7 +600,7 @@
           "idxb": 69.7,
           "amostra": 80,
           "mvp": 12,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -600,25 +619,6 @@
           "idxb": 68.7,
           "amostra": 80,
           "mvp": 13,
-          "pos": 14,
-          "zona": "—"
-        },
-        {
-          "n": "SR • Dog Crazy",
-          "tag": "#9LPJP9YPQ",
-          "th": 19,
-          "atk": 3,
-          "est": 8,
-          "spa": 2.67,
-          "conf": 75,
-          "def": 25,
-          "sof": 2.2,
-          "ndef": 4,
-          "seg": 2,
-          "idx": 68.3,
-          "idxb": 68.3,
-          "amostra": 60,
-          "mvp": 11,
           "pos": 15,
           "zona": "—"
         },
