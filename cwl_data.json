@@ -6836,14 +6836,14 @@
         "inicio": "20261208T010626.000Z",
         "fim": "20261209T013846.000Z",
         "nos": {
-          "est": 40,
-          "destr": 47.86666666666667,
-          "atk": 15
+          "est": 43,
+          "destr": 51.2,
+          "atk": 16
         },
         "eles": {
-          "est": 61,
-          "destr": 70.16666666666667,
-          "atk": 22
+          "est": 64,
+          "destr": 73.5,
+          "atk": 23
         },
         "membros": [
           {
@@ -6962,9 +6962,14 @@
             "th": 19,
             "pos": 8,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "♣DnF◆",
@@ -6996,7 +7001,12 @@
             "tag": "#Q9PL0CUU",
             "th": 19,
             "pos": 11,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 2,
             "def_destr": 91,
             "defesas": [
@@ -7664,14 +7674,14 @@
       "inicio": "20261208T010626.000Z",
       "fim": "20261209T013846.000Z",
       "nos": {
-        "est": 40,
-        "destr": 47.86666666666667,
-        "atk": 15
+        "est": 43,
+        "destr": 51.2,
+        "atk": 16
       },
       "eles": {
-        "est": 61,
-        "destr": 70.16666666666667,
-        "atk": 22
+        "est": 64,
+        "destr": 73.5,
+        "atk": 23
       },
       "membros": [
         {
@@ -7790,9 +7800,14 @@
           "th": 19,
           "pos": 8,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "♣DnF◆",
@@ -7824,7 +7839,12 @@
           "tag": "#Q9PL0CUU",
           "th": 19,
           "pos": 11,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 2,
           "def_destr": 91,
           "defesas": [
