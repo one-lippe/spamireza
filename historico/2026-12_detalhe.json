@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T00:40:31.493207Z",
+  "atualizado": "2026-12-08T00:50:26.746104Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -506,7 +506,9 @@
               "nome": "Coyote 171 × 戦備",
               "tag": "#Y08CR0PQU",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 3
             },
             {
