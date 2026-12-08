@@ -3744,9 +3744,9 @@
           "atk": 0
         },
         "eles": {
-          "est": 11,
-          "destr": 25.6,
-          "atk": 4
+          "est": 14,
+          "destr": 32.266666666666666,
+          "atk": 5
         },
         "membros": [
           {
@@ -3915,9 +3915,14 @@
             "th": 19,
             "pos": 16,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           }
         ]
       },
@@ -4107,9 +4112,9 @@
         "atk": 0
       },
       "eles": {
-        "est": 11,
-        "destr": 25.6,
-        "atk": 4
+        "est": 14,
+        "destr": 32.266666666666666,
+        "atk": 5
       },
       "membros": [
         {
@@ -4278,9 +4283,14 @@
           "th": 19,
           "pos": 16,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         }
       ]
     },
@@ -6932,9 +6942,9 @@
           "atk": 18
         },
         "eles": {
-          "est": 81,
-          "destr": 92.93333333333334,
-          "atk": 29
+          "est": 84,
+          "destr": 96.26666666666667,
+          "atk": 30
         },
         "membros": [
           {
@@ -7108,9 +7118,14 @@
                 "destr": 84
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR•InTheDark II",
@@ -7810,9 +7825,9 @@
         "atk": 18
       },
       "eles": {
-        "est": 81,
-        "destr": 92.93333333333334,
-        "atk": 29
+        "est": 84,
+        "destr": 96.26666666666667,
+        "atk": 30
       },
       "membros": [
         {
@@ -7986,9 +8001,14 @@
               "destr": 84
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR•InTheDark II",
