@@ -1068,9 +1068,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 38,
-          "destr": 88.53333333333333,
-          "atk": 14
+          "est": 41,
+          "destr": 95.2,
+          "atk": 15
         },
         "membros": [
           {
@@ -1184,9 +1184,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "MAJ0R FiV3",
@@ -1556,9 +1561,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 38,
-        "destr": 88.53333333333333,
-        "atk": 14
+        "est": 41,
+        "destr": 95.2,
+        "atk": 15
       },
       "membros": [
         {
@@ -1672,9 +1677,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "MAJ0R FiV3",
