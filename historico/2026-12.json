@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T20:50:28.217900Z",
+  "atualizado": "2026-12-08T21:00:38.895959Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -888,7 +888,7 @@
           "sof": 2.5,
           "ndef": 2,
           "seg": 1,
-          "idx": 70.0,
+          "idx": 70.1,
           "idxb": 75.0,
           "amostra": 40,
           "mvp": 7,
@@ -1002,7 +1002,7 @@
           "sof": 2.4,
           "ndef": 5,
           "seg": 3,
-          "idx": 66.9,
+          "idx": 67.0,
           "idxb": 67.0,
           "amostra": 80,
           "mvp": 14,
@@ -1200,6 +1200,25 @@
           "zona": "—"
         },
         {
+          "n": "Lider Andre",
+          "tag": "#20UUPGPCV",
+          "th": 19,
+          "atk": 4,
+          "est": 8,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 4,
+          "seg": 0,
+          "idx": 55.5,
+          "idxb": 55.5,
+          "amostra": 80,
+          "mvp": 8,
+          "pos": 29,
+          "zona": "—"
+        },
+        {
           "n": "irmão do jorel",
           "tag": "#P2JCQRPGJ",
           "th": 19,
@@ -1215,7 +1234,7 @@
           "idxb": 55.5,
           "amostra": 60,
           "mvp": 6,
-          "pos": 29,
+          "pos": 30,
           "zona": "—"
         },
         {
@@ -1234,25 +1253,6 @@
           "idxb": 55.5,
           "amostra": 40,
           "mvp": 4,
-          "pos": 30,
-          "zona": "—"
-        },
-        {
-          "n": "Lider Andre",
-          "tag": "#20UUPGPCV",
-          "th": 19,
-          "atk": 3,
-          "est": 6,
-          "spa": 2.0,
-          "conf": 75,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 4,
-          "seg": 0,
-          "idx": 49.9,
-          "idxb": 49.9,
-          "amostra": 60,
-          "mvp": 6,
           "pos": 31,
           "zona": "—"
         },
