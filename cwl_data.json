@@ -6681,9 +6681,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 45,
-          "destr": 51.53333333333333,
-          "atk": 16
+          "est": 47,
+          "destr": 53.96666666666667,
+          "atk": 17
         },
         "membros": [
           {
@@ -6902,9 +6902,14 @@
             "th": 18,
             "pos": 19,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 73,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 73
+              }
+            ]
           },
           {
             "nome": "Jan™",
@@ -7439,9 +7444,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 45,
-        "destr": 51.53333333333333,
-        "atk": 16
+        "est": 47,
+        "destr": 53.96666666666667,
+        "atk": 17
       },
       "membros": [
         {
@@ -7660,9 +7665,14 @@
           "th": 18,
           "pos": 19,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 73,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 73
+            }
+          ]
         },
         {
           "nome": "Jan™",
