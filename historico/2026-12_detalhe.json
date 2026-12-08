@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T08:50:26.014971Z",
+  "atualizado": "2026-12-08T09:00:43.115193Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -596,7 +596,7 @@
               "tag": "#90GRYGJVP",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR - Legacy PX",
@@ -1361,7 +1361,9 @@
               "nome": "ＬＵＭＩＮＯＵＳ",
               "tag": "#2LLYCQPG8",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
