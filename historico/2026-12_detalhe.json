@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T23:20:30.057255Z",
+  "atualizado": "2026-12-08T23:30:43.185253Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -2779,7 +2779,9 @@
               "nome": "SR • Dennis",
               "tag": "#82R9VYVGY",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 3
             },
             {
