@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T10:40:27.100337Z",
+  "atualizado": "2026-12-08T10:50:28.077491Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -604,7 +604,9 @@
               "nome": "SR - Legacy PX",
               "tag": "#8PUL8JPC",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
@@ -2634,7 +2636,7 @@
               "tag": "#QQQ8VQPL0",
               "th": 18,
               "atk": [],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "BC NOELLE ✓",

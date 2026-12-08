@@ -1384,9 +1384,9 @@
         "inicio": "20261208T083725.000Z",
         "fim": "20261209T083725.000Z",
         "nos": {
-          "est": 5,
-          "destr": 11.4,
-          "atk": 2
+          "est": 8,
+          "destr": 18.066666666666666,
+          "atk": 3
         },
         "eles": {
           "est": 9,
@@ -1429,7 +1429,12 @@
             "tag": "#8PUL8JPC",
             "th": 19,
             "pos": 3,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -1752,9 +1757,9 @@
       "inicio": "20261208T083725.000Z",
       "fim": "20261209T083725.000Z",
       "nos": {
-        "est": 5,
-        "destr": 11.4,
-        "atk": 2
+        "est": 8,
+        "destr": 18.066666666666666,
+        "atk": 3
       },
       "eles": {
         "est": 9,
@@ -1797,7 +1802,12 @@
           "tag": "#8PUL8JPC",
           "th": 19,
           "pos": 3,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -6671,9 +6681,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 43,
-          "destr": 49.2,
-          "atk": 15
+          "est": 45,
+          "destr": 51.53333333333333,
+          "atk": 16
         },
         "membros": [
           {
@@ -6877,9 +6887,14 @@
             "th": 18,
             "pos": 18,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 70,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 70
+              }
+            ]
           },
           {
             "nome": "BC NOELLE ✓",
@@ -7424,9 +7439,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 43,
-        "destr": 49.2,
-        "atk": 15
+        "est": 45,
+        "destr": 51.53333333333333,
+        "atk": 16
       },
       "membros": [
         {
@@ -7630,9 +7645,14 @@
           "th": 18,
           "pos": 18,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 70,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 70
+            }
+          ]
         },
         {
           "nome": "BC NOELLE ✓",
