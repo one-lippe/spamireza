@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T00:01:56.115398Z",
+  "atualizado": "2026-12-08T00:10:29.127591Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -338,6 +338,25 @@
       "mode": "rank",
       "rank": [
         {
+          "n": "SR • C∆iç∆r∆",
+          "tag": "#GL0PRCU9L",
+          "th": 19,
+          "atk": 4,
+          "est": 12,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 44,
+          "sof": 1.7,
+          "ndef": 3,
+          "seg": 3,
+          "idx": 81.5,
+          "idxb": 83.6,
+          "amostra": 80,
+          "mvp": 16,
+          "pos": 1,
+          "zona": "promo"
+        },
+        {
           "n": "SR • THIAGO",
           "tag": "#89G0YGUJY",
           "th": 19,
@@ -353,7 +372,7 @@
           "idxb": 80.2,
           "amostra": 100,
           "mvp": 19,
-          "pos": 1,
+          "pos": 2,
           "zona": "promo"
         },
         {
@@ -372,8 +391,8 @@
           "idxb": 79.0,
           "amostra": 100,
           "mvp": 18,
-          "pos": 2,
-          "zona": "promo"
+          "pos": 3,
+          "zona": "—"
         },
         {
           "n": "Ligeirinh0xD",
@@ -391,25 +410,6 @@
           "idxb": 77.3,
           "amostra": 100,
           "mvp": 16,
-          "pos": 3,
-          "zona": "—"
-        },
-        {
-          "n": "SR • C∆iç∆r∆",
-          "tag": "#GL0PRCU9L",
-          "th": 19,
-          "atk": 3,
-          "est": 9,
-          "spa": 3.0,
-          "conf": 75,
-          "def": 44,
-          "sof": 1.7,
-          "ndef": 3,
-          "seg": 3,
-          "idx": 75.8,
-          "idxb": 77.7,
-          "amostra": 60,
-          "mvp": 13,
           "pos": 4,
           "zona": "—"
         },
@@ -425,7 +425,7 @@
           "sof": 2.0,
           "ndef": 3,
           "seg": 2,
-          "idx": 74.6,
+          "idx": 74.7,
           "idxb": 75.7,
           "amostra": 60,
           "mvp": 11,
@@ -444,11 +444,30 @@
           "sof": 2.4,
           "ndef": 5,
           "seg": 2,
-          "idx": 74.0,
+          "idx": 74.1,
           "idxb": 74.3,
           "amostra": 80,
           "mvp": 15,
           "pos": 6,
+          "zona": "—"
+        },
+        {
+          "n": "ＬＵＭＩＮＯＵＳ",
+          "tag": "#2LLYCQPG8",
+          "th": 19,
+          "atk": 3,
+          "est": 9,
+          "spa": 3.0,
+          "conf": 75,
+          "def": 22,
+          "sof": 2.3,
+          "ndef": 3,
+          "seg": 2,
+          "idx": 73.4,
+          "idxb": 73.5,
+          "amostra": 60,
+          "mvp": 11,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -467,25 +486,6 @@
           "idxb": 73.3,
           "amostra": 100,
           "mvp": 15,
-          "pos": 7,
-          "zona": "—"
-        },
-        {
-          "n": "ＬＵＭＩＮＯＵＳ",
-          "tag": "#2LLYCQPG8",
-          "th": 19,
-          "atk": 3,
-          "est": 9,
-          "spa": 3.0,
-          "conf": 75,
-          "def": 22,
-          "sof": 2.3,
-          "ndef": 3,
-          "seg": 2,
-          "idx": 73.2,
-          "idxb": 73.5,
-          "amostra": 60,
-          "mvp": 11,
           "pos": 8,
           "zona": "—"
         },
