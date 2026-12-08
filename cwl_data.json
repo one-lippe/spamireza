@@ -6801,9 +6801,9 @@
           "atk": 13
         },
         "eles": {
-          "est": 55,
-          "destr": 63.5,
-          "atk": 20
+          "est": 58,
+          "destr": 66.83333333333333,
+          "atk": 21
         },
         "membros": [
           {
@@ -7177,9 +7177,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • JotaErre",
@@ -7609,9 +7614,9 @@
         "atk": 13
       },
       "eles": {
-        "est": 55,
-        "destr": 63.5,
-        "atk": 20
+        "est": 58,
+        "destr": 66.83333333333333,
+        "atk": 21
       },
       "membros": [
         {
@@ -7985,9 +7990,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • JotaErre",

@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T15:00:32.390630Z",
+  "atualizado": "2026-12-08T15:10:53.125640Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -706,25 +706,6 @@
           "zona": "promo"
         },
         {
-          "n": "Ghostface",
-          "tag": "#QQUC9JQ9R",
-          "th": 17,
-          "atk": 5,
-          "est": 15,
-          "spa": 3.0,
-          "conf": 100,
-          "def": 8,
-          "sof": 2.8,
-          "ndef": 4,
-          "seg": 1,
-          "idx": 73.5,
-          "idxb": 73.5,
-          "amostra": 100,
-          "mvp": 16,
-          "pos": 3,
-          "zona": "—"
-        },
-        {
           "n": "PaiDeFamilia",
           "tag": "#2GCJ8QC92",
           "th": 19,
@@ -740,6 +721,25 @@
           "idxb": 73.2,
           "amostra": 100,
           "mvp": 17,
+          "pos": 3,
+          "zona": "—"
+        },
+        {
+          "n": "Ghostface",
+          "tag": "#QQUC9JQ9R",
+          "th": 17,
+          "atk": 5,
+          "est": 15,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 7,
+          "sof": 2.8,
+          "ndef": 5,
+          "seg": 1,
+          "idx": 73.2,
+          "idxb": 73.2,
+          "amostra": 100,
+          "mvp": 16,
           "pos": 4,
           "zona": "—"
         },
