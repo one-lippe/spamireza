@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T00:20:35.679786Z",
+  "atualizado": "2026-12-08T00:30:28.979840Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1181,6 +1181,25 @@
           "zona": "—"
         },
         {
+          "n": "Santa",
+          "tag": "#9CU9VLY2",
+          "th": 19,
+          "atk": 1,
+          "est": 2,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
+          "seg": 0,
+          "idx": 55.5,
+          "idxb": 55.5,
+          "amostra": 25,
+          "mvp": 2,
+          "pos": 28,
+          "zona": "—"
+        },
+        {
           "n": "unshaken",
           "tag": "#QL89UQ0Q9",
           "th": 14,
@@ -1196,7 +1215,7 @@
           "idxb": 55.5,
           "amostra": 25,
           "mvp": 2,
-          "pos": 28,
+          "pos": 29,
           "zona": "—"
         },
         {
@@ -1215,7 +1234,7 @@
           "idxb": 55.4,
           "amostra": 75,
           "mvp": 7,
-          "pos": 29,
+          "pos": 30,
           "zona": "—"
         },
         {
@@ -1234,7 +1253,7 @@
           "idxb": 55.4,
           "amostra": 75,
           "mvp": 7,
-          "pos": 30,
+          "pos": 31,
           "zona": "—"
         },
         {
@@ -1253,7 +1272,7 @@
           "idxb": 44.2,
           "amostra": 50,
           "mvp": 4,
-          "pos": 31,
+          "pos": 32,
           "zona": "—"
         },
         {
@@ -1272,25 +1291,6 @@
           "idxb": 6.0,
           "amostra": 0,
           "mvp": 1,
-          "pos": 32,
-          "zona": "—"
-        },
-        {
-          "n": "Santa",
-          "tag": "#9CU9VLY2",
-          "th": 19,
-          "atk": 0,
-          "est": 0,
-          "spa": 0,
-          "conf": 0,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 1,
-          "seg": 0,
-          "idx": 0.0,
-          "idxb": 0.0,
-          "amostra": 0,
-          "mvp": 0,
           "pos": 33,
           "zona": "—"
         }

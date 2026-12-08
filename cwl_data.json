@@ -5884,9 +5884,9 @@
         "inicio": "20261207T010621.000Z",
         "fim": "20261208T010621.000Z",
         "nos": {
-          "est": 66,
-          "destr": 78.83333333333333,
-          "atk": 25
+          "est": 68,
+          "destr": 81.26666666666667,
+          "atk": 26
         },
         "eles": {
           "est": 85,
@@ -5959,7 +5959,12 @@
             "tag": "#9CU9VLY2",
             "th": 19,
             "pos": 5,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 73
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -6521,6 +6526,16 @@
             "defesas": []
           },
           {
+            "nome": "Lider Andre",
+            "tag": "#20UUPGPCV",
+            "th": 19,
+            "pos": 4,
+            "ataques": [],
+            "def_estrelas": null,
+            "def_destr": null,
+            "defesas": []
+          },
+          {
             "nome": "Santa",
             "tag": "#9CU9VLY2",
             "th": 19,
@@ -6545,6 +6560,16 @@
             "tag": "#GJYRCJ0PR",
             "th": 19,
             "pos": 7,
+            "ataques": [],
+            "def_estrelas": null,
+            "def_destr": null,
+            "defesas": []
+          },
+          {
+            "nome": "KingOfBilada™",
+            "tag": "#92PQV82G0",
+            "th": 19,
+            "pos": 8,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -6611,16 +6636,6 @@
             "defesas": []
           },
           {
-            "nome": "♣️Dorindo Sena♣",
-            "tag": "#8Y9V2QQ82",
-            "th": 18,
-            "pos": 16,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
-          },
-          {
             "nome": "100%War_⚡Slash⚡",
             "tag": "#8PURGU2YG",
             "th": 18,
@@ -6645,16 +6660,6 @@
             "tag": "#LCJ8JG09V",
             "th": 18,
             "pos": 19,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
-          },
-          {
-            "nome": "Lider André 2",
-            "tag": "#L9GRLYGVQ",
-            "th": 18,
-            "pos": 20,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -6802,9 +6807,9 @@
       "inicio": "20261207T010621.000Z",
       "fim": "20261208T010621.000Z",
       "nos": {
-        "est": 66,
-        "destr": 78.83333333333333,
-        "atk": 25
+        "est": 68,
+        "destr": 81.26666666666667,
+        "atk": 26
       },
       "eles": {
         "est": 85,
@@ -6877,7 +6882,12 @@
           "tag": "#9CU9VLY2",
           "th": 19,
           "pos": 5,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 73
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
