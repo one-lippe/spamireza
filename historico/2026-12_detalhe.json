@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T01:10:28.999219Z",
+  "atualizado": "2026-12-08T01:20:28.731910Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -2114,7 +2114,7 @@
         {
           "g": 4,
           "vs": "دوري لكلانات",
-          "state": "inWar",
+          "state": "warEnded",
           "size": 30,
           "jogadores": [
             {
@@ -2175,7 +2175,9 @@
               "nome": "♣DnF◆",
               "tag": "#8UY0889P9",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 3
             },
             {
@@ -2538,7 +2540,7 @@
               "tag": "#PCGCJRLRJ",
               "th": 18,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "·Holtser Ω",
@@ -2579,7 +2581,9 @@
               "nome": "GSAzevedo30 #2",
               "tag": "#29882J2L2",
               "th": 17,
-              "atk": [],
+              "atk": [
+                1
+              ],
               "def_est": null
             },
             {
@@ -2594,7 +2598,7 @@
               "tag": "#GCC98R22R",
               "th": 16,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "unshaken",
