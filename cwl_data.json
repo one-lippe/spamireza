@@ -3368,14 +3368,14 @@
         "inicio": "20261207T170133.000Z",
         "fim": "20261208T173433.000Z",
         "nos": {
-          "est": 42,
-          "destr": 93.33333333333333,
-          "atk": 14
+          "est": 45,
+          "destr": 100.0,
+          "atk": 15
         },
         "eles": {
-          "est": 34,
-          "destr": 79.13333333333334,
-          "atk": 12
+          "est": 36,
+          "destr": 85.2,
+          "atk": 13
         },
         "membros": [
           {
@@ -3509,9 +3509,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 91,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 91
+              }
+            ]
           },
           {
             "nome": "MAJ0R FiV3",
@@ -3538,7 +3543,12 @@
             "tag": "#YVU0L88P",
             "th": 19,
             "pos": 11,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -3841,14 +3851,14 @@
       "inicio": "20261207T170133.000Z",
       "fim": "20261208T173433.000Z",
       "nos": {
-        "est": 42,
-        "destr": 93.33333333333333,
-        "atk": 14
+        "est": 45,
+        "destr": 100.0,
+        "atk": 15
       },
       "eles": {
-        "est": 34,
-        "destr": 79.13333333333334,
-        "atk": 12
+        "est": 36,
+        "destr": 85.2,
+        "atk": 13
       },
       "membros": [
         {
@@ -3982,9 +3992,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 91,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 91
+            }
+          ]
         },
         {
           "nome": "MAJ0R FiV3",
@@ -4011,7 +4026,12 @@
           "tag": "#YVU0L88P",
           "th": 19,
           "pos": 11,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -6781,9 +6801,9 @@
           "atk": 12
         },
         "eles": {
-          "est": 53,
-          "destr": 60.63333333333333,
-          "atk": 19
+          "est": 55,
+          "destr": 63.5,
+          "atk": 20
         },
         "membros": [
           {
@@ -7102,9 +7122,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 86,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 86
+              }
+            ]
           },
           {
             "nome": "Líder André 3",
@@ -7579,9 +7604,9 @@
         "atk": 12
       },
       "eles": {
-        "est": 53,
-        "destr": 60.63333333333333,
-        "atk": 19
+        "est": 55,
+        "destr": 63.5,
+        "atk": 20
       },
       "membros": [
         {
@@ -7900,9 +7925,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 86,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 86
+            }
+          ]
         },
         {
           "nome": "Líder André 3",
