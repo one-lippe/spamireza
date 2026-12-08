@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T14:30:39.512896Z",
+  "atualizado": "2026-12-08T14:40:28.154056Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -607,7 +607,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR • InTheDark☆",
@@ -671,7 +671,9 @@
               "nome": "Psico 2k25",
               "tag": "#Q2UJJ89VG",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
