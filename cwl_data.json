@@ -6661,9 +6661,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 41,
-          "destr": 46.36666666666667,
-          "atk": 14
+          "est": 43,
+          "destr": 49.2,
+          "atk": 15
         },
         "membros": [
           {
@@ -6852,9 +6852,14 @@
             "th": 18,
             "pos": 17,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 85,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 85
+              }
+            ]
           },
           {
             "nome": "F4KER",
@@ -7409,9 +7414,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 41,
-        "destr": 46.36666666666667,
-        "atk": 14
+        "est": 43,
+        "destr": 49.2,
+        "atk": 15
       },
       "membros": [
         {
@@ -7600,9 +7605,14 @@
           "th": 18,
           "pos": 17,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 85,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 85
+            }
+          ]
         },
         {
           "nome": "F4KER",
