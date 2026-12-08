@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T21:50:30.216528Z",
+  "atualizado": "2026-12-08T22:00:42.518220Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -357,25 +357,6 @@
           "zona": "promo"
         },
         {
-          "n": "SR • C∆iç∆r∆",
-          "tag": "#GL0PRCU9L",
-          "th": 19,
-          "atk": 4,
-          "est": 12,
-          "spa": 3.0,
-          "conf": 80,
-          "def": 42,
-          "sof": 1.8,
-          "ndef": 4,
-          "seg": 4,
-          "idx": 76.2,
-          "idxb": 78.3,
-          "amostra": 67,
-          "mvp": 17,
-          "pos": 2,
-          "zona": "promo"
-        },
-        {
           "n": "Darth Revan",
           "tag": "#8R280VRCQ",
           "th": 19,
@@ -391,6 +372,25 @@
           "idxb": 76.5,
           "amostra": 83,
           "mvp": 16,
+          "pos": 2,
+          "zona": "promo"
+        },
+        {
+          "n": "SR • C∆iç∆r∆",
+          "tag": "#GL0PRCU9L",
+          "th": 19,
+          "atk": 4,
+          "est": 12,
+          "spa": 3.0,
+          "conf": 80,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 5,
+          "seg": 4,
+          "idx": 75.2,
+          "idxb": 76.8,
+          "amostra": 67,
+          "mvp": 17,
           "pos": 3,
           "zona": "—"
         },
