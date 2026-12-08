@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T04:20:22.025830Z",
+  "atualizado": "2026-12-08T04:30:33.666520Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1200,6 +1200,25 @@
           "zona": "—"
         },
         {
+          "n": "unshaken",
+          "tag": "#QL89UQ0Q9",
+          "th": 14,
+          "atk": 2,
+          "est": 4,
+          "spa": 2.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 1,
+          "seg": 0,
+          "idx": 55.5,
+          "idxb": 55.5,
+          "amostra": 40,
+          "mvp": 4,
+          "pos": 29,
+          "zona": "—"
+        },
+        {
           "n": "nonick",
           "tag": "#G890RJVCR",
           "th": 19,
@@ -1215,7 +1234,7 @@
           "idxb": 52.0,
           "amostra": 60,
           "mvp": 7,
-          "pos": 29,
+          "pos": 30,
           "zona": "—"
         },
         {
@@ -1234,7 +1253,7 @@
           "idxb": 49.9,
           "amostra": 60,
           "mvp": 6,
-          "pos": 30,
+          "pos": 31,
           "zona": "—"
         },
         {
@@ -1253,32 +1272,13 @@
           "idxb": 46.5,
           "amostra": 60,
           "mvp": 6,
-          "pos": 31,
-          "zona": "—"
+          "pos": 32,
+          "zona": "rebx"
         },
         {
           "n": "Santa",
           "tag": "#9CU9VLY2",
           "th": 19,
-          "atk": 1,
-          "est": 2,
-          "spa": 2.0,
-          "conf": 50,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 1,
-          "seg": 0,
-          "idx": 44.2,
-          "idxb": 44.2,
-          "amostra": 20,
-          "mvp": 2,
-          "pos": 32,
-          "zona": "—"
-        },
-        {
-          "n": "unshaken",
-          "tag": "#QL89UQ0Q9",
-          "th": 14,
           "atk": 1,
           "est": 2,
           "spa": 2.0,
