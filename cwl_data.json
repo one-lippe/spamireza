@@ -3242,9 +3242,9 @@
           "atk": 8
         },
         "eles": {
-          "est": 29,
-          "destr": 66.4,
-          "atk": 10
+          "est": 31,
+          "destr": 72.46666666666667,
+          "atk": 11
         },
         "membros": [
           {
@@ -3383,9 +3383,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 91,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 91
+              }
+            ]
           },
           {
             "nome": "LSWRTH",
@@ -3675,9 +3680,9 @@
         "atk": 8
       },
       "eles": {
-        "est": 29,
-        "destr": 66.4,
-        "atk": 10
+        "est": 31,
+        "destr": 72.46666666666667,
+        "atk": 11
       },
       "membros": [
         {
@@ -3816,9 +3821,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 91,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 91
+            }
+          ]
         },
         {
           "nome": "LSWRTH",
