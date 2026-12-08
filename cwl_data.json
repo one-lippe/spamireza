@@ -3759,9 +3759,9 @@
         "inicio": "20261208T173404.000Z",
         "fim": "20261209T173404.000Z",
         "nos": {
-          "est": 6,
-          "destr": 13.333333333333334,
-          "atk": 2
+          "est": 11,
+          "destr": 26.133333333333333,
+          "atk": 4
         },
         "eles": {
           "est": 14,
@@ -3874,7 +3874,12 @@
             "tag": "#QRJL0RGQR",
             "th": 19,
             "pos": 10,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -3929,7 +3934,12 @@
             "tag": "#GRR2G9LP0",
             "th": 19,
             "pos": 15,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 92
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -4106,20 +4116,20 @@
             "defesas": []
           },
           {
-            "nome": "Ligeirinh0xD",
-            "tag": "#GRR2G9LP0",
+            "nome": "SR • The off",
+            "tag": "#YJ2JLPQGR",
             "th": 19,
-            "pos": 15,
+            "pos": 16,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
           },
           {
-            "nome": "SR • The off",
-            "tag": "#YJ2JLPQGR",
+            "nome": "Darth Revan",
+            "tag": "#8R280VRCQ",
             "th": 19,
-            "pos": 16,
+            "pos": 17,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -4137,9 +4147,9 @@
       "inicio": "20261208T173404.000Z",
       "fim": "20261209T173404.000Z",
       "nos": {
-        "est": 6,
-        "destr": 13.333333333333334,
-        "atk": 2
+        "est": 11,
+        "destr": 26.133333333333333,
+        "atk": 4
       },
       "eles": {
         "est": 14,
@@ -4252,7 +4262,12 @@
           "tag": "#QRJL0RGQR",
           "th": 19,
           "pos": 10,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -4307,7 +4322,12 @@
           "tag": "#GRR2G9LP0",
           "th": 19,
           "pos": 15,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 92
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -6977,9 +6997,9 @@
         "inicio": "20261208T010626.000Z",
         "fim": "20261209T013846.000Z",
         "nos": {
-          "est": 55,
-          "destr": 64.36666666666666,
-          "atk": 21
+          "est": 58,
+          "destr": 67.7,
+          "atk": 22
         },
         "eles": {
           "est": 84,
@@ -7087,7 +7107,12 @@
             "tag": "#20GJVUJLU",
             "th": 19,
             "pos": 6,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -7875,9 +7900,9 @@
       "inicio": "20261208T010626.000Z",
       "fim": "20261209T013846.000Z",
       "nos": {
-        "est": 55,
-        "destr": 64.36666666666666,
-        "atk": 21
+        "est": 58,
+        "destr": 67.7,
+        "atk": 22
       },
       "eles": {
         "est": 84,
@@ -7985,7 +8010,12 @@
           "tag": "#20GJVUJLU",
           "th": 19,
           "pos": 6,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
