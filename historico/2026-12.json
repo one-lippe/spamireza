@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T15:10:53.125640Z",
+  "atualizado": "2026-12-08T15:20:37.623148Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -755,11 +755,30 @@
           "sof": 1.8,
           "ndef": 5,
           "seg": 5,
-          "idx": 72.9,
+          "idx": 73.0,
           "idxb": 74.7,
           "amostra": 80,
           "mvp": 18,
           "pos": 5,
+          "zona": "—"
+        },
+        {
+          "n": "MTZ",
+          "tag": "#LLLU0VQCL",
+          "th": 19,
+          "atk": 5,
+          "est": 15,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 4,
+          "seg": 0,
+          "idx": 72.0,
+          "idxb": 72.0,
+          "amostra": 100,
+          "mvp": 15,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -778,7 +797,7 @@
           "idxb": 72.0,
           "amostra": 100,
           "mvp": 15,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -797,7 +816,7 @@
           "idxb": 71.7,
           "amostra": 100,
           "mvp": 16,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -812,11 +831,11 @@
           "sof": 2.2,
           "ndef": 5,
           "seg": 2,
-          "idx": 71.0,
+          "idx": 71.1,
           "idxb": 72.3,
           "amostra": 80,
           "mvp": 16,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -831,11 +850,11 @@
           "sof": 1.8,
           "ndef": 4,
           "seg": 3,
-          "idx": 70.1,
+          "idx": 70.2,
           "idxb": 71.2,
           "amostra": 80,
           "mvp": 15,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -854,25 +873,6 @@
           "idxb": 69.9,
           "amostra": 100,
           "mvp": 15,
-          "pos": 10,
-          "zona": "—"
-        },
-        {
-          "n": "Reikan",
-          "tag": "#GJYRCJ0PR",
-          "th": 19,
-          "atk": 4,
-          "est": 12,
-          "spa": 3.0,
-          "conf": 80,
-          "def": 17,
-          "sof": 2.5,
-          "ndef": 4,
-          "seg": 1,
-          "idx": 69.6,
-          "idxb": 70.5,
-          "amostra": 80,
-          "mvp": 14,
           "pos": 11,
           "zona": "—"
         },
@@ -888,11 +888,30 @@
           "sof": 2.5,
           "ndef": 2,
           "seg": 1,
-          "idx": 69.5,
+          "idx": 69.8,
           "idxb": 75.0,
           "amostra": 40,
           "mvp": 7,
           "pos": 12,
+          "zona": "—"
+        },
+        {
+          "n": "Reikan",
+          "tag": "#GJYRCJ0PR",
+          "th": 19,
+          "atk": 4,
+          "est": 12,
+          "spa": 3.0,
+          "conf": 80,
+          "def": 17,
+          "sof": 2.5,
+          "ndef": 4,
+          "seg": 1,
+          "idx": 69.7,
+          "idxb": 70.5,
+          "amostra": 80,
+          "mvp": 14,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -907,11 +926,11 @@
           "sof": 2.6,
           "ndef": 5,
           "seg": 2,
-          "idx": 69.1,
+          "idx": 69.2,
           "idxb": 69.9,
           "amostra": 80,
           "mvp": 14,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -926,11 +945,11 @@
           "sof": 2.6,
           "ndef": 5,
           "seg": 1,
-          "idx": 69.1,
+          "idx": 69.2,
           "idxb": 69.9,
           "amostra": 80,
           "mvp": 14,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -949,7 +968,7 @@
           "idxb": 68.4,
           "amostra": 100,
           "mvp": 15,
-          "pos": 15,
+          "pos": 16,
           "zona": "—"
         },
         {
@@ -968,25 +987,6 @@
           "idxb": 67.8,
           "amostra": 100,
           "mvp": 15,
-          "pos": 16,
-          "zona": "—"
-        },
-        {
-          "n": "MTZ",
-          "tag": "#LLLU0VQCL",
-          "th": 19,
-          "atk": 4,
-          "est": 12,
-          "spa": 3.0,
-          "conf": 80,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 4,
-          "seg": 0,
-          "idx": 67.2,
-          "idxb": 67.5,
-          "amostra": 80,
-          "mvp": 12,
           "pos": 17,
           "zona": "—"
         },
@@ -1002,7 +1002,7 @@
           "sof": 2.4,
           "ndef": 5,
           "seg": 3,
-          "idx": 66.8,
+          "idx": 66.9,
           "idxb": 67.0,
           "amostra": 80,
           "mvp": 14,
@@ -1124,6 +1124,25 @@
           "zona": "—"
         },
         {
+          "n": "nonick",
+          "tag": "#G890RJVCR",
+          "th": 19,
+          "atk": 4,
+          "est": 10,
+          "spa": 2.5,
+          "conf": 80,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 4,
+          "seg": 0,
+          "idx": 59.3,
+          "idxb": 59.3,
+          "amostra": 80,
+          "mvp": 10,
+          "pos": 25,
+          "zona": "—"
+        },
+        {
           "n": "Gerion",
           "tag": "#YP9L000LG",
           "th": 17,
@@ -1139,7 +1158,7 @@
           "idxb": 59.3,
           "amostra": 80,
           "mvp": 10,
-          "pos": 25,
+          "pos": 26,
           "zona": "—"
         },
         {
@@ -1158,7 +1177,7 @@
           "idxb": 58.1,
           "amostra": 80,
           "mvp": 12,
-          "pos": 26,
+          "pos": 27,
           "zona": "—"
         },
         {
@@ -1177,7 +1196,7 @@
           "idxb": 57.0,
           "amostra": 80,
           "mvp": 9,
-          "pos": 27,
+          "pos": 28,
           "zona": "—"
         },
         {
@@ -1196,7 +1215,7 @@
           "idxb": 55.5,
           "amostra": 60,
           "mvp": 6,
-          "pos": 28,
+          "pos": 29,
           "zona": "—"
         },
         {
@@ -1215,25 +1234,6 @@
           "idxb": 55.5,
           "amostra": 40,
           "mvp": 4,
-          "pos": 29,
-          "zona": "—"
-        },
-        {
-          "n": "nonick",
-          "tag": "#G890RJVCR",
-          "th": 19,
-          "atk": 3,
-          "est": 7,
-          "spa": 2.33,
-          "conf": 60,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 4,
-          "seg": 0,
-          "idx": 52.0,
-          "idxb": 52.0,
-          "amostra": 60,
-          "mvp": 7,
           "pos": 30,
           "zona": "—"
         },

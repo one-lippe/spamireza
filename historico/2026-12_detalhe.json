@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-08T15:10:53.127691Z",
+  "atualizado": "2026-12-08T15:20:37.624773Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -2542,7 +2542,9 @@
               "nome": "MTZ",
               "tag": "#LLLU0VQCL",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
@@ -2625,7 +2627,9 @@
               "nome": "nonick",
               "tag": "#G890RJVCR",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
