@@ -7969,14 +7969,14 @@
         "inicio": "20261209T014241.000Z",
         "fim": "20261210T014241.000Z",
         "nos": {
-          "est": 66,
-          "destr": 77.86666666666666,
-          "atk": 24
+          "est": 68,
+          "destr": 81.03333333333333,
+          "atk": 25
         },
         "eles": {
-          "est": 57,
-          "destr": 69.26666666666667,
-          "atk": 22
+          "est": 63,
+          "destr": 75.93333333333334,
+          "atk": 24
         },
         "membros": [
           {
@@ -8004,7 +8004,12 @@
             "tag": "#8JQJYQC",
             "th": 19,
             "pos": 2,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 95
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -8180,9 +8185,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR•InTheDark II",
@@ -8375,9 +8385,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Líder André 3",
@@ -8842,14 +8857,14 @@
       "inicio": "20261209T014241.000Z",
       "fim": "20261210T014241.000Z",
       "nos": {
-        "est": 66,
-        "destr": 77.86666666666666,
-        "atk": 24
+        "est": 68,
+        "destr": 81.03333333333333,
+        "atk": 25
       },
       "eles": {
-        "est": 57,
-        "destr": 69.26666666666667,
-        "atk": 22
+        "est": 63,
+        "destr": 75.93333333333334,
+        "atk": 24
       },
       "membros": [
         {
@@ -8877,7 +8892,12 @@
           "tag": "#8JQJYQC",
           "th": 19,
           "pos": 2,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 95
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -9053,9 +9073,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR•InTheDark II",
@@ -9248,9 +9273,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Líder André 3",
