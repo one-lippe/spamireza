@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T16:10:38.418273Z",
+  "atualizado": "2026-12-09T16:20:40.905421Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -741,7 +741,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "Levi_Neiva 2",
@@ -3129,7 +3129,9 @@
               "nome": "Lider Andre",
               "tag": "#20UUPGPCV",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 1
             },
             {
