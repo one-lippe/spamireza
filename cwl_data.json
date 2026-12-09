@@ -8034,14 +8034,14 @@
         "inicio": "20261209T014241.000Z",
         "fim": "20261210T014241.000Z",
         "nos": {
-          "est": 51,
-          "destr": 59.6,
-          "atk": 18
+          "est": 53,
+          "destr": 62.833333333333336,
+          "atk": 19
         },
         "eles": {
-          "est": 43,
-          "destr": 53.833333333333336,
-          "atk": 17
+          "est": 46,
+          "destr": 57.166666666666664,
+          "atk": 18
         },
         "membros": [
           {
@@ -8049,7 +8049,12 @@
             "tag": "#LLLU0VQCL",
             "th": 19,
             "pos": 1,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 97
+              }
+            ],
             "def_estrelas": 2,
             "def_destr": 97,
             "defesas": [
@@ -8155,9 +8160,14 @@
             "th": 19,
             "pos": 7,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "KingOfBilada™",
@@ -8852,14 +8862,14 @@
       "inicio": "20261209T014241.000Z",
       "fim": "20261210T014241.000Z",
       "nos": {
-        "est": 51,
-        "destr": 59.6,
-        "atk": 18
+        "est": 53,
+        "destr": 62.833333333333336,
+        "atk": 19
       },
       "eles": {
-        "est": 43,
-        "destr": 53.833333333333336,
-        "atk": 17
+        "est": 46,
+        "destr": 57.166666666666664,
+        "atk": 18
       },
       "membros": [
         {
@@ -8867,7 +8877,12 @@
           "tag": "#LLLU0VQCL",
           "th": 19,
           "pos": 1,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 97
+            }
+          ],
           "def_estrelas": 2,
           "def_destr": 97,
           "defesas": [
@@ -8973,9 +8988,14 @@
           "th": 19,
           "pos": 7,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "KingOfBilada™",
