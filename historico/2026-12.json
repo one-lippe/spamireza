@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T23:10:36.518131Z",
+  "atualizado": "2026-12-09T23:20:25.784545Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -114,7 +114,7 @@
           "sof": 2.2,
           "ndef": 5,
           "seg": 4,
-          "idx": 79.4,
+          "idx": 79.5,
           "idxb": 80.6,
           "amostra": 83,
           "mvp": 18,
@@ -293,6 +293,25 @@
           "zona": "—"
         },
         {
+          "n": "SR • JON SNOW",
+          "tag": "#LYV2J2LU",
+          "th": 19,
+          "atk": 4,
+          "est": 7,
+          "spa": 1.75,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 3,
+          "seg": 0,
+          "idx": 59.4,
+          "idxb": 59.4,
+          "amostra": 67,
+          "mvp": 7,
+          "pos": 16,
+          "zona": "rebx"
+        },
+        {
           "n": "JohnziN~",
           "tag": "#28JGR2Q0V",
           "th": 19,
@@ -308,27 +327,8 @@
           "idxb": 58.1,
           "amostra": 33,
           "mvp": 4,
-          "pos": 16,
-          "zona": "—"
-        },
-        {
-          "n": "SR • JON SNOW",
-          "tag": "#LYV2J2LU",
-          "th": 19,
-          "atk": 3,
-          "est": 6,
-          "spa": 2.0,
-          "conf": 75,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 3,
-          "seg": 0,
-          "idx": 57.6,
-          "idxb": 57.6,
-          "amostra": 50,
-          "mvp": 6,
           "pos": 17,
-          "zona": "rebx"
+          "zona": "—"
         }
       ]
     },
