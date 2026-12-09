@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T02:30:40.029668Z",
+  "atualizado": "2026-12-09T02:40:37.376991Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -736,7 +736,7 @@
           "sof": 1.8,
           "ndef": 6,
           "seg": 6,
-          "idx": 73.5,
+          "idx": 73.6,
           "idxb": 75.2,
           "amostra": 83,
           "mvp": 22,
@@ -763,6 +763,25 @@
           "zona": "—"
         },
         {
+          "n": "SR . Kcatoyo",
+          "tag": "#20GJVUJLU",
+          "th": 19,
+          "atk": 6,
+          "est": 17,
+          "spa": 2.83,
+          "conf": 100,
+          "def": 20,
+          "sof": 2.4,
+          "ndef": 5,
+          "seg": 3,
+          "idx": 72.9,
+          "idxb": 72.9,
+          "amostra": 100,
+          "mvp": 20,
+          "pos": 6,
+          "zona": "—"
+        },
+        {
           "n": "SR • Eduhh",
           "tag": "#2Q9RYUCCP",
           "th": 19,
@@ -778,7 +797,7 @@
           "idxb": 72.9,
           "amostra": 100,
           "mvp": 20,
-          "pos": 6,
+          "pos": 7,
           "zona": "—"
         },
         {
@@ -797,7 +816,7 @@
           "idxb": 73.1,
           "amostra": 83,
           "mvp": 19,
-          "pos": 7,
+          "pos": 8,
           "zona": "—"
         },
         {
@@ -816,7 +835,7 @@
           "idxb": 70.8,
           "amostra": 100,
           "mvp": 18,
-          "pos": 8,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -835,7 +854,7 @@
           "idxb": 71.2,
           "amostra": 83,
           "mvp": 17,
-          "pos": 9,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -850,11 +869,30 @@
           "sof": 1.8,
           "ndef": 4,
           "seg": 3,
-          "idx": 69.2,
+          "idx": 69.3,
           "idxb": 71.2,
           "amostra": 67,
           "mvp": 15,
-          "pos": 10,
+          "pos": 11,
+          "zona": "—"
+        },
+        {
+          "n": "psico raid 01",
+          "tag": "#G8C9VLYVC",
+          "th": 18,
+          "atk": 6,
+          "est": 17,
+          "spa": 2.83,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 5,
+          "seg": 0,
+          "idx": 69.3,
+          "idxb": 69.3,
+          "amostra": 100,
+          "mvp": 17,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -873,7 +911,7 @@
           "idxb": 69.3,
           "amostra": 83,
           "mvp": 16,
-          "pos": 11,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -888,48 +926,10 @@
           "sof": 2.4,
           "ndef": 5,
           "seg": 3,
-          "idx": 68.0,
+          "idx": 68.1,
           "idxb": 68.6,
           "amostra": 83,
           "mvp": 17,
-          "pos": 12,
-          "zona": "—"
-        },
-        {
-          "n": "SR . Kcatoyo",
-          "tag": "#20GJVUJLU",
-          "th": 19,
-          "atk": 5,
-          "est": 14,
-          "spa": 2.8,
-          "conf": 83,
-          "def": 20,
-          "sof": 2.4,
-          "ndef": 5,
-          "seg": 3,
-          "idx": 68.0,
-          "idxb": 68.6,
-          "amostra": 83,
-          "mvp": 17,
-          "pos": 13,
-          "zona": "—"
-        },
-        {
-          "n": "psico raid 01",
-          "tag": "#G8C9VLYVC",
-          "th": 18,
-          "atk": 5,
-          "est": 15,
-          "spa": 3.0,
-          "conf": 83,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 5,
-          "seg": 0,
-          "idx": 67.8,
-          "idxb": 68.3,
-          "amostra": 83,
-          "mvp": 15,
           "pos": 14,
           "zona": "—"
         },
@@ -964,7 +964,7 @@
           "sof": 2.6,
           "ndef": 5,
           "seg": 1,
-          "idx": 66.3,
+          "idx": 66.4,
           "idxb": 66.9,
           "amostra": 67,
           "mvp": 14,
@@ -983,7 +983,7 @@
           "sof": 2.8,
           "ndef": 5,
           "seg": 1,
-          "idx": 66.0,
+          "idx": 66.1,
           "idxb": 66.2,
           "amostra": 83,
           "mvp": 15,
@@ -1002,7 +1002,7 @@
           "sof": 2.5,
           "ndef": 2,
           "seg": 1,
-          "idx": 66.0,
+          "idx": 66.1,
           "idxb": 67.5,
           "amostra": 33,
           "mvp": 7,
