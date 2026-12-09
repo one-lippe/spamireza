@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T04:40:31.220771Z",
+  "atualizado": "2026-12-09T04:50:30.668239Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -850,7 +850,7 @@
           "sof": 2.5,
           "ndef": 4,
           "seg": 1,
-          "idx": 70.3,
+          "idx": 70.2,
           "idxb": 71.2,
           "amostra": 83,
           "mvp": 17,
@@ -926,7 +926,7 @@
           "sof": 2.8,
           "ndef": 6,
           "seg": 1,
-          "idx": 68.7,
+          "idx": 68.6,
           "idxb": 69.3,
           "amostra": 83,
           "mvp": 16,
@@ -1021,7 +1021,7 @@
           "sof": 2.7,
           "ndef": 3,
           "seg": 1,
-          "idx": 65.9,
+          "idx": 65.8,
           "idxb": 66.5,
           "amostra": 33,
           "mvp": 7,
@@ -1124,6 +1124,25 @@
           "zona": "—"
         },
         {
+          "n": "unshaken",
+          "tag": "#QL89UQ0Q9",
+          "th": 14,
+          "atk": 3,
+          "est": 7,
+          "spa": 2.33,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 2,
+          "seg": 0,
+          "idx": 61.0,
+          "idxb": 61.0,
+          "amostra": 50,
+          "mvp": 7,
+          "pos": 25,
+          "zona": "—"
+        },
+        {
           "n": "SR • Dennis",
           "tag": "#82R9VYVGY",
           "th": 19,
@@ -1139,7 +1158,7 @@
           "idxb": 59.6,
           "amostra": 83,
           "mvp": 13,
-          "pos": 25,
+          "pos": 26,
           "zona": "—"
         },
         {
@@ -1158,7 +1177,7 @@
           "idxb": 59.3,
           "amostra": 67,
           "mvp": 10,
-          "pos": 26,
+          "pos": 27,
           "zona": "—"
         },
         {
@@ -1177,7 +1196,7 @@
           "idxb": 58.1,
           "amostra": 83,
           "mvp": 14,
-          "pos": 27,
+          "pos": 28,
           "zona": "—"
         },
         {
@@ -1196,7 +1215,7 @@
           "idxb": 57.0,
           "amostra": 67,
           "mvp": 9,
-          "pos": 28,
+          "pos": 29,
           "zona": "—"
         },
         {
@@ -1215,7 +1234,7 @@
           "idxb": 56.3,
           "amostra": 67,
           "mvp": 10,
-          "pos": 29,
+          "pos": 30,
           "zona": "—"
         },
         {
@@ -1234,7 +1253,7 @@
           "idxb": 51.0,
           "amostra": 67,
           "mvp": 8,
-          "pos": 30,
+          "pos": 31,
           "zona": "—"
         },
         {
@@ -1253,27 +1272,8 @@
           "idxb": 49.9,
           "amostra": 50,
           "mvp": 6,
-          "pos": 31,
-          "zona": "—"
-        },
-        {
-          "n": "unshaken",
-          "tag": "#QL89UQ0Q9",
-          "th": 14,
-          "atk": 2,
-          "est": 4,
-          "spa": 2.0,
-          "conf": 67,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 2,
-          "seg": 0,
-          "idx": 48.0,
-          "idxb": 48.0,
-          "amostra": 33,
-          "mvp": 4,
           "pos": 32,
-          "zona": "—"
+          "zona": "rebx"
         },
         {
           "n": "♣DnF◆",
