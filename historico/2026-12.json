@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T03:50:28.722562Z",
+  "atualizado": "2026-12-09T04:00:38.295931Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -84,6 +84,25 @@
           "zona": "—"
         },
         {
+          "n": "matias?",
+          "tag": "#RCQQUGC9",
+          "th": 19,
+          "atk": 5,
+          "est": 14,
+          "spa": 2.8,
+          "conf": 100,
+          "def": 25,
+          "sof": 2.2,
+          "ndef": 4,
+          "seg": 3,
+          "idx": 84.6,
+          "idxb": 84.6,
+          "amostra": 100,
+          "mvp": 17,
+          "pos": 5,
+          "zona": "—"
+        },
+        {
           "n": "SR • Neskau",
           "tag": "#P8GLGPRP",
           "th": 19,
@@ -98,25 +117,6 @@
           "idx": 79.4,
           "idxb": 79.4,
           "amostra": 100,
-          "mvp": 14,
-          "pos": 5,
-          "zona": "—"
-        },
-        {
-          "n": "matias?",
-          "tag": "#RCQQUGC9",
-          "th": 19,
-          "atk": 4,
-          "est": 11,
-          "spa": 2.75,
-          "conf": 80,
-          "def": 25,
-          "sof": 2.2,
-          "ndef": 4,
-          "seg": 3,
-          "idx": 77.8,
-          "idxb": 78.4,
-          "amostra": 80,
           "mvp": 14,
           "pos": 6,
           "zona": "—"
@@ -190,7 +190,7 @@
           "sof": 2.5,
           "ndef": 4,
           "seg": 2,
-          "idx": 76.7,
+          "idx": 76.8,
           "idxb": 77.1,
           "amostra": 80,
           "mvp": 12,
