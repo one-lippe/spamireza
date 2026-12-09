@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T11:40:34.994707Z",
+  "atualizado": "2026-12-09T11:50:22.850539Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -395,6 +395,25 @@
           "zona": "—"
         },
         {
+          "n": "GSAzevedo30",
+          "tag": "#CJLVVL9L",
+          "th": 19,
+          "atk": 4,
+          "est": 11,
+          "spa": 2.75,
+          "conf": 100,
+          "def": 33,
+          "sof": 2.0,
+          "ndef": 4,
+          "seg": 3,
+          "idx": 76.1,
+          "idxb": 77.2,
+          "amostra": 67,
+          "mvp": 15,
+          "pos": 4,
+          "zona": "—"
+        },
+        {
           "n": "Darth Revan",
           "tag": "#8R280VRCQ",
           "th": 19,
@@ -410,25 +429,6 @@
           "idxb": 76.5,
           "amostra": 83,
           "mvp": 16,
-          "pos": 4,
-          "zona": "—"
-        },
-        {
-          "n": "GSAzevedo30",
-          "tag": "#CJLVVL9L",
-          "th": 19,
-          "atk": 4,
-          "est": 11,
-          "spa": 2.75,
-          "conf": 100,
-          "def": 33,
-          "sof": 2.0,
-          "ndef": 4,
-          "seg": 3,
-          "idx": 75.9,
-          "idxb": 77.2,
-          "amostra": 67,
-          "mvp": 15,
           "pos": 5,
           "zona": "—"
         },
@@ -444,7 +444,7 @@
           "sof": 2.0,
           "ndef": 5,
           "seg": 4,
-          "idx": 75.7,
+          "idx": 75.8,
           "idxb": 76.8,
           "amostra": 67,
           "mvp": 17,
@@ -471,21 +471,21 @@
           "zona": "—"
         },
         {
-          "n": "MAJ0R FiV3",
-          "tag": "#QRJL0RGQR",
+          "n": "SR • Dog Crazy",
+          "tag": "#9LPJP9YPQ",
           "th": 19,
-          "atk": 6,
-          "est": 17,
-          "spa": 2.83,
+          "atk": 5,
+          "est": 14,
+          "spa": 2.8,
           "conf": 100,
-          "def": 13,
-          "sof": 2.6,
+          "def": 20,
+          "sof": 2.4,
           "ndef": 5,
           "seg": 2,
-          "idx": 74.8,
-          "idxb": 74.8,
-          "amostra": 100,
-          "mvp": 19,
+          "idx": 75.2,
+          "idxb": 75.5,
+          "amostra": 83,
+          "mvp": 17,
           "pos": 8,
           "zona": "—"
         },
@@ -501,11 +501,30 @@
           "sof": 2.4,
           "ndef": 5,
           "seg": 2,
-          "idx": 74.7,
+          "idx": 74.8,
           "idxb": 75.0,
           "amostra": 83,
           "mvp": 18,
           "pos": 9,
+          "zona": "—"
+        },
+        {
+          "n": "MAJ0R FiV3",
+          "tag": "#QRJL0RGQR",
+          "th": 19,
+          "atk": 6,
+          "est": 17,
+          "spa": 2.83,
+          "conf": 100,
+          "def": 13,
+          "sof": 2.6,
+          "ndef": 5,
+          "seg": 2,
+          "idx": 74.8,
+          "idxb": 74.8,
+          "amostra": 100,
+          "mvp": 19,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -524,7 +543,7 @@
           "idxb": 73.6,
           "amostra": 100,
           "mvp": 18,
-          "pos": 10,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -543,7 +562,7 @@
           "idxb": 72.9,
           "amostra": 83,
           "mvp": 16,
-          "pos": 11,
+          "pos": 12,
           "zona": "—"
         },
         {
@@ -562,7 +581,7 @@
           "idxb": 70.9,
           "amostra": 67,
           "mvp": 11,
-          "pos": 12,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -581,7 +600,7 @@
           "idxb": 70.8,
           "amostra": 83,
           "mvp": 15,
-          "pos": 13,
+          "pos": 14,
           "zona": "—"
         },
         {
@@ -600,25 +619,6 @@
           "idxb": 70.3,
           "amostra": 83,
           "mvp": 16,
-          "pos": 14,
-          "zona": "—"
-        },
-        {
-          "n": "SR • Dog Crazy",
-          "tag": "#9LPJP9YPQ",
-          "th": 19,
-          "atk": 4,
-          "est": 11,
-          "spa": 2.75,
-          "conf": 80,
-          "def": 20,
-          "sof": 2.4,
-          "ndef": 5,
-          "seg": 2,
-          "idx": 70.0,
-          "idxb": 70.0,
-          "amostra": 67,
-          "mvp": 14,
           "pos": 15,
           "zona": "—"
         },
