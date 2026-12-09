@@ -8034,14 +8034,14 @@
         "inicio": "20261209T014241.000Z",
         "fim": "20261210T014241.000Z",
         "nos": {
-          "est": 48,
-          "destr": 56.266666666666666,
-          "atk": 17
+          "est": 51,
+          "destr": 59.6,
+          "atk": 18
         },
         "eles": {
-          "est": 40,
-          "destr": 50.5,
-          "atk": 16
+          "est": 43,
+          "destr": 53.833333333333336,
+          "atk": 17
         },
         "membros": [
           {
@@ -8120,9 +8120,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR . Kcatoyo",
@@ -8179,7 +8184,12 @@
             "tag": "#G890RJVCR",
             "th": 19,
             "pos": 9,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -8842,14 +8852,14 @@
       "inicio": "20261209T014241.000Z",
       "fim": "20261210T014241.000Z",
       "nos": {
-        "est": 48,
-        "destr": 56.266666666666666,
-        "atk": 17
+        "est": 51,
+        "destr": 59.6,
+        "atk": 18
       },
       "eles": {
-        "est": 40,
-        "destr": 50.5,
-        "atk": 16
+        "est": 43,
+        "destr": 53.833333333333336,
+        "atk": 17
       },
       "membros": [
         {
@@ -8928,9 +8938,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR . Kcatoyo",
@@ -8987,7 +9002,12 @@
           "tag": "#G890RJVCR",
           "th": 19,
           "pos": 9,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []

@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T15:40:35.952643Z",
+  "atualizado": "2026-12-09T15:50:34.534109Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -3137,7 +3137,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR . Kcatoyo",
@@ -3168,7 +3168,9 @@
               "nome": "nonick",
               "tag": "#G890RJVCR",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
