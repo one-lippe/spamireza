@@ -4316,9 +4316,9 @@
         "inicio": "20261209T173439.000Z",
         "fim": "20261210T173439.000Z",
         "nos": {
-          "est": 6,
-          "destr": 13.333333333333334,
-          "atk": 2
+          "est": 9,
+          "destr": 20.0,
+          "atk": 3
         },
         "eles": {
           "est": 12,
@@ -4476,7 +4476,12 @@
             "tag": "#9LPJP9YPQ",
             "th": 19,
             "pos": 14,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -4518,9 +4523,9 @@
       "inicio": "20261209T173439.000Z",
       "fim": "20261210T173439.000Z",
       "nos": {
-        "est": 6,
-        "destr": 13.333333333333334,
-        "atk": 2
+        "est": 9,
+        "destr": 20.0,
+        "atk": 3
       },
       "eles": {
         "est": 12,
@@ -4678,7 +4683,12 @@
           "tag": "#9LPJP9YPQ",
           "th": 19,
           "pos": 14,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -7974,9 +7984,9 @@
           "atk": 25
         },
         "eles": {
-          "est": 64,
-          "destr": 78.1,
-          "atk": 25
+          "est": 66,
+          "destr": 81.2,
+          "atk": 26
         },
         "membros": [
           {
@@ -8410,9 +8420,14 @@
                 "destr": 95
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 93,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 93
+              }
+            ]
           },
           {
             "nome": "Ghostface",
@@ -8867,9 +8882,9 @@
         "atk": 25
       },
       "eles": {
-        "est": 64,
-        "destr": 78.1,
-        "atk": 25
+        "est": 66,
+        "destr": 81.2,
+        "atk": 26
       },
       "membros": [
         {
@@ -9303,9 +9318,14 @@
               "destr": 95
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 93,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 93
+            }
+          ]
         },
         {
           "nome": "Ghostface",
