@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T23:20:25.784545Z",
+  "atualizado": "2026-12-09T23:30:42.178335Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -395,6 +395,25 @@
           "zona": "—"
         },
         {
+          "n": "ＬＵＭＩＮＯＵＳ",
+          "tag": "#2LLYCQPG8",
+          "th": 19,
+          "atk": 6,
+          "est": 17,
+          "spa": 2.83,
+          "conf": 100,
+          "def": 20,
+          "sof": 2.4,
+          "ndef": 5,
+          "seg": 3,
+          "idx": 75.5,
+          "idxb": 76.1,
+          "amostra": 86,
+          "mvp": 20,
+          "pos": 4,
+          "zona": "—"
+        },
+        {
           "n": "LSWRTH",
           "tag": "#YVU0L88P",
           "th": 19,
@@ -410,25 +429,6 @@
           "idxb": 74.5,
           "amostra": 86,
           "mvp": 21,
-          "pos": 4,
-          "zona": "—"
-        },
-        {
-          "n": "ＬＵＭＩＮＯＵＳ",
-          "tag": "#2LLYCQPG8",
-          "th": 19,
-          "atk": 5,
-          "est": 15,
-          "spa": 3.0,
-          "conf": 83,
-          "def": 20,
-          "sof": 2.4,
-          "ndef": 5,
-          "seg": 3,
-          "idx": 74.1,
-          "idxb": 75.0,
-          "amostra": 71,
-          "mvp": 18,
           "pos": 5,
           "zona": "—"
         },
@@ -444,7 +444,7 @@
           "sof": 2.8,
           "ndef": 5,
           "seg": 1,
-          "idx": 73.3,
+          "idx": 73.4,
           "idxb": 73.6,
           "amostra": 86,
           "mvp": 18,
