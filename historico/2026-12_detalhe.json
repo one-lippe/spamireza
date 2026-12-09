@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T02:10:34.140964Z",
+  "atualizado": "2026-12-09T02:20:31.771086Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -634,7 +634,7 @@
               "atk": [
                 2
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "Jan",
@@ -3061,7 +3061,9 @@
               "nome": "SR • Eduhh",
               "tag": "#2Q9RYUCCP",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
