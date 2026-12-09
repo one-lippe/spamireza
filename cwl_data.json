@@ -1761,16 +1761,6 @@
             "defesas": []
           },
           {
-            "nome": "Henrique Nerath",
-            "tag": "#2U8P0YQ92",
-            "th": 19,
-            "pos": 9,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
-          },
-          {
             "nome": "Coyote 171 × 戦備",
             "tag": "#Y08CR0PQU",
             "th": 19,
@@ -1811,20 +1801,30 @@
             "defesas": []
           },
           {
-            "nome": "SR • Neskau",
-            "tag": "#P8GLGPRP",
+            "nome": "TomorrowBr",
+            "tag": "#YPJLVPL9U",
             "th": 19,
-            "pos": 16,
+            "pos": 14,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
           },
           {
-            "nome": "JohnziN~",
-            "tag": "#28JGR2Q0V",
+            "nome": "dvnly",
+            "tag": "#QR2JLQ2RR",
             "th": 19,
-            "pos": 17,
+            "pos": 15,
+            "ataques": [],
+            "def_estrelas": null,
+            "def_destr": null,
+            "defesas": []
+          },
+          {
+            "nome": "SR • Neskau",
+            "tag": "#P8GLGPRP",
+            "th": 19,
+            "pos": 16,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -7713,14 +7713,14 @@
         "inicio": "20261209T014241.000Z",
         "fim": "20261210T014241.000Z",
         "nos": {
-          "est": 9,
-          "destr": 10.0,
-          "atk": 3
+          "est": 21,
+          "destr": 23.333333333333332,
+          "atk": 7
         },
         "eles": {
-          "est": 0,
-          "destr": 0.0,
-          "atk": 0
+          "est": 7,
+          "destr": 9.866666666666667,
+          "atk": 3
         },
         "membros": [
           {
@@ -7729,9 +7729,14 @@
             "th": 19,
             "pos": 1,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 97,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 97
+              }
+            ]
           },
           {
             "nome": "Sene",
@@ -7739,9 +7744,14 @@
             "th": 19,
             "pos": 2,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "PaiDeFamilia",
@@ -7768,7 +7778,12 @@
             "tag": "#9CU9VLY2",
             "th": 19,
             "pos": 5,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -7844,9 +7859,14 @@
             "th": 19,
             "pos": 12,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 99,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 99
+              }
+            ]
           },
           {
             "nome": "SR • Dennis",
@@ -7883,7 +7903,12 @@
             "tag": "#8PURGU2YG",
             "th": 18,
             "pos": 17,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -7908,7 +7933,12 @@
             "tag": "#LCJ8JG09V",
             "th": 18,
             "pos": 19,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -7928,7 +7958,12 @@
             "tag": "#GUCJQPVR9",
             "th": 19,
             "pos": 22,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -8050,14 +8085,14 @@
       "inicio": "20261209T014241.000Z",
       "fim": "20261210T014241.000Z",
       "nos": {
-        "est": 9,
-        "destr": 10.0,
-        "atk": 3
+        "est": 21,
+        "destr": 23.333333333333332,
+        "atk": 7
       },
       "eles": {
-        "est": 0,
-        "destr": 0.0,
-        "atk": 0
+        "est": 7,
+        "destr": 9.866666666666667,
+        "atk": 3
       },
       "membros": [
         {
@@ -8066,9 +8101,14 @@
           "th": 19,
           "pos": 1,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 97,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 97
+            }
+          ]
         },
         {
           "nome": "Sene",
@@ -8076,9 +8116,14 @@
           "th": 19,
           "pos": 2,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "PaiDeFamilia",
@@ -8105,7 +8150,12 @@
           "tag": "#9CU9VLY2",
           "th": 19,
           "pos": 5,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -8181,9 +8231,14 @@
           "th": 19,
           "pos": 12,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 99,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 99
+            }
+          ]
         },
         {
           "nome": "SR • Dennis",
@@ -8220,7 +8275,12 @@
           "tag": "#8PURGU2YG",
           "th": 18,
           "pos": 17,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -8245,7 +8305,12 @@
           "tag": "#LCJ8JG09V",
           "th": 18,
           "pos": 19,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -8265,7 +8330,12 @@
           "tag": "#GUCJQPVR9",
           "th": 19,
           "pos": 22,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
