@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T18:30:37.662453Z",
+  "atualizado": "2026-12-09T18:40:34.548977Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -338,6 +338,25 @@
       "mode": "rank",
       "rank": [
         {
+          "n": "Renan",
+          "tag": "#QLRGC8GQ",
+          "th": 19,
+          "atk": 7,
+          "est": 20,
+          "spa": 2.86,
+          "conf": 100,
+          "def": 19,
+          "sof": 2.4,
+          "ndef": 7,
+          "seg": 4,
+          "idx": 76.3,
+          "idxb": 76.3,
+          "amostra": 100,
+          "mvp": 24,
+          "pos": 1,
+          "zona": "promo"
+        },
+        {
           "n": "SR • C∆iç∆r∆",
           "tag": "#GL0PRCU9L",
           "th": 19,
@@ -349,11 +368,11 @@
           "sof": 2.0,
           "ndef": 5,
           "seg": 4,
-          "idx": 75.7,
+          "idx": 75.8,
           "idxb": 77.6,
           "amostra": 71,
           "mvp": 20,
-          "pos": 1,
+          "pos": 2,
           "zona": "promo"
         },
         {
@@ -368,12 +387,12 @@
           "sof": 2.5,
           "ndef": 6,
           "seg": 2,
-          "idx": 74.4,
+          "idx": 74.5,
           "idxb": 75.0,
           "amostra": 86,
           "mvp": 21,
-          "pos": 2,
-          "zona": "promo"
+          "pos": 3,
+          "zona": "—"
         },
         {
           "n": "ＬＵＭＩＮＯＵＳ",
@@ -391,7 +410,7 @@
           "idxb": 75.0,
           "amostra": 71,
           "mvp": 18,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -406,11 +425,11 @@
           "sof": 2.8,
           "ndef": 5,
           "seg": 1,
-          "idx": 73.2,
+          "idx": 73.3,
           "idxb": 73.6,
           "amostra": 86,
           "mvp": 18,
-          "pos": 4,
+          "pos": 5,
           "zona": "—"
         },
         {
@@ -429,7 +448,7 @@
           "idxb": 73.1,
           "amostra": 86,
           "mvp": 19,
-          "pos": 5,
+          "pos": 6,
           "zona": "—"
         },
         {
@@ -448,25 +467,6 @@
           "idxb": 73.1,
           "amostra": 86,
           "mvp": 21,
-          "pos": 6,
-          "zona": "—"
-        },
-        {
-          "n": "Renan",
-          "tag": "#QLRGC8GQ",
-          "th": 19,
-          "atk": 6,
-          "est": 17,
-          "spa": 2.83,
-          "conf": 86,
-          "def": 19,
-          "sof": 2.4,
-          "ndef": 7,
-          "seg": 4,
-          "idx": 72.4,
-          "idxb": 72.6,
-          "amostra": 86,
-          "mvp": 21,
           "pos": 7,
           "zona": "—"
         },
@@ -482,7 +482,7 @@
           "sof": 2.8,
           "ndef": 5,
           "seg": 1,
-          "idx": 72.1,
+          "idx": 72.2,
           "idxb": 72.5,
           "amostra": 71,
           "mvp": 16,
@@ -501,7 +501,7 @@
           "sof": 2.0,
           "ndef": 4,
           "seg": 3,
-          "idx": 71.9,
+          "idx": 72.0,
           "idxb": 72.5,
           "amostra": 57,
           "mvp": 15,
@@ -1057,7 +1057,7 @@
           "conf": 83,
           "def": 0,
           "sof": 3.0,
-          "ndef": 4,
+          "ndef": 5,
           "seg": 0,
           "idx": 61.6,
           "idxb": 61.6,
