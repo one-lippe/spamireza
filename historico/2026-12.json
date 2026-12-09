@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T09:30:35.996315Z",
+  "atualizado": "2026-12-09T09:40:26.275473Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -812,7 +812,7 @@
           "sof": 2.2,
           "ndef": 5,
           "seg": 2,
-          "idx": 71.8,
+          "idx": 71.9,
           "idxb": 73.1,
           "amostra": 83,
           "mvp": 19,
@@ -888,7 +888,7 @@
           "sof": 1.8,
           "ndef": 4,
           "seg": 3,
-          "idx": 69.3,
+          "idx": 69.4,
           "idxb": 71.2,
           "amostra": 67,
           "mvp": 15,
@@ -983,7 +983,7 @@
           "sof": 2.5,
           "ndef": 6,
           "seg": 2,
-          "idx": 66.8,
+          "idx": 66.9,
           "idxb": 67.5,
           "amostra": 67,
           "mvp": 15,
@@ -1021,7 +1021,7 @@
           "sof": 2.7,
           "ndef": 3,
           "seg": 1,
-          "idx": 65.8,
+          "idx": 66.0,
           "idxb": 66.5,
           "amostra": 33,
           "mvp": 7,
@@ -1143,6 +1143,25 @@
           "zona": "—"
         },
         {
+          "n": "irmão do jorel",
+          "tag": "#P2JCQRPGJ",
+          "th": 19,
+          "atk": 4,
+          "est": 9,
+          "spa": 2.25,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 3,
+          "seg": 0,
+          "idx": 59.6,
+          "idxb": 59.6,
+          "amostra": 67,
+          "mvp": 9,
+          "pos": 26,
+          "zona": "—"
+        },
+        {
           "n": "SR • Dennis",
           "tag": "#82R9VYVGY",
           "th": 19,
@@ -1158,7 +1177,7 @@
           "idxb": 59.6,
           "amostra": 83,
           "mvp": 13,
-          "pos": 26,
+          "pos": 27,
           "zona": "—"
         },
         {
@@ -1177,7 +1196,7 @@
           "idxb": 59.3,
           "amostra": 67,
           "mvp": 10,
-          "pos": 27,
+          "pos": 28,
           "zona": "—"
         },
         {
@@ -1196,7 +1215,7 @@
           "idxb": 58.1,
           "amostra": 83,
           "mvp": 14,
-          "pos": 28,
+          "pos": 29,
           "zona": "—"
         },
         {
@@ -1215,7 +1234,7 @@
           "idxb": 57.0,
           "amostra": 67,
           "mvp": 9,
-          "pos": 29,
+          "pos": 30,
           "zona": "—"
         },
         {
@@ -1234,7 +1253,7 @@
           "idxb": 56.3,
           "amostra": 67,
           "mvp": 10,
-          "pos": 30,
+          "pos": 31,
           "zona": "—"
         },
         {
@@ -1253,25 +1272,6 @@
           "idxb": 51.0,
           "amostra": 67,
           "mvp": 8,
-          "pos": 31,
-          "zona": "—"
-        },
-        {
-          "n": "irmão do jorel",
-          "tag": "#P2JCQRPGJ",
-          "th": 19,
-          "atk": 3,
-          "est": 6,
-          "spa": 2.0,
-          "conf": 75,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 3,
-          "seg": 0,
-          "idx": 49.9,
-          "idxb": 49.9,
-          "amostra": 50,
-          "mvp": 6,
           "pos": 32,
           "zona": "rebx"
         },
