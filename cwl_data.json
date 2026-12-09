@@ -3920,9 +3920,9 @@
         "inicio": "20261208T173404.000Z",
         "fim": "20261209T173404.000Z",
         "nos": {
-          "est": 19,
-          "destr": 45.86666666666667,
-          "atk": 7
+          "est": 22,
+          "destr": 52.53333333333333,
+          "atk": 8
         },
         "eles": {
           "est": 25,
@@ -3935,7 +3935,12 @@
             "tag": "#PJ0YJLGJ",
             "th": 19,
             "pos": 1,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -4343,9 +4348,9 @@
       "inicio": "20261208T173404.000Z",
       "fim": "20261209T173404.000Z",
       "nos": {
-        "est": 19,
-        "destr": 45.86666666666667,
-        "atk": 7
+        "est": 22,
+        "destr": 52.53333333333333,
+        "atk": 8
       },
       "eles": {
         "est": 25,
@@ -4358,7 +4363,12 @@
           "tag": "#PJ0YJLGJ",
           "th": 19,
           "pos": 1,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -7849,9 +7859,9 @@
           "atk": 14
         },
         "eles": {
-          "est": 27,
-          "destr": 32.6,
-          "atk": 10
+          "est": 29,
+          "destr": 35.7,
+          "atk": 11
         },
         "membros": [
           {
@@ -7930,9 +7940,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 93,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 93
+              }
+            ]
           },
           {
             "nome": "Reikan",
@@ -8612,9 +8627,9 @@
         "atk": 14
       },
       "eles": {
-        "est": 27,
-        "destr": 32.6,
-        "atk": 10
+        "est": 29,
+        "destr": 35.7,
+        "atk": 11
       },
       "membros": [
         {
@@ -8693,9 +8708,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 93,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 93
+            }
+          ]
         },
         {
           "nome": "Reikan",

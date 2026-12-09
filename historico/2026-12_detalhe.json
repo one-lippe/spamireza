@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T10:50:26.022273Z",
+  "atualizado": "2026-12-09T11:00:39.852933Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1567,7 +1567,9 @@
               "nome": "SR • Giovanelli",
               "tag": "#PJ0YJLGJ",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
@@ -3120,7 +3122,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "Reikan",
