@@ -1705,9 +1705,9 @@
         "inicio": "20261209T083957.000Z",
         "fim": "20261210T083957.000Z",
         "nos": {
-          "est": 16,
-          "destr": 39.6,
-          "atk": 6
+          "est": 17,
+          "destr": 44.733333333333334,
+          "atk": 7
         },
         "eles": {
           "est": 5,
@@ -1805,7 +1805,12 @@
             "tag": "#LCR9YQGYY",
             "th": 19,
             "pos": 8,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 1,
+                "destr": 77
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -2088,9 +2093,9 @@
       "inicio": "20261209T083957.000Z",
       "fim": "20261210T083957.000Z",
       "nos": {
-        "est": 16,
-        "destr": 39.6,
-        "atk": 6
+        "est": 17,
+        "destr": 44.733333333333334,
+        "atk": 7
       },
       "eles": {
         "est": 5,
@@ -2188,7 +2193,12 @@
           "tag": "#LCR9YQGYY",
           "th": 19,
           "pos": 8,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 1,
+              "destr": 77
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -3985,9 +3995,9 @@
           "atk": 12
         },
         "eles": {
-          "est": 37,
-          "destr": 84.26666666666667,
-          "atk": 13
+          "est": 42,
+          "destr": 96.0,
+          "atk": 15
         },
         "membros": [
           {
@@ -4186,9 +4196,14 @@
             "th": 19,
             "pos": 12,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "ＬＵＭＩＮＯＵＳ",
@@ -4201,9 +4216,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 76,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 76
+              }
+            ]
           },
           {
             "nome": "SR • Dog Crazy",
@@ -4453,9 +4473,9 @@
         "atk": 12
       },
       "eles": {
-        "est": 37,
-        "destr": 84.26666666666667,
-        "atk": 13
+        "est": 42,
+        "destr": 96.0,
+        "atk": 15
       },
       "membros": [
         {
@@ -4654,9 +4674,14 @@
           "th": 19,
           "pos": 12,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "ＬＵＭＩＮＯＵＳ",
@@ -4669,9 +4694,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 76,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 76
+            }
+          ]
         },
         {
           "nome": "SR • Dog Crazy",

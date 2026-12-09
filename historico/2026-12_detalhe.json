@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T14:30:35.063198Z",
+  "atualizado": "2026-12-09T14:40:32.111103Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -784,7 +784,9 @@
               "nome": "MAJ0R FiV3",
               "tag": "#LCR9YQGYY",
               "th": 19,
-              "atk": [],
+              "atk": [
+                1
+              ],
               "def_est": null
             },
             {
@@ -1664,7 +1666,7 @@
               "tag": "#G0GGQRP9V",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "ＬＵＭＩＮＯＵＳ",
@@ -1673,7 +1675,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 2
             },
             {
               "nome": "SR • Dog Crazy",
