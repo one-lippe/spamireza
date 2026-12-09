@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T23:40:30.611113Z",
+  "atualizado": "2026-12-09T23:50:28.637004Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -27,6 +27,25 @@
           "zona": "—"
         },
         {
+          "n": "Jan",
+          "tag": "#2899CRJG",
+          "th": 19,
+          "atk": 6,
+          "est": 18,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 13,
+          "sof": 2.6,
+          "ndef": 5,
+          "seg": 2,
+          "idx": 86.0,
+          "idxb": 86.0,
+          "amostra": 100,
+          "mvp": 20,
+          "pos": 2,
+          "zona": "—"
+        },
+        {
           "n": "Psico 2k25",
           "tag": "#Q2UJJ89VG",
           "th": 19,
@@ -42,7 +61,7 @@
           "idxb": 85.6,
           "amostra": 100,
           "mvp": 21,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -61,25 +80,6 @@
           "idxb": 82.3,
           "amostra": 83,
           "mvp": 18,
-          "pos": 3,
-          "zona": "—"
-        },
-        {
-          "n": "Jan",
-          "tag": "#2899CRJG",
-          "th": 19,
-          "atk": 5,
-          "est": 15,
-          "spa": 3.0,
-          "conf": 83,
-          "def": 13,
-          "sof": 2.6,
-          "ndef": 5,
-          "seg": 2,
-          "idx": 80.3,
-          "idxb": 81.6,
-          "amostra": 83,
-          "mvp": 17,
           "pos": 4,
           "zona": "—"
         },
