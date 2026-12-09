@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T04:00:38.295931Z",
+  "atualizado": "2026-12-09T04:10:32.306012Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -482,7 +482,7 @@
           "sof": 2.4,
           "ndef": 5,
           "seg": 2,
-          "idx": 74.7,
+          "idx": 74.6,
           "idxb": 75.0,
           "amostra": 83,
           "mvp": 18,
@@ -566,25 +566,6 @@
           "zona": "—"
         },
         {
-          "n": "SR • Dog Crazy",
-          "tag": "#9LPJP9YPQ",
-          "th": 19,
-          "atk": 4,
-          "est": 11,
-          "spa": 2.75,
-          "conf": 80,
-          "def": 25,
-          "sof": 2.2,
-          "ndef": 4,
-          "seg": 2,
-          "idx": 70.9,
-          "idxb": 70.9,
-          "amostra": 67,
-          "mvp": 14,
-          "pos": 13,
-          "zona": "—"
-        },
-        {
           "n": "SrNunes",
           "tag": "#2LY8G8Y9",
           "th": 19,
@@ -600,7 +581,7 @@
           "idxb": 70.8,
           "amostra": 83,
           "mvp": 15,
-          "pos": 14,
+          "pos": 13,
           "zona": "—"
         },
         {
@@ -619,6 +600,25 @@
           "idxb": 70.3,
           "amostra": 83,
           "mvp": 16,
+          "pos": 14,
+          "zona": "—"
+        },
+        {
+          "n": "SR • Dog Crazy",
+          "tag": "#9LPJP9YPQ",
+          "th": 19,
+          "atk": 4,
+          "est": 11,
+          "spa": 2.75,
+          "conf": 80,
+          "def": 20,
+          "sof": 2.4,
+          "ndef": 5,
+          "seg": 2,
+          "idx": 70.0,
+          "idxb": 70.0,
+          "amostra": 67,
+          "mvp": 14,
           "pos": 15,
           "zona": "—"
         },
