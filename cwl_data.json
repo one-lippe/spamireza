@@ -2002,16 +2002,6 @@
             "defesas": []
           },
           {
-            "nome": "MAJ0R FiV3",
-            "tag": "#LCR9YQGYY",
-            "th": 19,
-            "pos": 8,
-            "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
-          },
-          {
             "nome": "Coyote 171 × 戦備",
             "tag": "#Y08CR0PQU",
             "th": 19,
@@ -2076,6 +2066,16 @@
             "tag": "#P8GLGPRP",
             "th": 19,
             "pos": 16,
+            "ataques": [],
+            "def_estrelas": null,
+            "def_destr": null,
+            "defesas": []
+          },
+          {
+            "nome": "JohnziN~",
+            "tag": "#28JGR2Q0V",
+            "th": 19,
+            "pos": 17,
             "ataques": [],
             "def_estrelas": null,
             "def_destr": null,
@@ -8024,14 +8024,14 @@
         "inicio": "20261209T014241.000Z",
         "fim": "20261210T014241.000Z",
         "nos": {
-          "est": 47,
-          "destr": 53.03333333333333,
-          "atk": 16
+          "est": 48,
+          "destr": 56.266666666666666,
+          "atk": 17
         },
         "eles": {
-          "est": 39,
-          "destr": 48.0,
-          "atk": 15
+          "est": 40,
+          "destr": 50.5,
+          "atk": 16
         },
         "membros": [
           {
@@ -8090,9 +8090,14 @@
             "th": 19,
             "pos": 4,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 75,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 75
+              }
+            ]
           },
           {
             "nome": "Santa",
@@ -8144,7 +8149,12 @@
             "tag": "#92PQV82G0",
             "th": 19,
             "pos": 8,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 1,
+                "destr": 97
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -8822,14 +8832,14 @@
       "inicio": "20261209T014241.000Z",
       "fim": "20261210T014241.000Z",
       "nos": {
-        "est": 47,
-        "destr": 53.03333333333333,
-        "atk": 16
+        "est": 48,
+        "destr": 56.266666666666666,
+        "atk": 17
       },
       "eles": {
-        "est": 39,
-        "destr": 48.0,
-        "atk": 15
+        "est": 40,
+        "destr": 50.5,
+        "atk": 16
       },
       "membros": [
         {
@@ -8888,9 +8898,14 @@
           "th": 19,
           "pos": 4,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 75,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 75
+            }
+          ]
         },
         {
           "nome": "Santa",
@@ -8942,7 +8957,12 @@
           "tag": "#92PQV82G0",
           "th": 19,
           "pos": 8,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 1,
+              "destr": 97
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
