@@ -1384,9 +1384,9 @@
         "inicio": "20261208T083725.000Z",
         "fim": "20261209T083725.000Z",
         "nos": {
-          "est": 30,
-          "destr": 69.46666666666667,
-          "atk": 11
+          "est": 32,
+          "destr": 75.66666666666667,
+          "atk": 12
         },
         "eles": {
           "est": 29,
@@ -1494,7 +1494,12 @@
             "tag": "#LYV2J2LU",
             "th": 19,
             "pos": 6,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 93
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -1837,9 +1842,9 @@
       "inicio": "20261208T083725.000Z",
       "fim": "20261209T083725.000Z",
       "nos": {
-        "est": 30,
-        "destr": 69.46666666666667,
-        "atk": 11
+        "est": 32,
+        "destr": 75.66666666666667,
+        "atk": 12
       },
       "eles": {
         "est": 29,
@@ -1947,7 +1952,12 @@
           "tag": "#LYV2J2LU",
           "th": 19,
           "pos": 6,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 93
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -7696,16 +7706,16 @@
       },
       {
         "warTag": "#8JJQ90PGR",
-        "state": "preparation",
+        "state": "inWar",
         "teamSize": 30,
         "adversario": "Insanos 2.1",
         "prep": "20261208T010944.000Z",
         "inicio": "20261209T014241.000Z",
         "fim": "20261210T014241.000Z",
         "nos": {
-          "est": 0,
-          "destr": 0.0,
-          "atk": 0
+          "est": 3,
+          "destr": 3.3333333333333335,
+          "atk": 1
         },
         "eles": {
           "est": 0,
@@ -7878,7 +7888,12 @@
             "tag": "#QQQ8VQPL0",
             "th": 18,
             "pos": 18,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -8018,16 +8033,16 @@
     ],
     "atual": {
       "warTag": "#8JJQ90PGR",
-      "state": "preparation",
+      "state": "inWar",
       "teamSize": 30,
       "adversario": "Insanos 2.1",
       "prep": "20261208T010944.000Z",
       "inicio": "20261209T014241.000Z",
       "fim": "20261210T014241.000Z",
       "nos": {
-        "est": 0,
-        "destr": 0.0,
-        "atk": 0
+        "est": 3,
+        "destr": 3.3333333333333335,
+        "atk": 1
       },
       "eles": {
         "est": 0,
@@ -8200,7 +8215,12 @@
           "tag": "#QQQ8VQPL0",
           "th": 18,
           "pos": 18,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
