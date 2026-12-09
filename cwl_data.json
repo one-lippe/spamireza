@@ -1389,9 +1389,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 34,
-          "destr": 84.33333333333333,
-          "atk": 13
+          "est": 36,
+          "destr": 90.46666666666667,
+          "atk": 14
         },
         "membros": [
           {
@@ -1605,9 +1605,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 92,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 92
+              }
+            ]
           },
           {
             "nome": "Psico 2k25",
@@ -1872,9 +1877,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 34,
-        "destr": 84.33333333333333,
-        "atk": 13
+        "est": 36,
+        "destr": 90.46666666666667,
+        "atk": 14
       },
       "membros": [
         {
@@ -2088,9 +2093,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 92,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 92
+            }
+          ]
         },
         {
           "nome": "Psico 2k25",
@@ -7788,9 +7798,9 @@
           "atk": 12
         },
         "eles": {
-          "est": 10,
-          "destr": 13.2,
-          "atk": 4
+          "est": 13,
+          "destr": 16.533333333333335,
+          "atk": 5
         },
         "membros": [
           {
@@ -8044,9 +8054,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "PaulinhoPH",
@@ -8511,9 +8526,9 @@
         "atk": 12
       },
       "eles": {
-        "est": 10,
-        "destr": 13.2,
-        "atk": 4
+        "est": 13,
+        "destr": 16.533333333333335,
+        "atk": 5
       },
       "membros": [
         {
@@ -8767,9 +8782,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "PaulinhoPH",
