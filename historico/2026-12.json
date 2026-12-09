@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T12:00:47.794059Z",
+  "atualizado": "2026-12-09T12:10:31.912141Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -27,6 +27,25 @@
           "zona": "—"
         },
         {
+          "n": "Psico 2k25",
+          "tag": "#Q2UJJ89VG",
+          "th": 19,
+          "atk": 6,
+          "est": 17,
+          "spa": 2.83,
+          "conf": 100,
+          "def": 27,
+          "sof": 2.2,
+          "ndef": 5,
+          "seg": 4,
+          "idx": 85.6,
+          "idxb": 85.6,
+          "amostra": 100,
+          "mvp": 21,
+          "pos": 2,
+          "zona": "—"
+        },
+        {
           "n": "marinaul war",
           "tag": "#8GGCQPYP",
           "th": 19,
@@ -42,7 +61,7 @@
           "idxb": 82.3,
           "amostra": 83,
           "mvp": 18,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -61,31 +80,12 @@
           "idxb": 81.6,
           "amostra": 83,
           "mvp": 17,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
           "n": "matias?",
           "tag": "#RCQQUGC9",
-          "th": 19,
-          "atk": 5,
-          "est": 14,
-          "spa": 2.8,
-          "conf": 83,
-          "def": 27,
-          "sof": 2.2,
-          "ndef": 5,
-          "seg": 4,
-          "idx": 79.2,
-          "idxb": 80.6,
-          "amostra": 83,
-          "mvp": 18,
-          "pos": 4,
-          "zona": "—"
-        },
-        {
-          "n": "Psico 2k25",
-          "tag": "#Q2UJJ89VG",
           "th": 19,
           "atk": 5,
           "est": 14,
@@ -133,7 +133,7 @@
           "sof": 2.2,
           "ndef": 5,
           "seg": 4,
-          "idx": 72.8,
+          "idx": 72.9,
           "idxb": 73.0,
           "amostra": 83,
           "mvp": 16,
@@ -152,7 +152,7 @@
           "sof": 2.2,
           "ndef": 5,
           "seg": 4,
-          "idx": 72.8,
+          "idx": 72.9,
           "idxb": 73.0,
           "amostra": 83,
           "mvp": 16,
@@ -171,7 +171,7 @@
           "sof": 2.8,
           "ndef": 6,
           "seg": 1,
-          "idx": 72.3,
+          "idx": 72.4,
           "idxb": 72.4,
           "amostra": 83,
           "mvp": 14,
