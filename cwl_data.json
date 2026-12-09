@@ -7859,9 +7859,9 @@
           "atk": 14
         },
         "eles": {
-          "est": 29,
-          "destr": 35.7,
-          "atk": 11
+          "est": 31,
+          "destr": 38.9,
+          "atk": 12
         },
         "membros": [
           {
@@ -7900,9 +7900,14 @@
             "th": 19,
             "pos": 3,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 96,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 96
+              }
+            ]
           },
           {
             "nome": "Lider Andre",
@@ -8627,9 +8632,9 @@
         "atk": 14
       },
       "eles": {
-        "est": 29,
-        "destr": 35.7,
-        "atk": 11
+        "est": 31,
+        "destr": 38.9,
+        "atk": 12
       },
       "membros": [
         {
@@ -8668,9 +8673,14 @@
           "th": 19,
           "pos": 3,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 96,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 96
+            }
+          ]
         },
         {
           "nome": "Lider Andre",
