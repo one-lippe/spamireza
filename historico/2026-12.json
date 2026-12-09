@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-09T13:44:54.959247Z",
+  "atualizado": "2026-12-09T13:50:31.892723Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -668,25 +668,6 @@
       "mode": "rank",
       "rank": [
         {
-          "n": "F4KER",
-          "tag": "#QQQ8VQPL0",
-          "th": 18,
-          "atk": 6,
-          "est": 18,
-          "spa": 3.0,
-          "conf": 100,
-          "def": 40,
-          "sof": 1.8,
-          "ndef": 5,
-          "seg": 4,
-          "idx": 79.2,
-          "idxb": 79.2,
-          "amostra": 100,
-          "mvp": 24,
-          "pos": 1,
-          "zona": "promo"
-        },
-        {
           "n": "SR•InTheDark II",
           "tag": "#Q9PL0CUU",
           "th": 19,
@@ -698,6 +679,25 @@
           "sof": 1.8,
           "ndef": 6,
           "seg": 6,
+          "idx": 79.0,
+          "idxb": 79.0,
+          "amostra": 100,
+          "mvp": 25,
+          "pos": 1,
+          "zona": "promo"
+        },
+        {
+          "n": "F4KER",
+          "tag": "#QQQ8VQPL0",
+          "th": 18,
+          "atk": 6,
+          "est": 18,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 39,
+          "sof": 1.8,
+          "ndef": 6,
+          "seg": 5,
           "idx": 79.0,
           "idxb": 79.0,
           "amostra": 100,
