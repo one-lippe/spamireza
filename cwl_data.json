@@ -1384,9 +1384,9 @@
         "inicio": "20261208T083725.000Z",
         "fim": "20261209T083725.000Z",
         "nos": {
-          "est": 32,
-          "destr": 75.66666666666667,
-          "atk": 12
+          "est": 35,
+          "destr": 82.33333333333333,
+          "atk": 13
         },
         "eles": {
           "est": 32,
@@ -1554,7 +1554,12 @@
             "tag": "#Y08CR0PQU",
             "th": 19,
             "pos": 9,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -1847,9 +1852,9 @@
       "inicio": "20261208T083725.000Z",
       "fim": "20261209T083725.000Z",
       "nos": {
-        "est": 32,
-        "destr": 75.66666666666667,
-        "atk": 12
+        "est": 35,
+        "destr": 82.33333333333333,
+        "atk": 13
       },
       "eles": {
         "est": 32,
@@ -2017,7 +2022,12 @@
           "tag": "#Y08CR0PQU",
           "th": 19,
           "pos": 9,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -3824,9 +3834,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 19,
-          "destr": 44.266666666666666,
-          "atk": 7
+          "est": 22,
+          "destr": 50.93333333333333,
+          "atk": 8
         },
         "membros": [
           {
@@ -3870,9 +3880,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • THIAGO",
@@ -4237,9 +4252,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 19,
-        "destr": 44.266666666666666,
-        "atk": 7
+        "est": 22,
+        "destr": 50.93333333333333,
+        "atk": 8
       },
       "membros": [
         {
@@ -4283,9 +4298,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • THIAGO",
