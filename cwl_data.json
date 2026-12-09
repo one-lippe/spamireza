@@ -7798,9 +7798,9 @@
           "atk": 12
         },
         "eles": {
-          "est": 13,
-          "destr": 16.533333333333335,
-          "atk": 5
+          "est": 16,
+          "destr": 19.866666666666667,
+          "atk": 6
         },
         "membros": [
           {
@@ -8154,9 +8154,14 @@
                 "destr": 91
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Ligeirinh2xD",
@@ -8526,9 +8531,9 @@
         "atk": 12
       },
       "eles": {
-        "est": 13,
-        "destr": 16.533333333333335,
-        "atk": 5
+        "est": 16,
+        "destr": 19.866666666666667,
+        "atk": 6
       },
       "membros": [
         {
@@ -8882,9 +8887,14 @@
               "destr": 91
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Ligeirinh2xD",
