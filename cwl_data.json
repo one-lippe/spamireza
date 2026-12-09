@@ -7974,9 +7974,9 @@
           "atk": 25
         },
         "eles": {
-          "est": 63,
-          "destr": 75.93333333333334,
-          "atk": 24
+          "est": 64,
+          "destr": 78.1,
+          "atk": 25
         },
         "membros": [
           {
@@ -8220,9 +8220,14 @@
             "th": 19,
             "pos": 13,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 1,
+            "def_destr": 65,
+            "defesas": [
+              {
+                "estrelas": 1,
+                "destr": 65
+              }
+            ]
           },
           {
             "nome": "irmão do jorel",
@@ -8862,9 +8867,9 @@
         "atk": 25
       },
       "eles": {
-        "est": 63,
-        "destr": 75.93333333333334,
-        "atk": 24
+        "est": 64,
+        "destr": 78.1,
+        "atk": 25
       },
       "membros": [
         {
@@ -9108,9 +9113,14 @@
           "th": 19,
           "pos": 13,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 1,
+          "def_destr": 65,
+          "defesas": [
+            {
+              "estrelas": 1,
+              "destr": 65
+            }
+          ]
         },
         {
           "nome": "irmão do jorel",
