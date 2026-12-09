@@ -1698,7 +1698,7 @@
       },
       {
         "warTag": "#8RLQLUV2U",
-        "state": "preparation",
+        "state": "inWar",
         "teamSize": 15,
         "adversario": "PTWAR",
         "prep": "20261208T083959.000Z",
@@ -2040,13 +2040,13 @@
       }
     ],
     "atual": {
-      "warTag": "#8RLGGQPJJ",
-      "state": "preparation",
+      "warTag": "#8RLQLUV2U",
+      "state": "inWar",
       "teamSize": 15,
-      "adversario": "七彩小甜甜",
-      "prep": "20261209T084533.000Z",
-      "inicio": "20261210T084530.000Z",
-      "fim": "20261211T084530.000Z",
+      "adversario": "PTWAR",
+      "prep": "20261208T083959.000Z",
+      "inicio": "20261209T083957.000Z",
+      "fim": "20261210T083957.000Z",
       "nos": {
         "est": 0,
         "destr": 0.0,
@@ -2099,8 +2099,8 @@
           "defesas": []
         },
         {
-          "nome": "Jan",
-          "tag": "#2899CRJG",
+          "nome": "SR • Dog Apollo",
+          "tag": "#YJ9R2GPJG",
           "th": 19,
           "pos": 5,
           "ataques": [],
@@ -2109,8 +2109,8 @@
           "defesas": []
         },
         {
-          "nome": "SR • Dog Apollo",
-          "tag": "#YJ9R2GPJG",
+          "nome": "SR • JON SNOW",
+          "tag": "#LYV2J2LU",
           "th": 19,
           "pos": 6,
           "ataques": [],
@@ -2119,8 +2119,8 @@
           "defesas": []
         },
         {
-          "nome": "SR • JON SNOW",
-          "tag": "#LYV2J2LU",
+          "nome": "Jan",
+          "tag": "#2899CRJG",
           "th": 19,
           "pos": 7,
           "ataques": [],
@@ -2159,8 +2159,8 @@
           "defesas": []
         },
         {
-          "nome": "Nesk",
-          "tag": "#99220V0Q8",
+          "nome": "matias?",
+          "tag": "#RCQQUGC9",
           "th": 19,
           "pos": 12,
           "ataques": [],
@@ -2169,8 +2169,8 @@
           "defesas": []
         },
         {
-          "nome": "matias?",
-          "tag": "#RCQQUGC9",
+          "nome": "Nesk",
+          "tag": "#99220V0Q8",
           "th": 19,
           "pos": 13,
           "ataques": [],
@@ -7829,9 +7829,9 @@
           "atk": 12
         },
         "eles": {
-          "est": 16,
-          "destr": 19.866666666666667,
-          "atk": 6
+          "est": 18,
+          "destr": 22.6,
+          "atk": 7
         },
         "membros": [
           {
@@ -8155,9 +8155,14 @@
             "th": 17,
             "pos": 29,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 82,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 82
+              }
+            ]
           },
           {
             "nome": "GSAzevedo30 #2",
@@ -8562,9 +8567,9 @@
         "atk": 12
       },
       "eles": {
-        "est": 16,
-        "destr": 19.866666666666667,
-        "atk": 6
+        "est": 18,
+        "destr": 22.6,
+        "atk": 7
       },
       "membros": [
         {
@@ -8888,9 +8893,14 @@
           "th": 17,
           "pos": 29,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 82,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 82
+            }
+          ]
         },
         {
           "nome": "GSAzevedo30 #2",
