@@ -7959,9 +7959,9 @@
           "atk": 16
         },
         "eles": {
-          "est": 34,
-          "destr": 42.233333333333334,
-          "atk": 13
+          "est": 37,
+          "destr": 45.56666666666667,
+          "atk": 14
         },
         "membros": [
           {
@@ -8190,9 +8190,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "F4KER",
@@ -8747,9 +8752,9 @@
         "atk": 16
       },
       "eles": {
-        "est": 34,
-        "destr": 42.233333333333334,
-        "atk": 13
+        "est": 37,
+        "destr": 45.56666666666667,
+        "atk": 14
       },
       "membros": [
         {
@@ -8978,9 +8983,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "F4KER",
