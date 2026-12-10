@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T02:50:28.250344Z",
+  "atualizado": "2026-12-10T03:00:46.021060Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -801,7 +801,9 @@
               "nome": "Coyote 171 × 戦備",
               "tag": "#Y08CR0PQU",
               "th": 19,
-              "atk": [],
+              "atk": [
+                1
+              ],
               "def_est": 3
             },
             {
@@ -3717,7 +3719,9 @@
               "nome": "psico raid 01",
               "tag": "#G8C9VLYVC",
               "th": 18,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
