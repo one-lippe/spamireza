@@ -8815,9 +8815,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 0,
-          "destr": 0.0,
-          "atk": 0
+          "est": 2,
+          "destr": 3.2666666666666666,
+          "atk": 1
         },
         "membros": [
           {
@@ -8951,9 +8951,14 @@
             "th": 19,
             "pos": 14,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 98,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 98
+              }
+            ]
           },
           {
             "nome": "SR • Eduhh",
@@ -9172,9 +9177,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 0,
-        "destr": 0.0,
-        "atk": 0
+        "est": 2,
+        "destr": 3.2666666666666666,
+        "atk": 1
       },
       "membros": [
         {
@@ -9308,9 +9313,14 @@
           "th": 19,
           "pos": 14,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 98,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 98
+            }
+          ]
         },
         {
           "nome": "SR • Eduhh",
