@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T03:30:28.718982Z",
+  "atualizado": "2026-12-10T03:40:29.640558Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -858,7 +858,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             }
           ]
         }
@@ -3549,7 +3549,9 @@
               "nome": "Santa",
               "tag": "#9CU9VLY2",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
