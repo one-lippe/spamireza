@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T10:00:36.922226Z",
+  "atualizado": "2026-12-10T10:10:25.527471Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1850,7 +1850,7 @@
               "atk": [
                 3
               ],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "KingMpg",
@@ -1874,7 +1874,9 @@
               "nome": "SR • THIAGO",
               "tag": "#89G0YGUJY",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
