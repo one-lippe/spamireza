@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T15:00:44.098336Z",
+  "atualizado": "2026-12-10T15:10:35.711936Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -959,7 +959,9 @@
               "nome": "TomorrowBr",
               "tag": "#YPJLVPL9U",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 3
             },
             {
@@ -1986,7 +1988,7 @@
               "atk": [
                 1
               ],
-              "def_est": null
+              "def_est": 1
             }
           ]
         }
