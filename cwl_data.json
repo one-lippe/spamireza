@@ -4566,9 +4566,9 @@
           "atk": 15
         },
         "eles": {
-          "est": 39,
-          "destr": 91.6,
-          "atk": 14
+          "est": 41,
+          "destr": 97.53333333333333,
+          "atk": 15
         },
         "membros": [
           {
@@ -4822,9 +4822,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 89,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 89
+              }
+            ]
           },
           {
             "nome": "SR • The off",
@@ -4883,9 +4888,9 @@
         "atk": 15
       },
       "eles": {
-        "est": 39,
-        "destr": 91.6,
-        "atk": 14
+        "est": 41,
+        "destr": 97.53333333333333,
+        "atk": 15
       },
       "membros": [
         {
@@ -5139,9 +5144,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 89,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 89
+            }
+          ]
         },
         {
           "nome": "SR • The off",
@@ -9040,9 +9050,9 @@
           "atk": 19
         },
         "eles": {
-          "est": 43,
-          "destr": 52.53333333333333,
-          "atk": 17
+          "est": 45,
+          "destr": 55.43333333333333,
+          "atk": 18
         },
         "membros": [
           {
@@ -9261,9 +9271,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 87,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 87
+              }
+            ]
           },
           {
             "nome": "♣️Dorindo Sena♣",
@@ -9542,9 +9557,9 @@
         "atk": 19
       },
       "eles": {
-        "est": 43,
-        "destr": 52.53333333333333,
-        "atk": 17
+        "est": 45,
+        "destr": 55.43333333333333,
+        "atk": 18
       },
       "membros": [
         {
@@ -9763,9 +9778,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 87,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 87
+            }
+          ]
         },
         {
           "nome": "♣️Dorindo Sena♣",
