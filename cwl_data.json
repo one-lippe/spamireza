@@ -4536,9 +4536,9 @@
           "atk": 14
         },
         "eles": {
-          "est": 36,
-          "destr": 84.93333333333334,
-          "atk": 13
+          "est": 39,
+          "destr": 91.6,
+          "atk": 14
         },
         "membros": [
           {
@@ -4747,9 +4747,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "ＬＵＭＩＮＯＵＳ",
@@ -4843,9 +4848,9 @@
         "atk": 14
       },
       "eles": {
-        "est": 36,
-        "destr": 84.93333333333334,
-        "atk": 13
+        "est": 39,
+        "destr": 91.6,
+        "atk": 14
       },
       "membros": [
         {
@@ -5054,9 +5059,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "ＬＵＭＩＮＯＵＳ",
