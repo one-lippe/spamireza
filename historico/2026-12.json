@@ -1,12 +1,31 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T23:20:30.468762Z",
+  "atualizado": "2026-12-10T23:30:37.208494Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
       "liga": "Titan League II",
       "mode": "rank",
       "rank": [
+        {
+          "n": "marinaul war",
+          "tag": "#8GGCQPYP",
+          "th": 19,
+          "atk": 7,
+          "est": 21,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 14,
+          "sof": 2.6,
+          "ndef": 7,
+          "seg": 3,
+          "idx": 86.2,
+          "idxb": 86.2,
+          "amostra": 100,
+          "mvp": 24,
+          "pos": 1,
+          "zona": "—"
+        },
         {
           "n": "Levi_Neiva 2",
           "tag": "#90GRYGJVP",
@@ -23,7 +42,7 @@
           "idxb": 86.2,
           "amostra": 100,
           "mvp": 24,
-          "pos": 1,
+          "pos": 2,
           "zona": "—"
         },
         {
@@ -42,7 +61,7 @@
           "idxb": 85.4,
           "amostra": 100,
           "mvp": 25,
-          "pos": 2,
+          "pos": 3,
           "zona": "—"
         },
         {
@@ -61,25 +80,6 @@
           "idxb": 85.2,
           "amostra": 100,
           "mvp": 23,
-          "pos": 3,
-          "zona": "—"
-        },
-        {
-          "n": "marinaul war",
-          "tag": "#8GGCQPYP",
-          "th": 19,
-          "atk": 6,
-          "est": 18,
-          "spa": 3.0,
-          "conf": 86,
-          "def": 14,
-          "sof": 2.6,
-          "ndef": 7,
-          "seg": 3,
-          "idx": 81.2,
-          "idxb": 82.5,
-          "amostra": 86,
-          "mvp": 21,
           "pos": 4,
           "zona": "—"
         },
@@ -152,7 +152,7 @@
           "sof": 2.5,
           "ndef": 6,
           "seg": 3,
-          "idx": 74.3,
+          "idx": 74.4,
           "idxb": 74.7,
           "amostra": 71,
           "mvp": 16,
