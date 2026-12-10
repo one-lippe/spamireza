@@ -8915,9 +8915,9 @@
         "inicio": "20261210T023646.000Z",
         "fim": "20261211T023646.000Z",
         "nos": {
-          "est": 27,
-          "destr": 30.0,
-          "atk": 9
+          "est": 29,
+          "destr": 32.63333333333333,
+          "atk": 10
         },
         "eles": {
           "est": 35,
@@ -9330,7 +9330,12 @@
             "tag": "#GCC98R22R",
             "th": 16,
             "pos": 32,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 79
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -9352,9 +9357,9 @@
       "inicio": "20261210T023646.000Z",
       "fim": "20261211T023646.000Z",
       "nos": {
-        "est": 27,
-        "destr": 30.0,
-        "atk": 9
+        "est": 29,
+        "destr": 32.63333333333333,
+        "atk": 10
       },
       "eles": {
         "est": 35,
@@ -9767,7 +9772,12 @@
           "tag": "#GCC98R22R",
           "th": 16,
           "pos": 32,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 79
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [

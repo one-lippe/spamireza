@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T12:50:29.365619Z",
+  "atualizado": "2026-12-10T13:00:44.331709Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -698,7 +698,7 @@
           "sof": 1.8,
           "ndef": 6,
           "seg": 6,
-          "idx": 74.3,
+          "idx": 74.4,
           "idxb": 75.8,
           "amostra": 86,
           "mvp": 25,
@@ -717,7 +717,7 @@
           "sof": 1.8,
           "ndef": 6,
           "seg": 5,
-          "idx": 74.3,
+          "idx": 74.4,
           "idxb": 75.8,
           "amostra": 86,
           "mvp": 25,
@@ -915,6 +915,25 @@
           "zona": "—"
         },
         {
+          "n": "Ligeirinh2xD",
+          "tag": "#GCC98R22R",
+          "th": 16,
+          "atk": 4,
+          "est": 11,
+          "spa": 2.75,
+          "conf": 100,
+          "def": 8,
+          "sof": 2.8,
+          "ndef": 4,
+          "seg": 1,
+          "idx": 67.8,
+          "idxb": 69.4,
+          "amostra": 57,
+          "mvp": 12,
+          "pos": 14,
+          "zona": "—"
+        },
+        {
           "n": "100%War_⚡Slash⚡",
           "tag": "#8PURGU2YG",
           "th": 18,
@@ -930,7 +949,7 @@
           "idxb": 67.2,
           "amostra": 86,
           "mvp": 18,
-          "pos": 14,
+          "pos": 15,
           "zona": "—"
         },
         {
@@ -949,25 +968,6 @@
           "idxb": 66.9,
           "amostra": 86,
           "mvp": 18,
-          "pos": 15,
-          "zona": "—"
-        },
-        {
-          "n": "Ligeirinh2xD",
-          "tag": "#GCC98R22R",
-          "th": 16,
-          "atk": 3,
-          "est": 9,
-          "spa": 3.0,
-          "conf": 75,
-          "def": 8,
-          "sof": 2.8,
-          "ndef": 4,
-          "seg": 1,
-          "idx": 66.6,
-          "idxb": 67.9,
-          "amostra": 43,
-          "mvp": 10,
           "pos": 16,
           "zona": "—"
         },
