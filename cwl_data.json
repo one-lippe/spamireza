@@ -8815,9 +8815,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 2,
-          "destr": 3.2666666666666666,
-          "atk": 1
+          "est": 4,
+          "destr": 6.066666666666666,
+          "atk": 2
         },
         "membros": [
           {
@@ -8831,9 +8831,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 84,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 84
+              }
+            ]
           },
           {
             "nome": "Sene",
@@ -9177,9 +9182,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 2,
-        "destr": 3.2666666666666666,
-        "atk": 1
+        "est": 4,
+        "destr": 6.066666666666666,
+        "atk": 2
       },
       "membros": [
         {
@@ -9193,9 +9198,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 84,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 84
+            }
+          ]
         },
         {
           "nome": "Sene",
