@@ -8730,9 +8730,9 @@
           "atk": 8
         },
         "eles": {
-          "est": 21,
-          "destr": 27.466666666666665,
-          "atk": 9
+          "est": 23,
+          "destr": 29.766666666666666,
+          "atk": 10
         },
         "membros": [
           {
@@ -8791,9 +8791,14 @@
             "th": 19,
             "pos": 4,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 69,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 69
+              }
+            ]
           },
           {
             "nome": "Santa",
@@ -9137,9 +9142,9 @@
         "atk": 8
       },
       "eles": {
-        "est": 21,
-        "destr": 27.466666666666665,
-        "atk": 9
+        "est": 23,
+        "destr": 29.766666666666666,
+        "atk": 10
       },
       "membros": [
         {
@@ -9198,9 +9203,14 @@
           "th": 19,
           "pos": 4,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 69,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 69
+            }
+          ]
         },
         {
           "nome": "Santa",
