@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T09:20:25.003174Z",
+  "atualizado": "2026-12-10T09:30:34.124370Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -858,6 +858,25 @@
           "zona": "—"
         },
         {
+          "n": "SR . Kcatoyo",
+          "tag": "#20GJVUJLU",
+          "th": 19,
+          "atk": 6,
+          "est": 17,
+          "spa": 2.83,
+          "conf": 86,
+          "def": 24,
+          "sof": 2.3,
+          "ndef": 7,
+          "seg": 5,
+          "idx": 69.6,
+          "idxb": 70.3,
+          "amostra": 86,
+          "mvp": 22,
+          "pos": 11,
+          "zona": "—"
+        },
+        {
           "n": "psico raid 01",
           "tag": "#G8C9VLYVC",
           "th": 18,
@@ -873,25 +892,6 @@
           "idxb": 69.6,
           "amostra": 100,
           "mvp": 20,
-          "pos": 11,
-          "zona": "—"
-        },
-        {
-          "n": "SR . Kcatoyo",
-          "tag": "#20GJVUJLU",
-          "th": 19,
-          "atk": 6,
-          "est": 17,
-          "spa": 2.83,
-          "conf": 86,
-          "def": 22,
-          "sof": 2.3,
-          "ndef": 6,
-          "seg": 4,
-          "idx": 69.4,
-          "idxb": 70.0,
-          "amostra": 86,
-          "mvp": 21,
           "pos": 12,
           "zona": "—"
         },
@@ -1010,6 +1010,25 @@
           "zona": "—"
         },
         {
+          "n": "rei do crime",
+          "tag": "#RP8VCCUV",
+          "th": 19,
+          "atk": 6,
+          "est": 16,
+          "spa": 2.67,
+          "conf": 86,
+          "def": 5,
+          "sof": 2.9,
+          "ndef": 7,
+          "seg": 1,
+          "idx": 64.1,
+          "idxb": 64.1,
+          "amostra": 86,
+          "mvp": 17,
+          "pos": 19,
+          "zona": "—"
+        },
+        {
           "n": "Santa",
           "tag": "#9CU9VLY2",
           "th": 19,
@@ -1025,7 +1044,7 @@
           "idxb": 63.8,
           "amostra": 57,
           "mvp": 10,
-          "pos": 19,
+          "pos": 20,
           "zona": "—"
         },
         {
@@ -1044,25 +1063,6 @@
           "idxb": 63.6,
           "amostra": 71,
           "mvp": 13,
-          "pos": 20,
-          "zona": "—"
-        },
-        {
-          "n": "rei do crime",
-          "tag": "#RP8VCCUV",
-          "th": 19,
-          "atk": 6,
-          "est": 16,
-          "spa": 2.67,
-          "conf": 86,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 6,
-          "seg": 0,
-          "idx": 63.3,
-          "idxb": 63.3,
-          "amostra": 86,
-          "mvp": 16,
           "pos": 21,
           "zona": "—"
         },

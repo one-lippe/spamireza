@@ -8730,9 +8730,9 @@
           "atk": 8
         },
         "eles": {
-          "est": 17,
-          "destr": 21.766666666666666,
-          "atk": 7
+          "est": 21,
+          "destr": 27.466666666666665,
+          "atk": 9
         },
         "membros": [
           {
@@ -8821,9 +8821,14 @@
             "th": 19,
             "pos": 6,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 99,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 99
+              }
+            ]
           },
           {
             "nome": "Reikan",
@@ -8866,9 +8871,14 @@
             "th": 19,
             "pos": 11,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 72,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 72
+              }
+            ]
           },
           {
             "nome": "SR•InTheDark II",
@@ -9127,9 +9137,9 @@
         "atk": 8
       },
       "eles": {
-        "est": 17,
-        "destr": 21.766666666666666,
-        "atk": 7
+        "est": 21,
+        "destr": 27.466666666666665,
+        "atk": 9
       },
       "membros": [
         {
@@ -9218,9 +9228,14 @@
           "th": 19,
           "pos": 6,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 99,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 99
+            }
+          ]
         },
         {
           "nome": "Reikan",
@@ -9263,9 +9278,14 @@
           "th": 19,
           "pos": 11,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 72,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 72
+            }
+          ]
         },
         {
           "nome": "SR•InTheDark II",
