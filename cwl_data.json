@@ -4436,9 +4436,9 @@
           "atk": 10
         },
         "eles": {
-          "est": 30,
-          "destr": 66.66666666666667,
-          "atk": 10
+          "est": 32,
+          "destr": 72.8,
+          "atk": 11
         },
         "membros": [
           {
@@ -4612,9 +4612,14 @@
             "th": 19,
             "pos": 11,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 92,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 92
+              }
+            ]
           },
           {
             "nome": "Coyote 157 × 戦備",
@@ -4708,9 +4713,9 @@
         "atk": 10
       },
       "eles": {
-        "est": 30,
-        "destr": 66.66666666666667,
-        "atk": 10
+        "est": 32,
+        "destr": 72.8,
+        "atk": 11
       },
       "membros": [
         {
@@ -4884,9 +4889,14 @@
           "th": 19,
           "pos": 11,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 92,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 92
+            }
+          ]
         },
         {
           "nome": "Coyote 157 × 戦備",
