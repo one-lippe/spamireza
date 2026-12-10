@@ -8725,14 +8725,14 @@
         "inicio": "20261210T023646.000Z",
         "fim": "20261211T023646.000Z",
         "nos": {
-          "est": 21,
-          "destr": 23.333333333333332,
-          "atk": 7
+          "est": 24,
+          "destr": 26.666666666666668,
+          "atk": 8
         },
         "eles": {
-          "est": 14,
-          "destr": 18.433333333333334,
-          "atk": 6
+          "est": 17,
+          "destr": 21.766666666666666,
+          "atk": 7
         },
         "membros": [
           {
@@ -8885,7 +8885,12 @@
             "tag": "#P2JCQRPGJ",
             "th": 19,
             "pos": 14,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 2,
             "def_destr": 98,
             "defesas": [
@@ -9096,9 +9101,14 @@
             "th": 16,
             "pos": 32,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           }
         ]
       }
@@ -9112,14 +9122,14 @@
       "inicio": "20261210T023646.000Z",
       "fim": "20261211T023646.000Z",
       "nos": {
-        "est": 21,
-        "destr": 23.333333333333332,
-        "atk": 7
+        "est": 24,
+        "destr": 26.666666666666668,
+        "atk": 8
       },
       "eles": {
-        "est": 14,
-        "destr": 18.433333333333334,
-        "atk": 6
+        "est": 17,
+        "destr": 21.766666666666666,
+        "atk": 7
       },
       "membros": [
         {
@@ -9272,7 +9282,12 @@
           "tag": "#P2JCQRPGJ",
           "th": 19,
           "pos": 14,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 2,
           "def_destr": 98,
           "defesas": [
@@ -9483,9 +9498,14 @@
           "th": 16,
           "pos": 32,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T09:10:28.682519Z",
+  "atualizado": "2026-12-10T09:20:25.005683Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -3717,7 +3717,9 @@
               "nome": "irmão do jorel",
               "tag": "#P2JCQRPGJ",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 2
             },
             {
@@ -3852,7 +3854,7 @@
               "tag": "#GCC98R22R",
               "th": 16,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             }
           ]
         }
