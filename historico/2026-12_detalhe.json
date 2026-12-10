@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T16:30:52.188908Z",
+  "atualizado": "2026-12-10T16:40:43.351627Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -879,7 +879,9 @@
               "nome": "SR - Legacy PX",
               "tag": "#8PUL8JPC",
               "th": 19,
-              "atk": [],
+              "atk": [
+                2
+              ],
               "def_est": 2
             },
             {
@@ -3842,7 +3844,9 @@
               "nome": "·Holtser Ω",
               "tag": "#8GG88V2PU",
               "th": 17,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
