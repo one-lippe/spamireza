@@ -1710,9 +1710,9 @@
           "atk": 10
         },
         "eles": {
-          "est": 13,
-          "destr": 31.866666666666667,
-          "atk": 5
+          "est": 19,
+          "destr": 45.2,
+          "atk": 7
         },
         "membros": [
           {
@@ -1821,9 +1821,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "MAJ0R FiV3",
@@ -1881,9 +1886,14 @@
             "th": 19,
             "pos": 12,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "Nesk",
@@ -2128,9 +2138,9 @@
         "atk": 10
       },
       "eles": {
-        "est": 13,
-        "destr": 31.866666666666667,
-        "atk": 5
+        "est": 19,
+        "destr": 45.2,
+        "atk": 7
       },
       "membros": [
         {
@@ -2239,9 +2249,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "MAJ0R FiV3",
@@ -2299,9 +2314,14 @@
           "th": 19,
           "pos": 12,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "Nesk",
