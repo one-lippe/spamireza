@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T03:10:31.971854Z",
+  "atualizado": "2026-12-10T03:20:26.273277Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -3519,7 +3519,9 @@
               "nome": "MTZ",
               "tag": "#LLLU0VQCL",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
@@ -3561,7 +3563,9 @@
               "nome": "Reikan",
               "tag": "#GJYRCJ0PR",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
