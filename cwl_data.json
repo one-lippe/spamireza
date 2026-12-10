@@ -1710,9 +1710,9 @@
           "atk": 10
         },
         "eles": {
-          "est": 8,
-          "destr": 18.6,
-          "atk": 3
+          "est": 11,
+          "destr": 25.266666666666666,
+          "atk": 4
         },
         "membros": [
           {
@@ -1776,9 +1776,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • Dog Apollo",
@@ -2118,9 +2123,9 @@
         "atk": 10
       },
       "eles": {
-        "est": 8,
-        "destr": 18.6,
-        "atk": 3
+        "est": 11,
+        "destr": 25.266666666666666,
+        "atk": 4
       },
       "membros": [
         {
@@ -2184,9 +2189,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • Dog Apollo",
