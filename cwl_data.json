@@ -9070,9 +9070,9 @@
           "atk": 23
         },
         "eles": {
-          "est": 57,
-          "destr": 68.76666666666667,
-          "atk": 22
+          "est": 59,
+          "destr": 71.6,
+          "atk": 23
         },
         "membros": [
           {
@@ -9426,9 +9426,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 85,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 85
+              }
+            ]
           },
           {
             "nome": "PaulinhoPH",
@@ -9617,9 +9622,9 @@
         "atk": 23
       },
       "eles": {
-        "est": 57,
-        "destr": 68.76666666666667,
-        "atk": 22
+        "est": 59,
+        "destr": 71.6,
+        "atk": 23
       },
       "membros": [
         {
@@ -9973,9 +9978,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 85,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 85
+            }
+          ]
         },
         {
           "nome": "PaulinhoPH",
