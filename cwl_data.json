@@ -9065,14 +9065,14 @@
         "inicio": "20261210T023646.000Z",
         "fim": "20261211T023646.000Z",
         "nos": {
-          "est": 53,
-          "destr": 60.233333333333334,
-          "atk": 19
+          "est": 54,
+          "destr": 62.5,
+          "atk": 20
         },
         "eles": {
-          "est": 54,
-          "destr": 65.43333333333334,
-          "atk": 21
+          "est": 57,
+          "destr": 68.76666666666667,
+          "atk": 22
         },
         "membros": [
           {
@@ -9135,7 +9135,12 @@
             "tag": "#20UUPGPCV",
             "th": 19,
             "pos": 4,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 1,
+                "destr": 68
+              }
+            ],
             "def_estrelas": 2,
             "def_destr": 69,
             "defesas": [
@@ -9221,9 +9226,14 @@
             "th": 19,
             "pos": 9,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "rei do crime",
@@ -9587,14 +9597,14 @@
       "inicio": "20261210T023646.000Z",
       "fim": "20261211T023646.000Z",
       "nos": {
-        "est": 53,
-        "destr": 60.233333333333334,
-        "atk": 19
+        "est": 54,
+        "destr": 62.5,
+        "atk": 20
       },
       "eles": {
-        "est": 54,
-        "destr": 65.43333333333334,
-        "atk": 21
+        "est": 57,
+        "destr": 68.76666666666667,
+        "atk": 22
       },
       "membros": [
         {
@@ -9657,7 +9667,12 @@
           "tag": "#20UUPGPCV",
           "th": 19,
           "pos": 4,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 1,
+              "destr": 68
+            }
+          ],
           "def_estrelas": 2,
           "def_destr": 69,
           "defesas": [
@@ -9743,9 +9758,14 @@
           "th": 19,
           "pos": 9,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "rei do crime",

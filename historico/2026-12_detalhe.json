@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T22:00:36.982135Z",
+  "atualizado": "2026-12-10T22:10:35.108380Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -3695,7 +3695,9 @@
               "nome": "Lider Andre",
               "tag": "#20UUPGPCV",
               "th": 19,
-              "atk": [],
+              "atk": [
+                1
+              ],
               "def_est": 2
             },
             {
@@ -3735,7 +3737,7 @@
               "tag": "#G890RJVCR",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "rei do crime",
