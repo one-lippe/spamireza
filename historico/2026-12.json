@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T08:20:31.762317Z",
+  "atualizado": "2026-12-10T08:30:27.632615Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -839,6 +839,25 @@
           "zona": "—"
         },
         {
+          "n": "PaiDeFamilia",
+          "tag": "#2GCJ8QC92",
+          "th": 19,
+          "atk": 6,
+          "est": 17,
+          "spa": 2.83,
+          "conf": 86,
+          "def": 24,
+          "sof": 2.3,
+          "ndef": 7,
+          "seg": 5,
+          "idx": 69.6,
+          "idxb": 70.3,
+          "amostra": 86,
+          "mvp": 22,
+          "pos": 10,
+          "zona": "—"
+        },
+        {
           "n": "psico raid 01",
           "tag": "#G8C9VLYVC",
           "th": 18,
@@ -854,25 +873,6 @@
           "idxb": 69.6,
           "amostra": 100,
           "mvp": 20,
-          "pos": 10,
-          "zona": "—"
-        },
-        {
-          "n": "PaiDeFamilia",
-          "tag": "#2GCJ8QC92",
-          "th": 19,
-          "atk": 6,
-          "est": 17,
-          "spa": 2.83,
-          "conf": 86,
-          "def": 22,
-          "sof": 2.3,
-          "ndef": 6,
-          "seg": 4,
-          "idx": 69.3,
-          "idxb": 70.0,
-          "amostra": 86,
-          "mvp": 21,
           "pos": 11,
           "zona": "—"
         },
@@ -1019,7 +1019,7 @@
           "conf": 100,
           "def": 0,
           "sof": 3.0,
-          "ndef": 3,
+          "ndef": 4,
           "seg": 0,
           "idx": 63.8,
           "idxb": 63.8,
