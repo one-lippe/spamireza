@@ -1710,9 +1710,9 @@
           "atk": 14
         },
         "eles": {
-          "est": 33,
-          "destr": 78.13333333333334,
-          "atk": 12
+          "est": 38,
+          "destr": 90.8,
+          "atk": 14
         },
         "membros": [
           {
@@ -1861,9 +1861,14 @@
                 "destr": 77
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 90,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 90
+              }
+            ]
           },
           {
             "nome": "Coyote 171 × 戦備",
@@ -1936,9 +1941,14 @@
                 "destr": 96
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "TomorrowBr",
@@ -2183,9 +2193,9 @@
         "atk": 14
       },
       "eles": {
-        "est": 33,
-        "destr": 78.13333333333334,
-        "atk": 12
+        "est": 38,
+        "destr": 90.8,
+        "atk": 14
       },
       "membros": [
         {
@@ -2334,9 +2344,14 @@
               "destr": 77
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 90,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 90
+            }
+          ]
         },
         {
           "nome": "Coyote 171 × 戦備",
@@ -2409,9 +2424,14 @@
               "destr": 96
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "TomorrowBr",
