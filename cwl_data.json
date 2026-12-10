@@ -2021,14 +2021,14 @@
         "inicio": "20261210T084530.000Z",
         "fim": "20261211T084530.000Z",
         "nos": {
-          "est": 6,
-          "destr": 13.333333333333334,
-          "atk": 2
+          "est": 8,
+          "destr": 19.733333333333334,
+          "atk": 3
         },
         "eles": {
-          "est": 25,
-          "destr": 57.46666666666667,
-          "atk": 9
+          "est": 27,
+          "destr": 62.0,
+          "atk": 10
         },
         "membros": [
           {
@@ -2161,7 +2161,12 @@
             "tag": "#99220V0Q8",
             "th": 19,
             "pos": 12,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 96
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -2202,9 +2207,14 @@
             "th": 19,
             "pos": 15,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 68,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 68
+              }
+            ]
           },
           {
             "nome": "SR • Neskau",
@@ -2248,14 +2258,14 @@
       "inicio": "20261210T084530.000Z",
       "fim": "20261211T084530.000Z",
       "nos": {
-        "est": 6,
-        "destr": 13.333333333333334,
-        "atk": 2
+        "est": 8,
+        "destr": 19.733333333333334,
+        "atk": 3
       },
       "eles": {
-        "est": 25,
-        "destr": 57.46666666666667,
-        "atk": 9
+        "est": 27,
+        "destr": 62.0,
+        "atk": 10
       },
       "membros": [
         {
@@ -2388,7 +2398,12 @@
           "tag": "#99220V0Q8",
           "th": 19,
           "pos": 12,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 96
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -2429,9 +2444,14 @@
           "th": 19,
           "pos": 15,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 68,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 68
+            }
+          ]
         },
         {
           "nome": "SR • Neskau",
