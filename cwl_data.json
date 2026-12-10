@@ -1705,14 +1705,14 @@
         "inicio": "20261209T083957.000Z",
         "fim": "20261210T083957.000Z",
         "nos": {
-          "est": 29,
-          "destr": 75.66666666666667,
-          "atk": 12
+          "est": 31,
+          "destr": 81.8,
+          "atk": 13
         },
         "eles": {
-          "est": 25,
-          "destr": 58.53333333333333,
-          "atk": 9
+          "est": 28,
+          "destr": 65.2,
+          "atk": 10
         },
         "membros": [
           {
@@ -1766,9 +1766,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • InTheDark☆",
@@ -1950,7 +1955,12 @@
             "tag": "#QR2JLQ2RR",
             "th": 19,
             "pos": 15,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 2,
+                "destr": 92
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -2153,14 +2163,14 @@
       "inicio": "20261209T083957.000Z",
       "fim": "20261210T083957.000Z",
       "nos": {
-        "est": 29,
-        "destr": 75.66666666666667,
-        "atk": 12
+        "est": 31,
+        "destr": 81.8,
+        "atk": 13
       },
       "eles": {
-        "est": 25,
-        "destr": 58.53333333333333,
-        "atk": 9
+        "est": 28,
+        "destr": 65.2,
+        "atk": 10
       },
       "membros": [
         {
@@ -2214,9 +2224,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • InTheDark☆",
@@ -2398,7 +2413,12 @@
           "tag": "#QR2JLQ2RR",
           "th": 19,
           "pos": 15,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 2,
+              "destr": 92
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -4426,9 +4446,9 @@
         "inicio": "20261209T173439.000Z",
         "fim": "20261210T173439.000Z",
         "nos": {
-          "est": 12,
-          "destr": 31.8,
-          "atk": 5
+          "est": 15,
+          "destr": 38.46666666666667,
+          "atk": 6
         },
         "eles": {
           "est": 15,
@@ -4521,7 +4541,12 @@
             "tag": "#CJLVVL9L",
             "th": 19,
             "pos": 8,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -4648,9 +4673,9 @@
       "inicio": "20261209T173439.000Z",
       "fim": "20261210T173439.000Z",
       "nos": {
-        "est": 12,
-        "destr": 31.8,
-        "atk": 5
+        "est": 15,
+        "destr": 38.46666666666667,
+        "atk": 6
       },
       "eles": {
         "est": 15,
@@ -4743,7 +4768,12 @@
           "tag": "#CJLVVL9L",
           "th": 19,
           "pos": 8,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
