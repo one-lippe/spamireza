@@ -4506,9 +4506,9 @@
         "inicio": "20261209T173439.000Z",
         "fim": "20261210T173439.000Z",
         "nos": {
-          "est": 15,
-          "destr": 38.46666666666667,
-          "atk": 6
+          "est": 18,
+          "destr": 45.13333333333333,
+          "atk": 7
         },
         "eles": {
           "est": 21,
@@ -4546,7 +4546,12 @@
             "tag": "#2LY8G8Y9",
             "th": 19,
             "pos": 3,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -4743,9 +4748,9 @@
       "inicio": "20261209T173439.000Z",
       "fim": "20261210T173439.000Z",
       "nos": {
-        "est": 15,
-        "destr": 38.46666666666667,
-        "atk": 6
+        "est": 18,
+        "destr": 45.13333333333333,
+        "atk": 7
       },
       "eles": {
         "est": 21,
@@ -4783,7 +4788,12 @@
           "tag": "#2LY8G8Y9",
           "th": 19,
           "pos": 3,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -8825,9 +8835,9 @@
           "atk": 7
         },
         "eles": {
-          "est": 4,
-          "destr": 6.066666666666666,
-          "atk": 2
+          "est": 6,
+          "destr": 9.333333333333334,
+          "atk": 3
         },
         "membros": [
           {
@@ -8856,9 +8866,14 @@
             "th": 19,
             "pos": 2,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 98,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 98
+              }
+            ]
           },
           {
             "nome": "PaiDeFamilia",
@@ -9192,9 +9207,9 @@
         "atk": 7
       },
       "eles": {
-        "est": 4,
-        "destr": 6.066666666666666,
-        "atk": 2
+        "est": 6,
+        "destr": 9.333333333333334,
+        "atk": 3
       },
       "membros": [
         {
@@ -9223,9 +9238,14 @@
           "th": 19,
           "pos": 2,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 98,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 98
+            }
+          ]
         },
         {
           "nome": "PaiDeFamilia",
