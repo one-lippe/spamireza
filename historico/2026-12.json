@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T12:40:27.916496Z",
+  "atualizado": "2026-12-10T12:50:29.365619Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -687,25 +687,6 @@
           "zona": "promo"
         },
         {
-          "n": "Reikan",
-          "tag": "#GJYRCJ0PR",
-          "th": 19,
-          "atk": 7,
-          "est": 21,
-          "spa": 3.0,
-          "conf": 100,
-          "def": 13,
-          "sof": 2.6,
-          "ndef": 5,
-          "seg": 1,
-          "idx": 74.4,
-          "idxb": 74.4,
-          "amostra": 100,
-          "mvp": 23,
-          "pos": 2,
-          "zona": "promo"
-        },
-        {
           "n": "SR•InTheDark II",
           "tag": "#Q9PL0CUU",
           "th": 19,
@@ -721,8 +702,8 @@
           "idxb": 75.8,
           "amostra": 86,
           "mvp": 25,
-          "pos": 3,
-          "zona": "—"
+          "pos": 2,
+          "zona": "promo"
         },
         {
           "n": "F4KER",
@@ -740,6 +721,25 @@
           "idxb": 75.8,
           "amostra": 86,
           "mvp": 25,
+          "pos": 3,
+          "zona": "—"
+        },
+        {
+          "n": "Reikan",
+          "tag": "#GJYRCJ0PR",
+          "th": 19,
+          "atk": 7,
+          "est": 21,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 11,
+          "sof": 2.7,
+          "ndef": 6,
+          "seg": 1,
+          "idx": 74.0,
+          "idxb": 74.0,
+          "amostra": 100,
+          "mvp": 23,
           "pos": 4,
           "zona": "—"
         },
