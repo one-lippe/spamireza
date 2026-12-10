@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T14:50:33.011995Z",
+  "atualizado": "2026-12-10T15:00:44.096457Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -46,6 +46,25 @@
           "zona": "—"
         },
         {
+          "n": "Jan",
+          "tag": "#2899CRJG",
+          "th": 19,
+          "atk": 7,
+          "est": 21,
+          "spa": 3.0,
+          "conf": 100,
+          "def": 10,
+          "sof": 2.7,
+          "ndef": 7,
+          "seg": 2,
+          "idx": 85.2,
+          "idxb": 85.2,
+          "amostra": 100,
+          "mvp": 23,
+          "pos": 3,
+          "zona": "—"
+        },
+        {
           "n": "marinaul war",
           "tag": "#8GGCQPYP",
           "th": 19,
@@ -57,11 +76,11 @@
           "sof": 2.6,
           "ndef": 7,
           "seg": 3,
-          "idx": 81.0,
+          "idx": 81.1,
           "idxb": 82.5,
           "amostra": 86,
           "mvp": 21,
-          "pos": 3,
+          "pos": 4,
           "zona": "—"
         },
         {
@@ -79,25 +98,6 @@
           "idx": 80.5,
           "idxb": 80.5,
           "amostra": 100,
-          "mvp": 20,
-          "pos": 4,
-          "zona": "—"
-        },
-        {
-          "n": "Jan",
-          "tag": "#2899CRJG",
-          "th": 19,
-          "atk": 6,
-          "est": 18,
-          "spa": 3.0,
-          "conf": 86,
-          "def": 10,
-          "sof": 2.7,
-          "ndef": 7,
-          "seg": 2,
-          "idx": 80.2,
-          "idxb": 81.5,
-          "amostra": 86,
           "mvp": 20,
           "pos": 5,
           "zona": "—"
@@ -152,7 +152,7 @@
           "sof": 2.9,
           "ndef": 7,
           "seg": 1,
-          "idx": 73.8,
+          "idx": 73.9,
           "idxb": 74.1,
           "amostra": 86,
           "mvp": 17,
