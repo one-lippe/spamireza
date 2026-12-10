@@ -1710,9 +1710,9 @@
           "atk": 14
         },
         "eles": {
-          "est": 38,
-          "destr": 90.8,
-          "atk": 14
+          "est": 40,
+          "destr": 96.6,
+          "atk": 15
         },
         "membros": [
           {
@@ -1981,9 +1981,14 @@
                 "destr": 92
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 87,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 87
+              }
+            ]
           },
           {
             "nome": "SR • Neskau",
@@ -2193,9 +2198,9 @@
         "atk": 14
       },
       "eles": {
-        "est": 38,
-        "destr": 90.8,
-        "atk": 14
+        "est": 40,
+        "destr": 96.6,
+        "atk": 15
       },
       "membros": [
         {
@@ -2464,9 +2469,14 @@
               "destr": 92
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 87,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 87
+            }
+          ]
         },
         {
           "nome": "SR • Neskau",
