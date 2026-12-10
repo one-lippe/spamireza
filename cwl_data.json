@@ -2026,9 +2026,9 @@
           "atk": 0
         },
         "eles": {
-          "est": 10,
-          "destr": 24.133333333333333,
-          "atk": 4
+          "est": 13,
+          "destr": 30.8,
+          "atk": 5
         },
         "membros": [
           {
@@ -2097,9 +2097,14 @@
             "th": 19,
             "pos": 5,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "SR • Dog Apollo",
@@ -2218,9 +2223,9 @@
         "atk": 0
       },
       "eles": {
-        "est": 10,
-        "destr": 24.133333333333333,
-        "atk": 4
+        "est": 13,
+        "destr": 30.8,
+        "atk": 5
       },
       "membros": [
         {
@@ -2289,9 +2294,14 @@
           "th": 19,
           "pos": 5,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "SR • Dog Apollo",
@@ -4401,9 +4411,9 @@
         "inicio": "20261209T173439.000Z",
         "fim": "20261210T173439.000Z",
         "nos": {
-          "est": 18,
-          "destr": 45.13333333333333,
-          "atk": 7
+          "est": 24,
+          "destr": 58.46666666666667,
+          "atk": 9
         },
         "eles": {
           "est": 21,
@@ -4416,7 +4426,12 @@
             "tag": "#PJ0YJLGJ",
             "th": 19,
             "pos": 1,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": null,
             "def_destr": null,
             "defesas": []
@@ -4426,7 +4441,12 @@
             "tag": "#22YJPYPCJ",
             "th": 19,
             "pos": 2,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -4643,9 +4663,9 @@
       "inicio": "20261209T173439.000Z",
       "fim": "20261210T173439.000Z",
       "nos": {
-        "est": 18,
-        "destr": 45.13333333333333,
-        "atk": 7
+        "est": 24,
+        "destr": 58.46666666666667,
+        "atk": 9
       },
       "eles": {
         "est": 21,
@@ -4658,7 +4678,12 @@
           "tag": "#PJ0YJLGJ",
           "th": 19,
           "pos": 1,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": null,
           "def_destr": null,
           "defesas": []
@@ -4668,7 +4693,12 @@
           "tag": "#22YJPYPCJ",
           "th": 19,
           "pos": 2,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [

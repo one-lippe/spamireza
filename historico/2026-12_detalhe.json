@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T09:40:34.394976Z",
+  "atualizado": "2026-12-10T09:50:25.772696Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -901,7 +901,7 @@
               "tag": "#2899CRJG",
               "th": 19,
               "atk": [],
-              "def_est": null
+              "def_est": 3
             },
             {
               "nome": "SR • Dog Apollo",
@@ -1847,14 +1847,18 @@
               "nome": "SR • Giovanelli",
               "tag": "#PJ0YJLGJ",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": null
             },
             {
               "nome": "KingMpg",
               "tag": "#22YJPYPCJ",
               "th": 19,
-              "atk": [],
+              "atk": [
+                3
+              ],
               "def_est": 3
             },
             {
