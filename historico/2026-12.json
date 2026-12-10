@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T01:20:33.363215Z",
+  "atualizado": "2026-12-10T01:30:28.689019Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -444,7 +444,7 @@
           "sof": 2.8,
           "ndef": 5,
           "seg": 1,
-          "idx": 73.4,
+          "idx": 73.3,
           "idxb": 73.6,
           "amostra": 86,
           "mvp": 18,
@@ -490,25 +490,6 @@
           "zona": "—"
         },
         {
-          "n": "Darth Revan",
-          "tag": "#8R280VRCQ",
-          "th": 19,
-          "atk": 5,
-          "est": 15,
-          "spa": 3.0,
-          "conf": 83,
-          "def": 7,
-          "sof": 2.8,
-          "ndef": 5,
-          "seg": 1,
-          "idx": 72.3,
-          "idxb": 72.5,
-          "amostra": 71,
-          "mvp": 16,
-          "pos": 9,
-          "zona": "—"
-        },
-        {
           "n": "GSAzevedo30",
           "tag": "#CJLVVL9L",
           "th": 19,
@@ -524,7 +505,7 @@
           "idxb": 72.5,
           "amostra": 57,
           "mvp": 15,
-          "pos": 10,
+          "pos": 9,
           "zona": "—"
         },
         {
@@ -543,7 +524,7 @@
           "idxb": 71.1,
           "amostra": 86,
           "mvp": 19,
-          "pos": 11,
+          "pos": 10,
           "zona": "—"
         },
         {
@@ -562,7 +543,7 @@
           "idxb": 70.9,
           "amostra": 57,
           "mvp": 11,
-          "pos": 12,
+          "pos": 11,
           "zona": "—"
         },
         {
@@ -581,6 +562,25 @@
           "idxb": 70.8,
           "amostra": 86,
           "mvp": 19,
+          "pos": 12,
+          "zona": "—"
+        },
+        {
+          "n": "Darth Revan",
+          "tag": "#8R280VRCQ",
+          "th": 19,
+          "atk": 6,
+          "est": 16,
+          "spa": 2.67,
+          "conf": 100,
+          "def": 7,
+          "sof": 2.8,
+          "ndef": 5,
+          "seg": 1,
+          "idx": 70.7,
+          "idxb": 70.7,
+          "amostra": 86,
+          "mvp": 17,
           "pos": 13,
           "zona": "—"
         },

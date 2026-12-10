@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-10T01:20:33.364941Z",
+  "atualizado": "2026-12-10T01:30:28.690816Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -1836,7 +1836,9 @@
               "nome": "Darth Revan",
               "tag": "#8R280VRCQ",
               "th": 19,
-              "atk": [],
+              "atk": [
+                1
+              ],
               "def_est": null
             }
           ]
