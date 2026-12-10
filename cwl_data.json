@@ -1710,9 +1710,9 @@
           "atk": 14
         },
         "eles": {
-          "est": 28,
-          "destr": 65.2,
-          "atk": 10
+          "est": 30,
+          "destr": 71.46666666666667,
+          "atk": 11
         },
         "membros": [
           {
@@ -1801,9 +1801,14 @@
             "th": 19,
             "pos": 5,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 94,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 94
+              }
+            ]
           },
           {
             "nome": "SR • JON SNOW",
@@ -2173,9 +2178,9 @@
         "atk": 14
       },
       "eles": {
-        "est": 28,
-        "destr": 65.2,
-        "atk": 10
+        "est": 30,
+        "destr": 71.46666666666667,
+        "atk": 11
       },
       "membros": [
         {
@@ -2264,9 +2269,14 @@
           "th": 19,
           "pos": 5,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 94,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 94
+            }
+          ]
         },
         {
           "nome": "SR • JON SNOW",
