@@ -2021,9 +2021,9 @@
         "inicio": "20261210T084530.000Z",
         "fim": "20261211T084530.000Z",
         "nos": {
-          "est": 20,
-          "destr": 48.6,
-          "atk": 8
+          "est": 23,
+          "destr": 55.266666666666666,
+          "atk": 9
         },
         "eles": {
           "est": 33,
@@ -2126,7 +2126,12 @@
             "tag": "#YJ9R2GPJG",
             "th": 19,
             "pos": 6,
-            "ataques": [],
+            "ataques": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ],
             "def_estrelas": 3,
             "def_destr": 100,
             "defesas": [
@@ -2293,9 +2298,9 @@
       "inicio": "20261210T084530.000Z",
       "fim": "20261211T084530.000Z",
       "nos": {
-        "est": 20,
-        "destr": 48.6,
-        "atk": 8
+        "est": 23,
+        "destr": 55.266666666666666,
+        "atk": 9
       },
       "eles": {
         "est": 33,
@@ -2398,7 +2403,12 @@
           "tag": "#YJ9R2GPJG",
           "th": 19,
           "pos": 6,
-          "ataques": [],
+          "ataques": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ],
           "def_estrelas": 3,
           "def_destr": 100,
           "defesas": [
@@ -9050,9 +9060,9 @@
           "atk": 19
         },
         "eles": {
-          "est": 45,
-          "destr": 55.43333333333333,
-          "atk": 18
+          "est": 48,
+          "destr": 58.766666666666666,
+          "atk": 19
         },
         "membros": [
           {
@@ -9236,9 +9246,14 @@
                 "destr": 100
               }
             ],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 3,
+            "def_destr": 100,
+            "defesas": [
+              {
+                "estrelas": 3,
+                "destr": 100
+              }
+            ]
           },
           {
             "nome": "irmão do jorel",
@@ -9557,9 +9572,9 @@
         "atk": 19
       },
       "eles": {
-        "est": 45,
-        "destr": 55.43333333333333,
-        "atk": 18
+        "est": 48,
+        "destr": 58.766666666666666,
+        "atk": 19
       },
       "membros": [
         {
@@ -9743,9 +9758,14 @@
               "destr": 100
             }
           ],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 3,
+          "def_destr": 100,
+          "defesas": [
+            {
+              "estrelas": 3,
+              "destr": 100
+            }
+          ]
         },
         {
           "nome": "irmão do jorel",
