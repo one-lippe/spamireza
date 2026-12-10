@@ -1698,7 +1698,7 @@
       },
       {
         "warTag": "#8RLQLUV2U",
-        "state": "inWar",
+        "state": "warEnded",
         "teamSize": 15,
         "adversario": "PTWAR",
         "prep": "20261208T083959.000Z",
@@ -2014,7 +2014,7 @@
       },
       {
         "warTag": "#8RLGGQPJJ",
-        "state": "preparation",
+        "state": "inWar",
         "teamSize": 15,
         "adversario": "七彩小甜甜",
         "prep": "20261209T084533.000Z",
@@ -2185,22 +2185,22 @@
       }
     ],
     "atual": {
-      "warTag": "#8RLQLUV2U",
+      "warTag": "#8RLGGQPJJ",
       "state": "inWar",
       "teamSize": 15,
-      "adversario": "PTWAR",
-      "prep": "20261208T083959.000Z",
-      "inicio": "20261209T083957.000Z",
-      "fim": "20261210T083957.000Z",
+      "adversario": "七彩小甜甜",
+      "prep": "20261209T084533.000Z",
+      "inicio": "20261210T084530.000Z",
+      "fim": "20261211T084530.000Z",
       "nos": {
-        "est": 32,
-        "destr": 86.4,
-        "atk": 14
+        "est": 0,
+        "destr": 0.0,
+        "atk": 0
       },
       "eles": {
-        "est": 40,
-        "destr": 96.6,
-        "atk": 15
+        "est": 0,
+        "destr": 0.0,
+        "atk": 0
       },
       "membros": [
         {
@@ -2208,295 +2208,150 @@
           "tag": "#8GGCQPYP",
           "th": 19,
           "pos": 1,
-          "ataques": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ],
-          "def_estrelas": 2,
-          "def_destr": 79,
-          "defesas": [
-            {
-              "estrelas": 2,
-              "destr": 79
-            }
-          ]
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "SR - Legacy PX",
           "tag": "#8PUL8JPC",
           "th": 19,
           "pos": 2,
-          "ataques": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "Levi_Neiva 2",
           "tag": "#90GRYGJVP",
           "th": 19,
           "pos": 3,
-          "ataques": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "SR • InTheDark☆",
           "tag": "#PQRRG2YCP",
           "th": 19,
           "pos": 4,
-          "ataques": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
-        },
-        {
-          "nome": "SR • Dog Apollo",
-          "tag": "#YJ9R2GPJG",
-          "th": 19,
-          "pos": 5,
           "ataques": [],
-          "def_estrelas": 2,
-          "def_destr": 94,
-          "defesas": [
-            {
-              "estrelas": 2,
-              "destr": 94
-            }
-          ]
-        },
-        {
-          "nome": "SR • JON SNOW",
-          "tag": "#LYV2J2LU",
-          "th": 19,
-          "pos": 6,
-          "ataques": [
-            {
-              "estrelas": 1,
-              "destr": 79
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "Jan",
           "tag": "#2899CRJG",
           "th": 19,
-          "pos": 7,
-          "ataques": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
+          "pos": 5,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
-          "nome": "MAJ0R FiV3",
-          "tag": "#LCR9YQGYY",
+          "nome": "SR • Dog Apollo",
+          "tag": "#YJ9R2GPJG",
           "th": 19,
-          "pos": 8,
-          "ataques": [
-            {
-              "estrelas": 1,
-              "destr": 77
-            }
-          ],
-          "def_estrelas": 2,
-          "def_destr": 90,
-          "defesas": [
-            {
-              "estrelas": 2,
-              "destr": 90
-            }
-          ]
+          "pos": 6,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
+        },
+        {
+          "nome": "SR • JON SNOW",
+          "tag": "#LYV2J2LU",
+          "th": 19,
+          "pos": 7,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "Coyote 171 × 戦備",
           "tag": "#Y08CR0PQU",
           "th": 19,
           "pos": 10,
-          "ataques": [
-            {
-              "estrelas": 1,
-              "destr": 69
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "Psico 2k25",
           "tag": "#Q2UJJ89VG",
           "th": 19,
           "pos": 11,
-          "ataques": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ],
-          "def_estrelas": 2,
-          "def_destr": 99,
-          "defesas": [
-            {
-              "estrelas": 2,
-              "destr": 99
-            }
-          ]
-        },
-        {
-          "nome": "matias?",
-          "tag": "#RCQQUGC9",
-          "th": 19,
-          "pos": 12,
-          "ataques": [
-            {
-              "estrelas": 2,
-              "destr": 85
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "Nesk",
           "tag": "#99220V0Q8",
           "th": 19,
+          "pos": 12,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
+        },
+        {
+          "nome": "matias?",
+          "tag": "#RCQQUGC9",
+          "th": 19,
           "pos": 13,
-          "ataques": [
-            {
-              "estrelas": 2,
-              "destr": 96
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "TomorrowBr",
           "tag": "#YPJLVPL9U",
           "th": 19,
           "pos": 14,
-          "ataques": [
-            {
-              "estrelas": 2,
-              "destr": 98
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "dvnly",
           "tag": "#QR2JLQ2RR",
           "th": 19,
           "pos": 15,
-          "ataques": [
-            {
-              "estrelas": 2,
-              "destr": 92
-            }
-          ],
-          "def_estrelas": 2,
-          "def_destr": 87,
-          "defesas": [
-            {
-              "estrelas": 2,
-              "destr": 87
-            }
-          ]
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         },
         {
           "nome": "SR • Neskau",
           "tag": "#P8GLGPRP",
           "th": 19,
           "pos": 16,
-          "ataques": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ],
-          "def_estrelas": 3,
-          "def_destr": 100,
-          "defesas": [
-            {
-              "estrelas": 3,
-              "destr": 100
-            }
-          ]
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
+        },
+        {
+          "nome": "JohnziN~",
+          "tag": "#28JGR2Q0V",
+          "th": 19,
+          "pos": 17,
+          "ataques": [],
+          "def_estrelas": null,
+          "def_destr": null,
+          "defesas": []
         }
       ]
     },
