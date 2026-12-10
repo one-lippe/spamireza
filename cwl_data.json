@@ -8940,9 +8940,9 @@
           "atk": 13
         },
         "eles": {
-          "est": 38,
-          "destr": 46.43333333333333,
-          "atk": 15
+          "est": 40,
+          "destr": 49.2,
+          "atk": 16
         },
         "membros": [
           {
@@ -9076,9 +9076,14 @@
             "th": 19,
             "pos": 8,
             "ataques": [],
-            "def_estrelas": null,
-            "def_destr": null,
-            "defesas": []
+            "def_estrelas": 2,
+            "def_destr": 83,
+            "defesas": [
+              {
+                "estrelas": 2,
+                "destr": 83
+              }
+            ]
           },
           {
             "nome": "nonick",
@@ -9402,9 +9407,9 @@
         "atk": 13
       },
       "eles": {
-        "est": 38,
-        "destr": 46.43333333333333,
-        "atk": 15
+        "est": 40,
+        "destr": 49.2,
+        "atk": 16
       },
       "membros": [
         {
@@ -9538,9 +9543,14 @@
           "th": 19,
           "pos": 8,
           "ataques": [],
-          "def_estrelas": null,
-          "def_destr": null,
-          "defesas": []
+          "def_estrelas": 2,
+          "def_destr": 83,
+          "defesas": [
+            {
+              "estrelas": 2,
+              "destr": 83
+            }
+          ]
         },
         {
           "nome": "nonick",
