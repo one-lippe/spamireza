@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-11T02:20:29.709954Z",
+  "atualizado": "2026-12-11T02:30:33.302321Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -983,7 +983,7 @@
           "sof": 2.8,
           "ndef": 4,
           "seg": 1,
-          "idx": 68.4,
+          "idx": 68.5,
           "idxb": 69.4,
           "amostra": 57,
           "mvp": 12,
@@ -1010,6 +1010,25 @@
           "zona": "—"
         },
         {
+          "n": "abraão",
+          "tag": "#PCGCJRLRJ",
+          "th": 18,
+          "atk": 7,
+          "est": 19,
+          "spa": 2.71,
+          "conf": 100,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 7,
+          "seg": 0,
+          "idx": 67.3,
+          "idxb": 67.3,
+          "amostra": 100,
+          "mvp": 19,
+          "pos": 19,
+          "zona": "—"
+        },
+        {
           "n": "GSAzevedo30 #2",
           "tag": "#29882J2L2",
           "th": 17,
@@ -1025,7 +1044,7 @@
           "idxb": 65.3,
           "amostra": 86,
           "mvp": 18,
-          "pos": 19,
+          "pos": 20,
           "zona": "—"
         },
         {
@@ -1044,7 +1063,7 @@
           "idxb": 65.1,
           "amostra": 100,
           "mvp": 20,
-          "pos": 20,
+          "pos": 21,
           "zona": "—"
         },
         {
@@ -1063,7 +1082,7 @@
           "idxb": 63.8,
           "amostra": 57,
           "mvp": 10,
-          "pos": 21,
+          "pos": 22,
           "zona": "—"
         },
         {
@@ -1082,31 +1101,12 @@
           "idxb": 63.6,
           "amostra": 71,
           "mvp": 13,
-          "pos": 22,
+          "pos": 23,
           "zona": "—"
         },
         {
           "n": "PaulinhoPH",
           "tag": "#GVLGQ098",
-          "th": 18,
-          "atk": 6,
-          "est": 16,
-          "spa": 2.67,
-          "conf": 86,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 7,
-          "seg": 0,
-          "idx": 63.3,
-          "idxb": 63.3,
-          "amostra": 86,
-          "mvp": 16,
-          "pos": 23,
-          "zona": "—"
-        },
-        {
-          "n": "abraão",
-          "tag": "#PCGCJRLRJ",
           "th": 18,
           "atk": 6,
           "est": 16,
