@@ -1,6 +1,6 @@
 {
   "season": "2026-12",
-  "atualizado": "2026-12-11T02:00:48.465372Z",
+  "atualizado": "2026-12-11T02:10:29.325014Z",
   "clas": {
     "1": {
       "nome": "SpamiReza",
@@ -964,7 +964,7 @@
           "sof": 1.8,
           "ndef": 4,
           "seg": 3,
-          "idx": 68.8,
+          "idx": 68.9,
           "idxb": 69.6,
           "amostra": 71,
           "mvp": 17,
@@ -983,7 +983,7 @@
           "sof": 2.8,
           "ndef": 4,
           "seg": 1,
-          "idx": 68.3,
+          "idx": 68.4,
           "idxb": 69.4,
           "amostra": 57,
           "mvp": 12,
@@ -1124,6 +1124,44 @@
           "zona": "—"
         },
         {
+          "n": "KingOfBilada™",
+          "tag": "#92PQV82G0",
+          "th": 19,
+          "atk": 5,
+          "est": 13,
+          "spa": 2.6,
+          "conf": 83,
+          "def": 6,
+          "sof": 2.8,
+          "ndef": 6,
+          "seg": 1,
+          "idx": 62.7,
+          "idxb": 62.7,
+          "amostra": 71,
+          "mvp": 14,
+          "pos": 25,
+          "zona": "—"
+        },
+        {
+          "n": "Gerion",
+          "tag": "#YP9L000LG",
+          "th": 17,
+          "atk": 5,
+          "est": 13,
+          "spa": 2.6,
+          "conf": 83,
+          "def": 0,
+          "sof": 3.0,
+          "ndef": 6,
+          "seg": 0,
+          "idx": 61.6,
+          "idxb": 61.6,
+          "amostra": 71,
+          "mvp": 13,
+          "pos": 26,
+          "zona": "—"
+        },
+        {
           "n": "SR • Dennis",
           "tag": "#82R9VYVGY",
           "th": 19,
@@ -1139,7 +1177,7 @@
           "idxb": 61.4,
           "amostra": 71,
           "mvp": 15,
-          "pos": 25,
+          "pos": 27,
           "zona": "—"
         },
         {
@@ -1158,7 +1196,7 @@
           "idxb": 61.0,
           "amostra": 43,
           "mvp": 7,
-          "pos": 26,
+          "pos": 28,
           "zona": "—"
         },
         {
@@ -1177,7 +1215,7 @@
           "idxb": 60.9,
           "amostra": 100,
           "mvp": 19,
-          "pos": 27,
+          "pos": 29,
           "zona": "—"
         },
         {
@@ -1196,26 +1234,7 @@
           "idxb": 60.5,
           "amostra": 86,
           "mvp": 15,
-          "pos": 28,
-          "zona": "—"
-        },
-        {
-          "n": "KingOfBilada™",
-          "tag": "#92PQV82G0",
-          "th": 19,
-          "atk": 4,
-          "est": 10,
-          "spa": 2.5,
-          "conf": 67,
-          "def": 6,
-          "sof": 2.8,
-          "ndef": 6,
-          "seg": 1,
-          "idx": 57.3,
-          "idxb": 57.3,
-          "amostra": 57,
-          "mvp": 11,
-          "pos": 29,
+          "pos": 30,
           "zona": "—"
         },
         {
@@ -1234,25 +1253,6 @@
           "idxb": 57.0,
           "amostra": 71,
           "mvp": 11,
-          "pos": 30,
-          "zona": "—"
-        },
-        {
-          "n": "Gerion",
-          "tag": "#YP9L000LG",
-          "th": 17,
-          "atk": 4,
-          "est": 10,
-          "spa": 2.5,
-          "conf": 67,
-          "def": 0,
-          "sof": 3.0,
-          "ndef": 6,
-          "seg": 0,
-          "idx": 56.3,
-          "idxb": 56.3,
-          "amostra": 57,
-          "mvp": 10,
           "pos": 31,
           "zona": "—"
         },
