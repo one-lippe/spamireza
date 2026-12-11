@@ -2014,7 +2014,7 @@
       },
       {
         "warTag": "#8RLGGQPJJ",
-        "state": "inWar",
+        "state": "warEnded",
         "teamSize": 15,
         "adversario": "七彩小甜甜",
         "prep": "20261209T084533.000Z",
@@ -2331,7 +2331,7 @@
     ],
     "atual": {
       "warTag": "#8RLGGQPJJ",
-      "state": "inWar",
+      "state": "warEnded",
       "teamSize": 15,
       "adversario": "七彩小甜甜",
       "prep": "20261209T084533.000Z",
@@ -2645,8 +2645,8 @@
         }
       ]
     },
-    "liga": "Titan League II",
-    "mult": 1.04,
+    "liga": "Titan League III",
+    "mult": 1.01,
     "season": "2026-12"
   },
   {
